@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// R Designer: suggest the best-fitting choices from one catalogue for a pop-up question.
+// R Designer: suggest the best-fitting choices from one catalogue for a pop-up question,
+// and say how a pick is used. `node fit.mjs --list` prints every catalogue with its question.
 // Offline; reads catalogue.json next to this file; prints one line per suggestion.
 //
-//   node fit.mjs <brands|layouts|palettes|fonts|stories|effects> [--kind site] [--words "warm bakery dark"] [--media photo] [--top 3] [--not id,id] [--only id,id]
+//   node fit.mjs <catalogue> [--kind site] [--words "warm bakery dark"] [--media photo] [--top 3] [--not id,id] [--only id,id]
 // --only limits the choice to the given IDs (for layouts: the IDs style.mjs <kind> "<brief>" --all allows).
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -11,14 +12,20 @@ import { parseArgs } from 'node:util';
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { kind: { type: 'string' }, words: { type: 'string' }, media: { type: 'string' }, top: { type: 'string' }, not: { type: 'string' }, only: { type: 'string' } },
+  options: { kind: { type: 'string' }, words: { type: 'string' }, media: { type: 'string' }, top: { type: 'string' }, not: { type: 'string' }, only: { type: 'string' }, list: { type: 'boolean' } },
 });
 const cat = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'catalogue.json'), 'utf8'));
-const list = cat[positionals[0]];
-if (!list) {
+if (values.list) {
+  for (const [k, c] of Object.entries(cat)) console.log(`${k} (${c.items.length}): ${c.question}`);
+  process.exit(0);
+}
+const entry = cat[positionals[0]];
+if (!entry) {
   console.error('Use one of: ' + Object.keys(cat).join(', '));
   process.exit(1);
 }
+const list = entry.items;
+console.log(`# ${entry.title}: ${entry.question}  Use a pick: ${entry.use}`);
 const top = Math.max(1, Math.min(20, Number(values.top || 3)));
 const skip = new Set((values.not || '').split(',').filter(Boolean));
 const only = values.only ? new Set(values.only.split(',').map(s => s.trim()).filter(Boolean)) : null;
@@ -32,7 +39,7 @@ const scored = list.filter(x => !skip.has(x.id) && (!only || only.has(x.id))).ma
   if (values.kind && (x.kinds || []).map(low).includes(low(values.kind))) { score += 3; why.push(values.kind); }
   if (values.media && (x.media || []).includes(values.media)) { score += 2; why.push('images: ' + values.media); }
   const tags = (x.tags || []).map(low).join(' ') + ' ' + low(x.group);
-  const text = [x.id, x.label, x.detail, x.display, x.text].map(low).join(' ');
+  const text = [x.id, x.label, x.detail, x.display, x.text, ...(x.kinds || [])].map(low).join(' ');
   for (const w of words) {
     if (tags.includes(w)) { score += 2; why.push(w); }
     else if (text.includes(w)) { score += 1; why.push(w); }

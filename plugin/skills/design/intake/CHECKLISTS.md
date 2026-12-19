@@ -11,23 +11,25 @@ How to read each list:
 
 Every question is written as `→ input`: the option the user picks is a value that a part of the kit accepts, shown here after the arrow. Offer only options that map to an input (plus the tool's own "Other"). Word the options in plain language, never as flags; keep the arrow for yourself. If the user types their own answer, map it to the nearest input and say which one you used.
 
-Never ask about something the prompt or the files already answer.
+Never ask about something the prompt or the files already answer. Skip a question when an earlier answer makes it pointless (each one says when).
 
-### Big catalogues
+## Catalogues
 
-Six choices have many options: brand styles (134), layouts (76), colour palettes (64), font pairings (60), page stories (11) and effects (25). Ask them like this:
+R Designer has 32 catalogues, about 3,000 choices in all: brand styles, Taste's layouts, palettes, fonts, stories, sections, photos, icons, effects, motion and more. `node "<skill>/pickers/fit.mjs" --list` prints each with its question and size. A question below that names a catalogue in backticks is asked like this:
 
-1. Get the 3 best fits: `node "<skill>/pickers/fit.mjs" <brands|layouts|palettes|fonts|stories|effects> --kind <kind> --words "<trade, mood and look words from the answers>" [--media <media>]`. For layouts, first run Taste's `style.mjs <kind> "<brief>" [--media …] --all`, and pass the IDs it lists as `--only id,id,…`: Taste refuses any other layout for this kind and image type.
-2. Offer those 3 as options, by name with their one-line description (keep the ID in brackets), plus a fourth option **"Show me all of them"** — "Opens a page with every option drawn out; pick there and paste your picks back."
-3. If the user picks "Show me all of them", open `<skill>/pickers/index.html` in their default browser (Windows `start "" "<path>"`, macOS `open "<path>"`, Linux `xdg-open "<path>"`; if that fails, give them the path), tell them which tabs to look at, and wait. They paste a line like `My R Designer picks: palettes=white-navy-tab; fonts=fraunces`. Read the IDs from it.
-4. For live effects, backgrounds and motion previews, start Taste's local server first: `node "<skill>/guides/taste/scripts/effects.mjs" serve --port 5230` (it serves on 127.0.0.1 only), then the page's live links work. Stop it when the user is done.
-5. Every picked ID is looked up in `<skill>/pickers/catalogue.json`. A layout ID that Taste's `--all` list doesn't allow: say so and offer the 3 closest allowed ones.
+1. Get the 3 best fits: `node "<skill>/pickers/fit.mjs" <catalogue> --kind <kind or trade> --words "<trade, mood and look words from the answers>" [--media <media>]`. Its first line says how a pick is used; follow that line when building. For `layouts`, first run Taste's `style.mjs <kind> "<brief>" [--media …] --all` and pass the IDs it lists as `--only id,id,…`: Taste refuses any other layout for this kind and image type.
+2. Offer those 3 as options, by name with their one-line description (keep the ID in brackets), plus a fourth option **"Show me all of them"** — "Opens a page with every option drawn out; pick there and paste your picks back." Where "none" is a real choice (an effect, a mascot), make one of the three "None".
+3. If the user picks "Show me all of them", open `<skill>/pickers/index.html?tab=<catalogue>` in their default browser (Windows `start "" "<path>"`, macOS `open "<path>"`, Linux `xdg-open "<path>"`; if that fails, give them the path), say which catalogues to look at, and wait. They paste a line like `My R Designer picks: palettes=white-navy-tab; fonts=fraunces; icons=gmail,google-drive`. Read every catalogue and ID from it, and skip the questions it already answers.
+4. For live previews (effects, backgrounds, motion, moments, icons, diagrams, objects, expressive type), start Taste's local server first: `node "<skill>/guides/taste/scripts/effects.mjs" serve --port 5230` (127.0.0.1 only); the page's "Live preview" links then work. Stop it when the user is done.
+5. Look up every picked ID in `<skill>/pickers/catalogue.json`. A layout ID that Taste's `--all` list doesn't allow: say so and offer the 3 closest allowed ones.
 
 ---
 
 ## 1. Website, landing page, product page, portfolio
 
-Part: `taste`. Its start command is `style.mjs <kind> "<brief>" [options]`; the answers below fill it in.
+Part: `taste`. Its start command is `style.mjs <kind> "<brief>" [options]`; the answers below fill it in. Ask in this order; each round's questions depend on the ones before.
+
+### Round 1: the foundation
 
 Must know
 - **What kind of site is it?** → Taste kind
@@ -36,56 +38,94 @@ Must know
   - A place: restaurant, shop, hotel, venue → `place`
   - My work: art, design, photos, writing → `portfolio`
   - Software or an app (its marketing site) → `software`
+- **Who is it for?** → the brief and the copywriting guide's reader
 - **What should a visitor do?** Book, buy, sign up, contact, download, visit → the brief's "desired action" and `--words` `action` (the button text)
 - **What is special about it?** Two or three distinctive facts → the brief's "distinctive facts". Real facts only.
 
 Decide
 - **Images?** → `--media`
   - My own photos (ask for the files) → `--media photo` + `--image <file>` for each
+  - Free photos from the library → ask **Photos** (catalogue `photos`, `--kind <trade>`)
   - Samples of my work → `--media work`
   - Video → `--media film`
   - Screenshots of the product → `--media ui`
   - 3D or product renders → `--media model`
   - Charts or data → `--media data`
   - No pictures, let the type carry it → `--media type`
-  - Free stock photos from Taste's library (default) → no `--media`
   - Add **one subject only?** (a single product, building or person) → `--single`
-- **Look?** → `styles` or Taste's own picks
-  - Like a named brand → ask **Brand style** next (big catalogue `brands`); that brand's `DESIGN.md` sets colours, type, radii and components and overrides Taste's picks, so skip the palette and font questions
-  - Build the look from parts (default) → ask Layout, Palette, Fonts, Story and Effect below
-  - Let Taste choose everything → skip to Images
-- **Layout?** (big catalogue `layouts`, limited to Taste's `--all` list) → `style.mjs <kind> "<brief>" --from <id> --start`
-  - Or "Let Taste choose" → Taste's own draw (`--count 3 --sheet` if the user wants alternatives)
-- **Colour palette?** Skip when a brand look or the user's own colours are chosen. (big catalogue `palettes`) → the palette's `bg`, `surface`, `ink`, `muted`, `accent`, `accentInk` become the page's `--bg`, `--surface`, `--ink`, `--muted`, `--accent`, `--accent-ink`; the button uses `--ts-fill: accent` and `--ts-label: accentInk`; effects read the same names
-- **Font pairing?** Skip when a brand look is chosen. (big catalogue `fonts`) → its heading, text and code families (and the weights and tracking in Taste's `library/type.json` for that ID) replace Taste's font draw: link them in `font.css` from Google Fonts, or use the bundled folder in `assets/fonts/` when it exists; skip `--type`
-- **Page story?** (big catalogue `stories`) → the story's `beats` (in `<skill>/guides/taste/library/stories.json`) become the section plan: one `--notes` line per beat, `<beat> | <what it shows, filled with the user's real facts>`, for `story.mjs <kind> <layout id> --notes <file>`
-- **Background effect?** (big catalogue `effects`) → `data-fx="<id>"` on the chosen block, mounted with `assets/effects/fx.js` as `assets/effects/README.md` describes
-  - Or "None, keep it calm" → no effect
-- **Section transition?** → `story.mjs --move`
-  - Let Taste choose (default) → no `--move`
-  - Slide / Reveal / Reframe → `slide` / `reveal` / `reframe`
-  - Other: Dock, Stack, Hinge, Draw, Orbit → `dock` / `stack` / `hinge` / `draw` / `orbit`
-- **Colours?** Ask only when there are no images and no brand look. → `--light RRGGBB,RRGGBB,…` (2 to 6 colours, background first)
-  - My brand colours (ask for them) → those hex values
-  - Warm / Cool / Dark / Bright → pick 2 to 4 fitting hex values and show them
-  - Let Taste choose (default) → no `--light`
+- **Look?**
+  - Like a named brand → ask **Brand style** (catalogue `brands`); its `DESIGN.md` sets colours, type, radii and components, so skip Round 2's palette, font and lettering questions
+  - Build the look from parts (default) → ask Round 2
+  - Let Taste choose everything → skip Round 2
+- **Creative direction?** (catalogue `directions`, `--kind <kind>`) → the direction's idea and test shape the concept
+- **A site whose feel to borrow?** (catalogue `sites`) → its palette, type, space and hero, described in words, never copied
+  - Or "No reference" (default)
+- **Language of the site?** → `--words` `lang` (Taste's brief itself stays in English or German) and the language the copywriting guide writes in
+
+### Round 2: the look
+
+- **Layout?** (catalogue `layouts`, limited to Taste's `--all` list) → `style.mjs <kind> "<brief>" --from <id> --start`
+  - Or "Let Taste choose" → Taste's own draw
+- **See alternatives first?** → `--count 3 --sheet`: three opening designs side by side, the user picks one (`--from <id>`)
+  - Yes, show me 3 / No, just build (default)
+- **Colour palette?** Skip when a brand look is chosen. (catalogue `palettes`, `--kind <trade>`) → the page's `--bg --surface --ink --muted --accent --accent-ink`, the button's `--ts-fill`/`--ts-label`, effects and grounds
+  - Or "My own brand colours" (ask for them; with no images also Taste's `--light RRGGBB,…`, background first)
+- **Font pairing?** Skip when a brand look is chosen. (catalogue `fonts`) → its families replace Taste's font draw in `font.css`; skip `--type`
 - **Heading lettering?** → `--display`
   - Let Taste choose (default) → `same`
   - Wide / Condensed / Rounded / Geometric / High-contrast / Poster / Stacked → `wide` / `condensed` / `rounded` / `geometric` / `contrast` / `poster` / `stacked`
-  - Serif (classic, bookish) → `serif`. Taste uses serif only when asked, so it's offered here.
-- **See alternatives first?** → `--count 3 --sheet`: three opening designs side by side, the user picks one (`--from <id>`)
-  - Yes, show me 3 → `--count 3 --sheet`
-  - No, just build (default) → first viable draw
-- **Sections?** → replaces Taste's section list
-  - Taste's full page (default, about 8 sections) → Taste's `sequence.txt`
-  - A short page (3 to 4 sections: opening, offer, proof, contact) → say so in the brief and trim the sequence
-  - Let me list them → the user's list is the sequence
-- **Language of the site?** → `--words` `lang` (Taste's brief itself stays in English or German) and the copywriting guide's "match the reader's language"
+  - Serif (classic, bookish) → `serif` (Taste uses serif only when asked)
+- **Text treatments?** (catalogue `type`) → Taste's treatment from `assets/type/`
+  - Or "None, plain text" (default)
+- **Expressive headlines?** (catalogue `expressive`) → `assets/expressive/expressive.css`
+  - Yes / No (default)
+- **A wordmark (logo) from the name?** (catalogue `lettering`) → `type.mjs wordmark --name "<name>" --family "<family>"`
+  - Yes, from my heading font / Yes, from a lettering font (show the catalogue) / No, I have a logo (ask for the file) / No logo (default)
 
-Real facts → `--words` `title`, `brand`, `context`, `menu`, `action`; anything not given becomes a placeholder
+### Round 3: the page
+
+- **Page story?** (catalogue `stories`) → the story's beats become `--notes` lines for `story.mjs <kind> <layout id> --notes <file>`
+- **Sections?** (catalogue `sections`, `--kind <kind>`) → the chosen section designs replace Taste's section list and its eight-section minimum
+  - Taste's full page (default) / A short page (3 to 4 sections) / Let me pick the sections (show the catalogue)
+- **Opening section?** (catalogue `heroes`) → the hero file from `assets/layout/`
+  - Or "The layout's own opening" (default)
+- **How should the page move along the scroll?** (catalogue `architectures`) → `architecture.mjs deal … --architecture <id>`
+  - Or "A calm stack of sections" (default) → `--architecture calm`
+- **The page's one big piece?** (catalogue `scenes`) → the scene from `assets/scenes/`
+  - Or "A drawn object" (catalogue `objects`) / "A 3D piece" (catalogue `three`) / "No big piece" (default)
+- **Components?** (catalogue `components`, multi-select) → copied from `assets/ui/`, `assets/parts/` or `assets/components/`
+- **Start from an example page?** (catalogue `exemplars`)
+  - Or "No, start fresh" (default)
+
+### Round 4: pictures and motion
+
+- **Icons?** (catalogue `icons`, multi-select) → `icons.mjs find <name>`
+  - Or "No icons" (default)
+- **Diagrams?** (catalogue `diagrams`) → `assets/diagrams/` presets
+  - Or "No diagrams" (default)
+- **A drawn figure (mascot or poster)?** (catalogue `figures`) → `mascot.mjs --from <id>` or `poster.mjs --figure <id>`
+  - Or "None" (default)
+- **Background effect?** (catalogue `effects`) → `data-fx="<id>"`
+  - Or "None, keep it calm"
+- **Textured ground?** (catalogue `grounds`) → `ground.mjs make <id> --palette <palette id>`
+  - Or "Plain ground" (default)
+- **CSS background on sections?** (catalogue `backgrounds`) → the class from `backgrounds.css`
+  - Or "None" (default)
+- **Should the top of the page move?** (catalogue `openings`) → the opening file from `assets/openings/`
+  - Or "No, a still opening" (default)
+- **Creative moments (animations)?** (catalogue `moments`, multi-select)
+  - Or "None" (default)
+- **How should sections change?** (catalogue `motion`) → `story.mjs --move <id>`
+  - Or "Let Taste choose" (default)
+- **A signature move?** (catalogue `moves`; also `studied` for moves rebuilt from studied sites)
+  - Or "None" (default)
+- **An interactive idea or ready piece?** (catalogue `ideas`; ready-made pieces in catalogue `own`)
+  - Or "None" (default)
+
+Real facts → `--words` `title`, `brand`, `context`, `menu`, `action` and the page text; anything not given becomes a placeholder
 - Name, what it offers, prices or plans, contact details, address, opening hours, team, testimonials, numbers and claims, logos
 
-Parts: `taste`; `styles` if a brand look is chosen; `copywriting` when the user wants help with the text.
+Parts: `taste`; `styles` if a brand look is chosen; `copywriting` for every text, given the whole brief (kind, reader, action, distinctive facts, real facts, language).
 
 ## 2. App, tool, widget, game
 
@@ -101,19 +141,18 @@ Decide
   - Mostly phone → phone-first, large touch targets
   - Mostly desktop → wider layout, keyboard shortcuts
 - **Look?**
-  - Like a named brand → ask **Brand style** (big catalogue `brands`) → that brand's `DESIGN.md`
-  - Pick a palette and fonts → ask **Colour palette** and **Font pairing** (big catalogues `palettes`, `fonts`; use `--kind` from the app's subject, e.g. `software`, `product`, `service`) → CSS variables and fonts as in section 1
-  - Claude's own design with personality (default) → no catalogue
+  - Like a named brand → catalogue `brands`
+  - Pick a palette and fonts → catalogues `palettes` and `fonts` (`--kind` from the app's subject, e.g. `software`, `product`, `service`, `gaming`)
+  - Claude's own design with personality (default)
   - Plain and minimal → restrained palette, one font
-- **Extras?**
-  - Just the core → no extras
-  - A few fun, useful touches (default) → presets, random button, summary, shortcuts that serve the core job
-  - Let me list them → the user's list
+- **Name?** Suggest one (default) / No name / I'll name it → app title; with a name, offer a wordmark (catalogue `lettering`)
+- **Core interaction?** (catalogue `ideas`, `--kind <subject>`; ready-made pieces in `own`; signature moves in `moves`) → how the main control works
+  - Or "Claude's own" (default)
+- **Components?** (catalogue `components`, multi-select)
+- **Icons?** (catalogue `icons`) / **Text treatments?** (catalogue `type`)
+- **Fun touches?** A mascot that reacts (catalogue `figures`), animations (catalogue `moments`), a background effect (catalogue `effects`)
+  - Or "Just the core" / "A few touches Claude picks" (default)
 - **Remember data between visits?** → `localStorage` or nothing (default: no)
-- **Name?** → app title
-  - Suggest one (default) → Claude names it
-  - No name, just the tool → no title
-  - I'll name it → the user's name
 
 Real facts → formulas, rates, rules, prices or data the app computes with. Missing ones become clearly labelled sample values.
 
@@ -131,8 +170,10 @@ Must know
 
 Decide
 - **Time range?** → default filter (default: last 30 days)
-- **Look?** → `styles` brand file (big catalogue `brands`), a palette and fonts (big catalogues `palettes`, `fonts`), or Taste's dashboard defaults (default)
-- **Layout?** (big catalogue `layouts`, `--kind dashboard`, limited to Taste's `--all` list) → `style.mjs dashboard "<brief>" --from <id> --start`
+- **Look?** → catalogue `brands`, or catalogues `palettes` and `fonts`, or Taste's dashboard defaults (default)
+- **Layout?** (catalogue `layouts`, `--kind dashboard`, limited to Taste's `--all` list) → `style.mjs dashboard "<brief>" --from <id> --start`
+- **Components?** (catalogue `components`) / **Diagrams?** (catalogue `diagrams`) / **Icons?** (catalogue `icons`)
+- **Interactions?** (catalogue `ideas`, `--kind dashboard`) → filters, drill-downs, comparisons
 
 Real facts → all figures. Without a source, labelled sample data.
 
@@ -144,10 +185,12 @@ Must know
 
 Decide
 - **New look?**
-  - Like a named brand (offer 3 fitting names) → that brand's `DESIGN.md`
+  - Like a named brand → catalogue `brands`
+  - New palette and fonts → catalogues `palettes` and `fonts`
   - Let Taste choose (default for websites) → Taste with the existing page's kind
-  - Keep the look, just polish → no new style; Taste's Finish rules only
+  - Keep the look, just polish → Taste's Finish rules only
 - **How far?** Polish / Refresh (default) / Complete rethink → the scope of changes
+- **Add or swap?** (each optional, offered when the scope is Refresh or Rethink) text treatments (catalogue `type`), icons (catalogue `icons`), components (catalogue `components`), a background effect (catalogue `effects`), a ground (catalogue `grounds`), section motion (catalogue `motion`)
 
 Real facts → keep all existing content unless the user asks to rewrite it.
 
@@ -171,6 +214,8 @@ Part: `copywriting` (ordinary language, the reader's language; it has no tone se
 
 Must know
 - **Where does the text go and what is it about?** → the copy brief
+- **Who reads it?** → the reader
+- **What should the reader do next?** → the action the text leads to
 
 Decide
 - **Language?** → the language the copy is written in (default: the user's language)
@@ -190,4 +235,5 @@ Decide
   - Plain HTML and CSS (default, or whatever the project already uses)
   - React / Vue / Svelte → that framework
 - **Text and images?** Placeholders (default) / Mine (ask for them) / Keep the screenshot's → content
-- **Look?** As in the image (default) / Like a named brand → that brand's `DESIGN.md`
+- **Look?** As in the image (default) / Like a named brand (catalogue `brands`) / New palette and fonts (catalogues `palettes`, `fonts`)
+- **Icons?** Match the screenshot's (catalogue `icons`) / Keep placeholders (default)

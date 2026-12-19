@@ -26,7 +26,7 @@ Otherwise ask with the AskUserQuestion tool:
 - A round holds at most 10 questions. The tool takes at most 4 per call, so a round is up to 3 calls in a row (4 + 4 + 2).
 - Ask foundational questions first (what it is for, who it is for, the main action, the kind of look), then the ones that depend on them. Questions in the same call must not depend on each other; put a dependent question in a later call.
 - Write each call only after reading the answers to the previous one. Don't plan the later calls in advance: rewrite their questions and options so every option fits what the user already chose, drop questions the answers made pointless, and never offer an option that contradicts an earlier answer. For example, after "luxury bakery, dark and elegant", don't offer "playful pastel" as a colour option.
-- For the six big catalogues (brand styles, layouts, palettes, fonts, page stories, effects) follow "Big catalogues" in the checklist: 3 best fits from `pickers/fit.mjs` plus "Show me all of them", which opens the visual picker page `pickers/index.html`.
+- For every catalogue question (32 catalogues, from brand styles and palettes to icons, photos and motion) follow "Catalogues" in the checklist: 3 best fits from `pickers/fit.mjs` plus "Show me all of them", which opens the visual picker page `pickers/index.html`.
 - Take the questions and options from the checklist. Every option maps to an input of a part (the `→` in the checklist), so the answer can be passed on as it is. Word options in plain language, never as flags. When a question has more inputs than fit in 4 options, offer the 3 that fit the answers so far best; "Other" covers the rest.
 - Each question gets 2 to 4 short options (the tool adds "Other" for the user's own answer). Put your recommended option first and mark it "(Recommended)", recommending what fits the answers so far.
 - In the first call of every round, make the last option of the first question: "Just build it" — "Skip the rest of the questions and use sensible defaults."
@@ -57,6 +57,8 @@ Pass every answer to the part it belongs to, as the checklist's `→` says. The 
 | See alternatives | Taste's `--count 3 --sheet`; show them, then continue with `--from <chosen id> --start` |
 | Sections | replaces Taste's `sequence.txt` and its eight-section minimum |
 | Language | Taste's `--words` `lang`; the copywriting guide writes in it |
+| Reader, action, distinctive facts | Taste's brief and the copywriting guide: every text is written for that reader, toward that action, with those facts |
+| Any other catalogue pick (heroes, sections, components, text treatments, wordmark, architectures, scenes, objects, 3D, moments, openings, grounds, backgrounds, ideas, moves, studied moves, own pieces, directions, reference sites, diagrams, icons, photos, figures, example pages) | the "Use a pick" line `pickers/fit.mjs` prints for that catalogue (also `use` in `pickers/catalogue.json`) |
 | Real facts | Taste's `--words` (`title`, `brand`, `context`, `menu`, `action`) and the page text |
 | Missing facts | visible placeholders such as `[your price]` |
 | App answers (where used, look, extras, saving, name) | the "Apps and tools" build below |
