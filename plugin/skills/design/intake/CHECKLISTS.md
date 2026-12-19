@@ -75,6 +75,8 @@ Part: `taste`. Its start command is `style.mjs <kind> "<brief>" [options]`; the 
 
 ### Round 1: the foundation
 
+The look questions here and in Round 2 come after the skill's look and feel rounds; skip any the look brief already answers.
+
 Must know
 - **What kind of site is it?** → Taste kind
   - A business or service → `site`
@@ -97,8 +99,9 @@ Decide
   - Charts or data → `--media data`
   - No pictures, let the type carry it → `--media type`
   - Add **one subject only?** (a single product, building or person) → `--single`
-- **Look?**
-  - Like a named brand → ask **Brand style** (catalogue `brands`); its `DESIGN.md` sets colours, type, radii and components, so skip Round 2's palette, font and lettering questions
+- **Look?** Usually settled by the look brief.
+  - Like a named brand, whole → ask **Brand style** (catalogue `brands`); its `DESIGN.md` sets colours, type, radii and components, so skip Round 2's palette, font and lettering questions
+  - Parts from references → those parts come from each reference; ask Round 2 only for parts not taken
   - Build the look from parts (default) → ask Round 2
   - Let Taste choose everything → skip Round 2
 - **Creative direction?** (catalogue `directions`, `--kind <kind>`) → the direction's idea and test shape the concept
@@ -184,7 +187,7 @@ Decide
   - Phone and desktop (default) → responsive
   - Mostly phone → phone-first, large touch targets
   - Mostly desktop → wider layout, keyboard shortcuts
-- **Look?**
+- **Look?** Settled by the skill's look and feel rounds (feel, references and parts taken, design language, dials, avoid); then only what the brief leaves open:
   - Like a named brand → catalogue `brands`
   - Pick a palette and fonts → catalogues `palettes` and `fonts` (`--kind` from the app's subject, e.g. `software`, `product`, `service`, `gaming`)
   - Claude's own design with personality (default)

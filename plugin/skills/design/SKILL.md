@@ -11,7 +11,7 @@ Work in steps: **mode**, **intake**, **questions**, **build** (an editable proto
 
 Unless the user already said which one in this conversation, the very first thing you do is one AskUserQuestion pop-up, "How should I design this?", with exactly these options:
 - "Just build it" — "You decide everything: name, text, look and extras."
-- "Let me customize" — "Ask me about the look and how it works, round after round. Already have a detailed spec? Paste it, and I'll ask only what it leaves open."
+- "Let me customize" — "Ask me about the look and feel and how it works, round after round. Already have a detailed spec? Paste it, and I'll ask only what it leaves open."
 
 The mode holds for the rest of the conversation until the user changes it. The user can type "just build it" at any point to switch.
 
@@ -32,6 +32,7 @@ Find out what is known and what is missing, using `intake/CHECKLISTS.md` in this
 
 **What to ask.** Keep asking until you could fill every slot of the picker that matters for this kind of project, and every other item on the checklist, with confidence:
 - the content items (what it does or is for, who it is for, the main action, inputs and results, language, scope);
+- the look and feel (the rounds below), before any other design question;
 - every catalogue the checklist's section for this kind names (in `backticks`), in the checklist's order;
 - the design questions that aren't catalogues (heading lettering, number of sections, wordmark, and so on);
 - then how everything works (the behaviour rounds below).
@@ -46,6 +47,24 @@ Never ask what the request, the spec or the files already answer. Real facts are
 - In the first call, add one line before it: "Type 'just build it' any time and I'll decide the rest."
 - A skipped question stays open: ask it again once in a later round, worded differently. If it's skipped again, a design choice uses the **placeholder look** (white and light-grey surfaces, near-black text, one mid-grey accent, `system-ui` type, no effects, no animation, marked `/* placeholder look: <choice> not chosen */`) and a text or fact becomes a placeholder field.
 
+**The look and feel rounds (required, first for the design).** Before layouts, palettes, fonts or any other design catalogue, find out what the design should feel like and where it comes from. Ask it as a designer would in a first meeting, in rounds under the rules above, until you could describe the look in a paragraph the user would agree with:
+1. **Feel.** How should it feel at first sight? Offer mood words that fit the request (calm, bold, playful, premium, warm, technical, retro, editorial, cosy, sharp…), multi-select, so the user can pick 2 or 3. Also: how a visitor should feel after five seconds (trust it, smile, be impressed, feel at home).
+2. **References.** Which companies, apps, sites or brands does the user like the look of, for this or in general? Offer 3 or 4 that fit the feel (the 3 best fits from `brands` and `sites` with `pickers/fit.mjs --words "<mood words>"`), multi-select; "Other" lets them type any name. A name not in the library is fine: ask what they like about it and work from their words and what you know of its public look.
+3. **What to take from each reference.** For every reference they chose, one question, multi-select: which parts to take from it: colours, typography, spacing and density, shapes and corners, buttons and components, imagery and photos, motion, tone of the text, the whole look. A part not taken from any reference is asked later as its own question.
+4. **Design language.** Which family of design fits: such as clean minimal (Swiss), soft and rounded, glassy and layered, flat and colourful, brutalist, editorial (magazine), retro, luxury, hand-made, technical and dense. Offer the 3 or 4 that best fit the feel and references, in plain words; the answer is not a catalogue pick: its words go into every later `fit.mjs` call.
+5. **The dials.** Light, dark or both; airy or dense; sharp, rounded or pill-shaped corners; flat, soft shadows or depth and glass; quiet colour with one accent, or bold colour; still or lively motion. Ask only the dials the references and design language leave open.
+6. **Avoid.** What should it never look like (too corporate, dark, gradients, stock photos, emoji, childish, cold…)? Multi-select from what could go wrong given the answers so far.
+
+Then write the **look brief**, a short list shown to the user: the feel; each reference and the parts taken from it; the design language; the dials; the avoid list. Ask one pop-up: "Does this look right?" with "Yes, continue" and "Change something". After a change, show the brief again.
+
+The look brief steers everything after it:
+- every later `fit.mjs` call gets the brief's words (feel, design language, dials) in `--words`, so palettes, fonts, layouts, heroes, components and the rest follow it;
+- a reference taken whole is that brand's look (`guides/styles`, all of its `DESIGN.md`); a reference taken in parts gives only those parts (read only those sections of its `DESIGN.md`, or describe them in words for a name not in the library), and parts from different references are combined;
+- questions the brief already answers are not asked again (colours taken from a reference skip the palette question; typography taken skips fonts and heading lettering);
+- the avoid list is a rule for the whole build, including Taste's own draws.
+
+In Just build it mode, write the look brief yourself the same careful way, and show it in the summary before building.
+
 **The behaviour rounds (required, after the design).** When the look is planned and before the text question, plan how everything works. Never skip this for anything with buttons, links, forms, lists or anything that changes on screen (for a plain one-page site with only links, one short round is enough).
 1. List to yourself every interactive part the plan now has: each button, toggle, tab, filter, form and field, list or card, menu, dialog, link, timer, counter and saved value.
 2. For each one, go through "Behaviour" in `intake/CHECKLISTS.md` and find what is still open: what a click does; whether it stays on (a toggle) or springs back; whether it is disabled sometimes; what it looks like while working, after success and on error; confirm or undo for anything that removes or overwrites; what other parts change with it; what is saved and for how long; what happens with nothing, one, many or too much; keyboard and phone use.
@@ -59,7 +78,7 @@ Then sum up the behaviours in a short list ("**Watered**: marks today, shows an 
 - "Fill it in for me" — "Write the name, headings, sentences and labels. I can change any of them on the prototype page."
 - "Leave placeholders" — "Show empty labelled fields; I'll type the text on the prototype page."
 
-Before building, say in a few lines what you are building, what you chose, and the behaviour list, in plain words.
+Before building, say in a few lines what you are building, the look brief, what you chose, and the behaviour list, in plain words.
 
 ## Answers → parts
 
@@ -70,6 +89,9 @@ Pass every answer to the part it belongs to, as the checklist's `→` says. The 
 | Kind of site | Taste's `style.mjs <kind>` |
 | Purpose, distinctive facts, main action | Taste's brief: `style.mjs <kind> "<trade, distinctive facts, desired action>"` (written in English or German) |
 | Images | Taste's `--media …`, `--single`, and `--image <file>` for each of the user's photos |
+| Feel, design language, dials | `--words` of every `fit.mjs` call; Taste's brief (mood words) and `--display` |
+| References and parts taken | whole: that brand's look (next row); in parts: only those sections of each `DESIGN.md` (or the user's words), combined |
+| Avoid list | a rule for the whole build: no pick, draw or effect that breaks it |
 | Brand look | that brand's `guides/styles/<folder>/DESIGN.md`: its colours, type, radii and components replace Taste's picks |
 | Layout | Taste's `style.mjs <kind> "<brief>" --from <id> --start` (only IDs its `--all` list allows) |
 | Colour palette | the page's `--bg --surface --ink --muted --accent --accent-ink`, the button's `--ts-fill`/`--ts-label`, and effects |
