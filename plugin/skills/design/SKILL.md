@@ -33,21 +33,40 @@ Skip this step entirely when:
 - the user is in **just build it** mode (they said "just build it", "surprise me", "you decide" or similar, now or earlier in the conversation); or
 - nothing on the checklist that matters is missing.
 
-Otherwise ask with the AskUserQuestion tool:
+Otherwise ask in two parts: **content questions** as pop-ups, then **design choices** on the picker page.
 
-- Ask every checklist item the request or the files don't already answer, Must know first, then Decide. Never ask what is already answered.
-- A round holds at most 10 questions. The tool takes at most 4 per call, so a round is up to 3 calls in a row (4 + 4 + 2).
-- Ask foundational questions first (what it is for, who it is for, the main action, the kind of look), then the ones that depend on them. Questions in the same call must not depend on each other; put a dependent question in a later call.
-- Write each call only after reading the answers to the previous one. Don't plan the later calls in advance: rewrite their questions and options so every option fits what the user already chose, drop questions the answers made pointless, and never offer an option that contradicts an earlier answer. For example, after "luxury bakery, dark and elegant", don't offer "playful pastel" as a colour option.
-- For every catalogue question (32 catalogues, from brand styles and palettes to icons, photos and motion) follow "Catalogues" in the checklist: 3 best fits from `pickers/fit.mjs` plus "Show me all of them", which opens the visual picker page `pickers/index.html`.
-- Take the questions and options from the checklist. Every option maps to an input of a part (the `→` in the checklist), so the answer can be passed on as it is. Word options in plain language, never as flags. When a question has more inputs than fit in 4 options, offer the 3 that fit the answers so far best; "Other" covers the rest.
-- Each question gets 2 to 4 short options (the tool adds "Other" for the user's own answer). Put your recommended option first and mark it "(Recommended)", recommending what fits the answers so far.
-- In the first call of every round, add these as the last options of the first question (drop a regular option if needed to stay at 4):
-  - "Just build it" — "Stop asking. Fill in everything I haven't answered yourself: name, text, style and extras."
-  - "Build with my answers only" — "Stop asking. Anything I haven't answered becomes a placeholder."
-- If the user picks either, or types something like it, stop asking at once and build in that mode.
-- An option marked "(Recommended)" is only a suggestion. Never apply it unless the user picks it or is in just build it mode.
-- After a round, check the list again. Start another round only if something important is still missing, and only questions that follow from the answers. Usually one round is enough.
+### Content questions (pop-ups)
+
+Ask with the AskUserQuestion tool:
+
+- Ask every checklist item about content that the request or the files don't already answer: Must know first (what it does or is for, who it is for, the main action, inputs and results), then real facts and the non-visual Decide items (language, where it's used, saving data, scope). Never ask what is already answered.
+- A round holds at most 10 questions. The tool takes at most 4 per call, so a round is up to 3 calls in a row.
+- Ask foundational questions first, then the ones that depend on them. Questions in the same call must not depend on each other; put a dependent question in a later call.
+- Write each call only after reading the answers to the previous one. Don't plan the later calls in advance: rewrite their questions and options so every option fits what the user already chose, drop questions the answers made pointless, and never offer an option that contradicts an earlier answer.
+- Take the questions and options from the checklist. Every option maps to an input of a part (the `→` in the checklist). Word options in plain language, never as flags. Each question gets 2 to 4 short options (the tool adds "Other"); put your recommended option first and mark it "(Recommended)". A "(Recommended)" option is only a suggestion: never apply it unless the user picks it or is in just build it mode.
+- A question the user skips stays unanswered: in answers only mode it becomes a placeholder.
+
+**The continue question.** Never mix the stop choices into a content question. Instead, the last question of the first call, and the last question of the last call of every round, is its own question, "How do you want to continue?", with exactly these options:
+- "Keep going" — "Ask me the next questions."
+- "Build with my answers only" — "Stop asking. Anything I haven't answered becomes a placeholder."
+- "Just build it" — "Stop asking. Fill in everything I haven't answered yourself: name, text, style and extras."
+
+If the user picks "Build with my answers only" or "Just build it", or types something like it at any point, stop asking at once and build in that mode.
+
+### Design choices (the picker page)
+
+When the content questions are done, move to the design. Ask one pop-up, "How do you want to choose the design?":
+- "On the picker page (Recommended)" — "Opens a page with every option drawn out: palettes, fonts, layouts, icons, effects and more. Pick there and paste your picks back."
+- "One question at a time here" — "Pop-ups with 3 suggestions each, like before."
+- "Build with my answers only" — "No design choices: the plain placeholder look."
+- "Just build it" — "You choose the design."
+
+**On the picker page:** open `pickers/index.html` (this skill's folder) in the user's default browser: Windows `start "" "<path>"`, macOS `open "<path>"`, Linux `xdg-open "<path>"`; if that fails, give them the full path. Tell them, in two or three lines: choose **<their kind of project>** under "Your project" at the top (it marks the catalogues that matter with ★), pick in as many catalogues as they like, then press **Copy my picks** and paste the line here. For live previews of effects, backgrounds, motion, animations and icons, start Taste's local server first (see "Catalogues" in the checklist). Then wait.
+
+When the line arrives (`My R Designer picks: palettes=…; fonts=…; icons=…,…`), read every catalogue and ID, check each in `pickers/catalogue.json`, and check a layout against Taste's `--all` list (offer the 3 closest allowed ones if it isn't allowed). Then ask, as pop-ups, only the design questions the page can't answer (heading lettering, alternatives first, how many sections, wordmark yes or no), ending with the continue question. Catalogues the user left empty are unanswered: placeholders in answers only mode.
+
+**One question at a time:** for each design question in the checklist, follow "Catalogues" in the checklist (3 best fits from `pickers/fit.mjs` plus "Show me all of them"), in rounds of at most 10, each round ending with the continue question.
+
 Before building, say in one or two lines what you are building, in which mode, and (answers only) which things will be placeholders or (just build it) what you decided.
 
 ## Answers → parts

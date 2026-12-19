@@ -11,7 +11,8 @@ header{background:var(--bg);border-bottom:1px solid var(--line);padding:14px 20p
 h1{font-size:18px;margin:0 0 4px}.sub{color:var(--muted);margin:0 0 10px;font-size:13px}
 .groups{display:flex;flex-direction:column;gap:6px}.grp{display:flex;gap:4px;flex-wrap:wrap;align-items:center}.grp b{font-size:12px;color:var(--muted);width:70px;text-transform:uppercase;letter-spacing:.04em}
 .grp button{border:1px solid var(--line);background:#fff;padding:4px 10px;border-radius:99px;cursor:pointer;font:inherit;font-size:13px}
-.grp button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.grp button.has::after{content:" ✓";color:#1a8f3c}
+.grp button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.grp button.has::after{content:" ✓";color:#1a8f3c}.grp button.star::before{content:"★ ";color:#d08a00}.grp button.dim{opacity:.45}
+.proj{display:block;margin:0 0 10px;font-size:14px}.proj select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:#fff}
 .grp button[aria-selected=true].has::after{color:#9fe0b0}
 .q{margin:12px 20px 0;font-weight:600}
 .tools{display:flex;gap:8px;padding:8px 20px 12px;flex-wrap:wrap;align-items:center}
@@ -35,6 +36,7 @@ main{padding:0 20px 140px}.grid{display:grid;grid-template-columns:repeat(auto-f
 <header>
 <h1>R Designer — pick your design</h1>
 <p class="sub">Choose a catalogue, click the cards you want (several are fine), then press <b>Copy my picks</b> and paste the line into Claude. Font previews load from Google Fonts.</p>
+<label class="proj">Your project: <select id="proj" aria-label="Your project"><option value="">Choose…</option><option value="site">Website or landing page</option><option value="app">App, tool or game</option><option value="dashboard">Dashboard</option><option value="restyle">Restyle something that exists</option><option value="screenshot">Screenshot to code</option></select> <span class="count" id="projnote"></span></label>
 <div class="groups" id="groups"></div>
 </header>
 <div class="q" id="question"></div>
@@ -45,6 +47,7 @@ main{padding:0 20px 140px}.grid{display:grid;grid-template-columns:repeat(auto-f
 <script>
 const D=JSON.parse(document.getElementById('data').textContent);
 const GROUPS=[["Look",["brands","palettes","fonts","type","expressive","lettering"]],["Page",["layouts","heroes","sections","stories","architectures","components","exemplars","directions","sites"]],["Pictures",["photos","icons","figures","diagrams","objects","three","scenes"]],["Motion",["effects","grounds","backgrounds","moments","openings","motion","moves","ideas","own","studied"]]];
+const FOR={site:Object.keys(D),app:["brands","palettes","fonts","type","lettering","ideas","own","moves","components","icons","figures","moments","effects"],dashboard:["brands","palettes","fonts","layouts","components","diagrams","icons","ideas"],restyle:["brands","palettes","fonts","type","icons","components","effects","grounds","motion"],screenshot:["brands","palettes","fonts","icons"]};
 const LIVE='http://127.0.0.1:5230/assets/';
 const EXTRA={effects:"effects/gallery.html",backgrounds:"backgrounds/demo.html",motion:"motion/demo.html",icons:"icons/demo.html",moments:"moments/gallery.html",diagrams:"diagrams/demo.html",expressive:"expressive/demo.html",objects:"objects/index.html",craft:"craft/index.html"};
 const isHex=c=>typeof c==='string'&&/^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(c);
@@ -65,7 +68,9 @@ function card(x){
   const ch=el('div','chips');[x.group,...(x.kinds||[]),...(x.media||[]).map(m=>'images: '+m),...(x.tags||[])].filter(Boolean).slice(0,9).forEach(t=>ch.append(el('span','chip',String(t))));c.append(ch);
   c.onclick=()=>{const a=picks[tab]||[];picks[tab]=on?a.filter(i=>i!==x.id):[...a,x.id];if(!picks[tab].length)delete picks[tab];render(false)};return c}
 function render(resetKinds=true){
-  groups.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-selected',b.dataset.k===tab);b.classList.toggle('has',!!picks[b.dataset.k])});if(resetKinds)kinds();
+  const pr=document.getElementById('proj').value,use=pr?new Set(FOR[pr]):null;
+  groups.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-selected',b.dataset.k===tab);b.classList.toggle('has',!!picks[b.dataset.k]);b.classList.toggle('star',!!use&&use.has(b.dataset.k));b.classList.toggle('dim',!!use&&!use.has(b.dataset.k))});
+  document.getElementById('projnote').textContent=use?'★ = catalogues that matter for this project ('+use.size+')':'';if(resetKinds)kinds();
   document.getElementById('question').textContent=D[tab].question;
   const q=document.getElementById('q').value.toLowerCase().split(/\s+/).filter(Boolean),k=document.getElementById('kind').value;
   const list=D[tab].items.filter(x=>(!k||(x.kinds||[]).includes(k))&&q.every(w=>JSON.stringify(x).toLowerCase().includes(w)));
@@ -73,8 +78,9 @@ function render(resetKinds=true){
   const more=document.getElementById('more');more.hidden=list.length<=limit;more.onclick=()=>{limit+=200;render(false)};
   document.getElementById('count').textContent=list.length+' shown';
   const ex=document.getElementById('extra');ex.replaceChildren();if(EXTRA[tab]){const a=el('a',null,'Live preview');a.href=LIVE+EXTRA[tab];a.target='_blank';ex.append(a,el('span','count',' (ask Claude to start Taste\'s local server first)'))}
-  const t=GROUPS.flatMap(([,ks])=>ks).filter(k=>picks[k]).map(k=>k+'='+picks[k].join(','));
+  const t=GROUPS.flatMap(([,ks])=>ks).filter(k=>picks[k]).map(k=>k+'='+picks[k].join(','));const prj=document.getElementById('proj').value;if(prj&&t.length)t.unshift('project='+prj);
   document.getElementById('picks').textContent=t.length?'My R Designer picks: '+t.join('; '):'No picks yet.'}
+document.getElementById('proj').onchange=()=>{const pr=document.getElementById('proj').value;if(pr&&!FOR[pr].includes(tab)){tab=FOR[pr][0];limit=200;render()}else render(false)};
 document.getElementById('q').oninput=()=>{limit=200;render(false)};document.getElementById('kind').onchange=()=>render(false);
 document.getElementById('clear').onclick=()=>{for(const k in picks)delete picks[k];render(false)};
 document.getElementById('copy').onclick=async()=>{const t=document.getElementById('picks').textContent;try{await navigator.clipboard.writeText(t);document.getElementById('copy').textContent='Copied ✓';setTimeout(()=>document.getElementById('copy').textContent='Copy my picks',1500)}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('picks'));getSelection().removeAllRanges();getSelection().addRange(r)}};
