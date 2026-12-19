@@ -170,9 +170,9 @@ List any placeholders still empty, and show the prototype's path as a link.
 1. Get the edits. In the browser pane, read them from the open prototype tab with `javascript_tool`: `JSON.stringify(rdEditKit.collect())`. Otherwise all edits were already applied from the chat.
 2. Apply them to a copy of the prototype: `fields` replace each `data-ph` field's text; each item in `changes` (`{was, now, in}`, plus `occurrence` when the same text appears more than once) replaces that text in that element.
 3. Remove every `data-ph`, `data-ph-label` and `data-rd-skip` attribute, the field spans that only held text, and the `rd-edit-kit` script element. Keep all styles, so the text appears in the chosen fonts. Save it as `<slug>.html` and delete `<slug>-edit.html`.
-4. In the browser pane, open the finished page with `navigate` to its `file:///` address (it opens in its own tab), then close the prototype tab with `tabs_close` and its ID.
+4. In the browser pane, close the prototype tab with `tabs_close` and its ID. Never open the finished page yourself, in the pane or anywhere else: inside the app it shows up empty or as an odd sub-page.
 5. Run the guide's own final check (for Taste, `look.mjs`).
-6. End with the result, clearly: a line such as **Your page: [kiln-and-clay.html](<full file path>)**, the folder it is in, and any placeholders still empty (a field still showing its `[label]`).
+6. End with the result, clearly, without a clickable file link (inside the app it opens an odd sub-page): **Your page is ready:** then the full path in a code block, such as `C:\Users\<name>\Documents\R Designer\kiln-and-clay\kiln-and-clay.html`, then one line: "Open it in your browser by double-clicking it in that folder, or ask me to open it." Add any placeholders still empty (a field still showing its `[label]`). Only if the user asks, open it in their default browser (Windows `start "" "<path>"`, macOS `open "<path>"`, Linux `xdg-open "<path>"`), never in the pane.
 
 ## Rules for every guide
 
