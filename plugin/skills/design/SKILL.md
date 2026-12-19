@@ -5,7 +5,7 @@ description: R Designer, a design kit for web pages, apps and UI. Use when build
 
 # R Designer
 
-Work in steps: **mode**, **intake**, **questions**, **build**, then for most builds **edit** and **finish**.
+Work in steps: **mode**, **intake**, **questions**, **build** (an editable prototype), **finish**.
 
 ## 0. Mode: always the first question
 
@@ -16,7 +16,7 @@ Unless the user already said which one in this conversation, the very first thin
 
 The mode holds for the rest of the conversation until the user changes it. The user can type "just build it" at any point to switch.
 
-**Just build it.** No more questions. Decide and fill in everything yourself (name, text, look, extras, every catalogue choice that fits), with full craft. Build the **final product** straight away. Real-world facts (prices, addresses, phone numbers, opening hours, people, numbers, quotes) are never invented: they become **editable placeholders** (see 4), so the final product carries the edit bar for those fields only.
+**Just build it.** No more questions. Decide and fill in everything yourself (name, text, look, extras, every catalogue choice that fits), with full craft. Then build it as an editable prototype (see 4), so the user can still change any text before the finished version. Real-world facts (prices, addresses, phone numbers, opening hours, people, numbers, quotes) are never invented: they become placeholder fields.
 
 **Help me design.** Ask questions (see 2) until every design choice is planned. Never fill a gap with a default.
 
@@ -51,8 +51,8 @@ Never ask what the request, the spec or the files already answer. Real facts are
 - A skipped question stays open: ask it again once in a later round, worded differently. If it's skipped again, a design choice uses the **placeholder look** (white and light-grey surfaces, near-black text, one mid-grey accent, `system-ui` type, no effects, no animation, marked `/* placeholder look: <choice> not chosen */`) and a text or fact becomes a placeholder field.
 
 **The text question.** When the planning is done, ask one last pop-up, "Who writes the text?":
-- "Fill it in for me" — "Write the name, headings, sentences and labels. I can change them in the editor."
-- "Leave placeholders" — "Show empty labelled fields; I'll type the text in the editor."
+- "Fill it in for me" — "Write the name, headings, sentences and labels. I can change any of them on the prototype page."
+- "Leave placeholders" — "Show empty labelled fields; I'll type the text on the prototype page."
 
 Before building, say in two or three lines what you are building and what you chose, in plain words.
 
@@ -108,15 +108,25 @@ Open a second guide only when the task clearly needs two (a landing page in a na
 - **Just build it:** design it the way you would without this kit, with full craft and personality: a name and a short tagline if it suits, a distinctive look and font pairing, and the small touches that make it fun and useful (presets, a surprise or random button, a summary, sensible keyboard shortcuts), as long as each one serves what the app does and the user's answers.
 - Make it work well: comfortable tap targets, visible focus, keyboard support where it fits, sensible empty and error states.
 
-## 4. Edit, then finish
+## 4. Prototype, then finish (every mode)
 
-**Editable placeholders.** Every piece of text the user may need to write or change is marked as a field, with a stable key and a plain label: `<span data-ph="hero.title" data-ph-label="Headline">Text or [Headline]</span>`. In "Fill it in for me", the field holds your text; in "Leave placeholders", it holds the bracketed label. Real facts are always fields holding `[label]`, never an invented value. Pictures stay labelled grey boxes, such as `[photo: the bar]`.
+Every build, whatever the mode, is first delivered as an **editable prototype**, then turned into the finished product.
 
-**Edit stage (Help me design and Follow my spec).** Build the page with every text as a field. Paste the whole of `prototype/edit-kit.js` from this skill's folder into one `<script id="rd-edit-kit">` element at the end of the page's body (inline, so the page stays a single file that works anywhere). It makes every field typeable on the page and adds a bar, "Done editing — copy my text". Tell the user: open the page, click any outlined text and type, then press the button and paste the result here.
+**Build the prototype.**
+- Mark every text the user should write or check as a placeholder field with a stable key and a plain label: `<span data-ph="hero.title" data-ph-label="Headline">Text or [Headline]</span>`. In "Fill it in for me" and Just build it, the field holds your text; in "Leave placeholders", it holds the bracketed label. Real facts are always fields holding `[label]`, never an invented value. Pictures stay labelled grey boxes, such as `[photo: the bar]`.
+- Write all other fixed text (headings, sentences, button and menu labels) as ordinary HTML text: the editor makes it editable too.
+- Text that the page's own code changes while it runs (a timer, a temperature, a score, a result) goes in an element marked `data-rd-skip`.
+- Paste the whole of `prototype/edit-kit.js` from this skill's folder into one `<script id="rd-edit-kit">` element at the end of the page's body (inline, so the page stays a single file).
 
-**Just build it.** Build the final product (see Finish) at once. If real-fact fields are left, keep only those as fields, add the `rd-edit-kit` script, and tell the user which facts to fill in the same way.
+The editor outlines every piece of text, lets the user click and type, and shows a bar with the steps and a **Copy my text** button. A switch, "Use the page instead", turns editing off so buttons and links can be tried.
 
-**Finish.** When the user pastes `My R Designer text:` with its JSON, put each value in its field's place as ordinary text in the chosen fonts and styles. Then remove every `data-ph` and `data-ph-label` attribute, the field spans that only held text, and the `rd-edit-kit` script element. The result is the finished product with no editing parts left. A field the user left as its `[label]` stays visible as a placeholder; list those. Then run the guide's own final check (for Taste, `look.mjs`).
+**Tell the user, in these words or close to them:** "Open the page. Click any text and type to change it. When you're done, press **Copy my text** in the bar at the bottom, come back here, paste it into the chat (Ctrl+V, or ⌘+V on a Mac) and press **Enter**. I'll then build the finished version. If you're happy with the text as it is, just write 'finish'." Then list any placeholders still empty.
+
+**Finish.** When the user pastes `My R Designer text:` with its JSON (or says "finish"):
+- `fields`: put each value in place of its `data-ph` field.
+- `changes`: each item is `{was, now, in}` (and `occurrence` when the same text appears more than once): replace that text, in that element, with the new text.
+- Then remove every `data-ph`, `data-ph-label` and `data-rd-skip` attribute, the field spans that only held text, and the `rd-edit-kit` script element. Keep all styles, so the text appears in the chosen fonts.
+- The result is the finished product, with no editing parts left. A field still showing its `[label]` stays visible as a placeholder; list those. Then run the guide's own final check (for Taste, `look.mjs`).
 
 ## Rules for every guide
 
