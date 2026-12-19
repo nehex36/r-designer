@@ -4,14 +4,27 @@ A Claude Code plugin that helps you design websites, apps and UI. Ask Claude for
 
 ## ⬇️ Install
 
-> [!IMPORTANT]
-> ### 1. Copy &nbsp;→&nbsp; 2. Paste into a terminal &nbsp;→&nbsp; 3. Press Enter
->
-> ```
-> claude plugin marketplace add nehex36/r-designer; claude plugin install r-designer@r-designer
-> ```
->
-> **Windows:** PowerShell · **Mac:** Terminal. Then open Claude Code (or type `/reload-plugins`) and ask for a design.
+### 1. Copy, paste into a terminal and press Enter
+
+```
+claude plugin marketplace add nehex36/r-designer; claude plugin install r-designer@r-designer
+```
+
+**Windows:** PowerShell · **Mac:** Terminal
+
+### 2. In Claude Code, type in the chat
+
+```
+/reload-plugins
+```
+
+### 3. Type this, then your prompt
+
+```
+/r-designer:design
+```
+
+For example: `/r-designer:design build me a landing page for my bakery`
 
 ## How it works
 
