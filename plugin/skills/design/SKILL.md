@@ -116,11 +116,12 @@ Every build, whatever the mode, is first delivered as an **editable prototype**,
 - Mark every text the user should write or check as a placeholder field with a stable key and a plain label: `<span data-ph="hero.title" data-ph-label="Headline">Text or [Headline]</span>`. In "Fill it in for me" and Just build it, the field holds your text; in "Leave placeholders", it holds the bracketed label. Real facts are always fields holding `[label]`, never an invented value. Pictures stay labelled grey boxes, such as `[photo: the bar]`.
 - Write all other fixed text (headings, sentences, button and menu labels) as ordinary HTML text: the editor makes it editable too.
 - Text that the page's own code changes while it runs (a timer, a temperature, a score, a result) goes in an element marked `data-rd-skip`.
+- Set `lang` (and `dir="rtl"` for Hebrew) on `<html>`; the editor's bar follows it.
 - Paste the whole of `prototype/edit-kit.js` from this skill's folder into one `<script id="rd-edit-kit">` element at the end of the page's body (inline, so the page stays a single file).
 
-The editor outlines every piece of text, lets the user click and type, and shows a bar with the steps and a **Copy my text** button. A switch, "Use the page instead", turns editing off so buttons and links can be tried.
+The editor outlines every piece of text and lets the user click and type; while editing, buttons and links don't run. A small bar at the bottom, in the page's language (Hebrew or English), says what to do and has one **Copy** button.
 
-**Tell the user, in these words or close to them:** "Open the page. Click any text and type to change it. When you're done, press **Copy my text** in the bar at the bottom, come back here, paste it into the chat (Ctrl+V, or ⌘+V on a Mac) and press **Enter**. I'll then build the finished version. If you're happy with the text as it is, just write 'finish'." Then list any placeholders still empty.
+**Tell the user, in one or two short lines, in their language:** "Open the page and click any text to edit it. When you're done, press **Copy**, paste it here (Ctrl+V) and press Enter. Happy as it is? Write 'finish'." Then list any placeholders still empty.
 
 **Finish.** When the user pastes `My R Designer text:` with its JSON (or says "finish"):
 - `fields`: put each value in place of its `data-ph` field.

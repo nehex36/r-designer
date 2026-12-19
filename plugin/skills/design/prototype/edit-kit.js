@@ -5,7 +5,7 @@
    - Placeholders Claude marked as <span data-ph="key" data-ph-label="Label">…</span> are kept by key.
    - Every other visible text is made editable too and reported as {was, now} when changed.
    - Text that the page's own code changes while it runs: mark its element data-rd-skip.
-   The bar's "Edit text / Use the page" switch turns editing off to try buttons and links.
+   While editing, buttons and links don't run, so their text can be edited too.
    No network use; edits are kept in this browser (localStorage) until the page is rebuilt. */
 (() => {
   const SKIP = 'script,style,noscript,template,textarea,input,select,option,svg,canvas,iframe,code,pre,[data-rd-skip],#rd-bar,#rd-help,#rd-out';
@@ -41,105 +41,75 @@
   });
   if (!fields.length) return;
 
-  // 2. Style and controls.
+  // 2. Style and the bar: one short line in the page's language, one button.
+  const he = /^he|^iw/i.test(document.documentElement.lang || '') || document.documentElement.dir === 'rtl';
+  const T = he ? {
+    tip: 'אפשר לערוך כל טקסט: פשוט ללחוץ עליו ולהקליד. בסיום: ללחוץ על "העתקה", להדביק בצ׳אט עם Claude ‏(Ctrl+V) וללחוץ Enter.',
+    copy: 'העתקה', done: 'הועתק ✓ עכשיו להדביק בצ׳אט וללחוץ Enter', manual: 'ההעתקה נחסמה: ללחוץ Ctrl+C, להדביק בצ׳אט וללחוץ Enter'
+  } : {
+    tip: 'Click any text to edit it. When you’re done, press Copy, paste it into the Claude chat (Ctrl+V) and press Enter.',
+    copy: 'Copy', done: 'Copied ✓ Now paste it in the chat and press Enter', manual: 'Copying was blocked: press Ctrl+C, paste it in the chat and press Enter'
+  };
   const css = document.createElement('style');
   css.textContent = `
-    body.rd-editing [data-ph], body.rd-editing .rd-auto{outline:1px dashed rgba(31,79,216,.45);outline-offset:2px;border-radius:2px;cursor:text}
-    body.rd-editing [data-ph]{outline:2px dashed rgba(31,79,216,.7)}
-    body.rd-editing [data-ph]:focus, body.rd-editing .rd-auto:focus{outline:2px solid #1f4fd8;background:rgba(31,79,216,.07)}
-    body.rd-editing .rd-changed{outline-color:rgba(26,143,60,.8)!important}
-    #rd-bar{position:fixed;z-index:2147483647;left:50%;bottom:14px;transform:translateX(-50%);width:min(760px,calc(100vw - 20px));
-      background:#111;color:#fff;border-radius:14px;font:14px/1.4 system-ui,sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.3);padding:12px 14px}
-    #rd-bar .rd-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-    #rd-bar b{font-size:15px}#rd-bar .rd-count{color:#bbb;margin-left:auto}
-    #rd-bar ol{margin:6px 0 10px 18px;padding:0;color:#ddd}#rd-bar li{margin:1px 0}
-    #rd-bar kbd{background:#333;border-radius:4px;padding:0 5px;font:12px ui-monospace,Consolas,monospace}
-    #rd-bar button{font:inherit;font-weight:600;border:0;border-radius:9px;padding:9px 14px;cursor:pointer}
-    #rd-copy{background:#2f6bff;color:#fff}#rd-mode{background:#333;color:#fff}#rd-hide{background:transparent;color:#aaa;padding:4px 8px!important}
+    [data-ph], .rd-auto{outline:1px dashed rgba(31,79,216,.45);outline-offset:2px;border-radius:2px;cursor:text}
+    [data-ph]{outline:2px dashed rgba(31,79,216,.7)}
+    [data-ph]:focus, .rd-auto:focus{outline:2px solid #1f4fd8;background:rgba(31,79,216,.07)}
+    .rd-changed{outline-color:rgba(26,143,60,.85)!important}
+    #rd-bar{position:fixed;z-index:2147483647;left:50%;bottom:12px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 20px);
+      display:flex;gap:12px;align-items:center;background:#111;color:#eee;border-radius:12px;padding:8px 8px 8px 14px;
+      font:13px/1.35 system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+    #rd-bar[dir=rtl]{padding:8px 14px 8px 8px}
+    #rd-bar button{font:inherit;font-weight:600;border:0;border-radius:8px;padding:8px 16px;cursor:pointer;background:#2f6bff;color:#fff;white-space:nowrap}
     #rd-bar button:focus-visible{outline:3px solid #8fb0ff;outline-offset:2px}
-    #rd-msg{margin-top:8px;padding:8px 10px;border-radius:8px;background:#1d3a1f;color:#c9f5cf;display:none}
-    #rd-out{width:100%;height:120px;margin-top:8px;font:12px ui-monospace,Consolas,monospace;border-radius:8px;display:none}
-    #rd-bar.rd-small ol, #rd-bar.rd-small #rd-msg{display:none!important}`;
+    #rd-out{position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none;border:0;padding:0;resize:none}`;
   document.head.appendChild(css);
-  document.body.classList.add('rd-editing');
 
-  const bar = document.createElement('div'); bar.id = 'rd-bar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Text editor');
-  bar.innerHTML = `
-    <div class="rd-row"><b>Edit the text</b><span class="rd-count"></span><button type="button" id="rd-hide" aria-expanded="true">Hide help</button></div>
-    <ol>
-      <li>Click any text on the page and type. Changed text turns green.</li>
-      <li>When you're done, press <b>Copy my text</b>.</li>
-      <li>Go back to the Claude chat, paste it (<kbd>Ctrl</kbd>+<kbd>V</kbd>, on a Mac <kbd>⌘</kbd>+<kbd>V</kbd>) and press <kbd>Enter</kbd>. Claude then builds the finished version.</li>
-    </ol>
-    <div class="rd-row"><button type="button" id="rd-copy">Copy my text</button><button type="button" id="rd-mode" aria-pressed="false">Use the page instead</button></div>
-    <div id="rd-msg" role="status" aria-live="polite"></div>
-    <textarea id="rd-out" readonly aria-label="Your text: copy all of it and paste it into the Claude chat"></textarea>`;
-  document.body.appendChild(bar);
-  const $ = id => bar.querySelector('#' + id);
-  const count = bar.querySelector('.rd-count');
+  const bar = document.createElement('div'); bar.id = 'rd-bar'; bar.dir = he ? 'rtl' : 'ltr';
+  bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', he ? 'עריכת טקסט' : 'Text editor');
+  const tip = document.createElement('span'); tip.textContent = T.tip;
+  const btn = document.createElement('button'); btn.type = 'button'; btn.textContent = T.copy;
+  const out = document.createElement('textarea'); out.id = 'rd-out'; out.readOnly = true; out.tabIndex = -1; out.setAttribute('aria-hidden', 'true');
+  bar.append(tip, btn); document.body.append(out, bar);
 
   // 3. Make fields editable; restore saved edits.
-  let editing = true;
-  const setEditable = on => fields.forEach(f => {
-    f.el.contentEditable = on ? 'plaintext-only' : 'false';
-    if (on && f.el.contentEditable !== 'plaintext-only') f.el.contentEditable = 'true';
-    f.el.spellcheck = on;
-    if (on) { f.el.setAttribute('role', 'textbox'); f.el.setAttribute('aria-label', f.label); } else { f.el.removeAttribute('role'); }
-  });
   fields.forEach(f => {
+    f.el.contentEditable = 'plaintext-only';
+    if (f.el.contentEditable !== 'plaintext-only') f.el.contentEditable = 'true';
+    f.el.spellcheck = true;
+    f.el.setAttribute('role', 'textbox'); f.el.setAttribute('aria-label', f.label);
     if (saved[f.key] != null) f.el.textContent = saved[f.key];
     f.el.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); f.el.blur(); } });
     f.el.addEventListener('input', update);
   });
   // While editing, links and buttons don't navigate, submit or run.
   document.addEventListener('click', e => {
-    if (!editing || e.target.closest('#rd-bar')) return;
+    if (e.target.closest('#rd-bar')) return;
     if (e.target.closest('a,button,[role=button],label,summary')) { e.preventDefault(); e.stopPropagation(); }
   }, true);
-  setEditable(true);
 
   const now = f => f.el.textContent.replace(/\s+/g, ' ').trim();
   function update() {
-    let changed = 0; const s = {};
-    fields.forEach(f => {
-      const c = now(f) !== f.was; f.el.classList.toggle('rd-changed', c);
-      if (c) { changed++; s[f.key] = f.el.textContent; }
-    });
-    const open = fields.filter(f => f.marked && /^\[.*\]$/.test(now(f))).length;
-    count.textContent = `${changed} changed` + (open ? ` · ${open} placeholder${open > 1 ? 's' : ''} still empty` : '');
+    const s = {};
+    fields.forEach(f => { const c = now(f) !== f.was; f.el.classList.toggle('rd-changed', c); if (c) s[f.key] = f.el.textContent; });
     try { localStorage.setItem(store, JSON.stringify(s)); } catch (e) {}
   }
   update();
 
-  $('rd-mode').onclick = () => {
-    editing = !editing; setEditable(editing);
-    document.body.classList.toggle('rd-editing', editing);
-    $('rd-mode').textContent = editing ? 'Use the page instead' : 'Back to editing text';
-    $('rd-mode').setAttribute('aria-pressed', String(!editing));
-  };
-  $('rd-hide').onclick = () => {
-    const small = bar.classList.toggle('rd-small');
-    $('rd-hide').textContent = small ? 'Show help' : 'Hide help';
-    $('rd-hide').setAttribute('aria-expanded', String(!small));
-  };
-
   // 4. Copy: placeholders by key, every other change as {was, now}.
-  $('rd-copy').onclick = async () => {
-    const out = { fields: {}, changes: [] };
+  btn.onclick = async () => {
+    const data = { fields: {}, changes: [] };
     fields.forEach(f => {
-      if (f.marked) out.fields[f.key] = now(f);
-      else if (now(f) !== f.was) out.changes.push({ was: f.was, now: now(f), in: f.where, ...(f.nth > 1 ? { occurrence: f.nth } : {}) });
+      if (f.marked) data.fields[f.key] = now(f);
+      else if (now(f) !== f.was) data.changes.push({ was: f.was, now: now(f), in: f.where, ...(f.nth > 1 ? { occurrence: f.nth } : {}) });
     });
-    const text = 'My R Designer text:\n' + JSON.stringify(out, null, 1);
-    const ta = $('rd-out'); ta.value = text;
-    const msg = $('rd-msg'); msg.style.display = 'block';
-    try {
-      await navigator.clipboard.writeText(text);
-      ta.style.display = 'none';
-      msg.textContent = 'Copied! Now go to the Claude chat, paste it (Ctrl+V / ⌘+V) and press Enter.';
-    } catch (e) {
-      ta.style.display = 'block'; ta.focus(); ta.select();
-      msg.textContent = 'Your browser blocked automatic copying. The text below is selected: press Ctrl+C (⌘+C), then paste it into the Claude chat and press Enter.';
-    }
+    const text = 'My R Designer text:\n' + JSON.stringify(data, null, 1);
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {}
+    if (!ok) { out.value = text; out.select(); try { ok = document.execCommand('copy'); } catch (e) {} }
+    tip.textContent = ok ? T.done : T.manual;
+    btn.textContent = ok ? T.copy + ' ✓' : T.copy;
+    if (!ok) { out.focus(); out.select(); }
+    setTimeout(() => { tip.textContent = T.tip; btn.textContent = T.copy; }, 6000);
   };
 })();
