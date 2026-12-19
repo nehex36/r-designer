@@ -23,6 +23,50 @@ R Designer has 32 catalogues, about 3,000 choices in all: brand styles, Taste's 
 4. For live previews (effects, backgrounds, motion, moments, icons, diagrams, objects, expressive type), start Taste's local server first: `node "<skill>/guides/taste/scripts/effects.mjs" serve --port 5230` (127.0.0.1 only); the page's "Live preview" links then work. Stop it when the user is done.
 5. Look up every chosen ID in `<skill>/pickers/catalogue.json`. A layout ID that Taste's `--all` list doesn't allow: say so and offer the 3 closest allowed ones.
 
+
+## Behaviour
+
+Asked after the design, for every interactive part (see "The behaviour rounds" in the skill). For each part, ask only what is still open. Options are concrete behaviours, such as "Stays highlighted until pressed again" or "Springs back right away".
+
+**Buttons and toggles**
+- What happens when it's pressed? Which other parts change with it (counters, lists, totals)?
+- Does it stay on until pressed again (a toggle), or spring back right away?
+- Is it ever disabled or hidden, and when? Can it be pressed twice in a row?
+- Feedback: nothing / a short animation / a message (toast) / a sound. For how long?
+- While working (saving, loading): a spinner, "Saving…", or instant?
+
+**Removing, overwriting, resetting**
+- Ask first ("Are you sure?"), offer Undo for a few seconds, or neither?
+- Can it be brought back later (a trash or history), or is it gone?
+
+**Forms and fields**
+- Which fields are required? What does each accept (numbers only, a range, a date, a length)?
+- When are mistakes shown: while typing, on leaving the field, or on submit? What does the message say?
+- After submitting: clear the form, close it, or keep it open? Where does the new item appear?
+
+**Lists, cards and filters**
+- Order: newest, oldest, A–Z, most urgent, or the user can choose?
+- What shows when the list is empty? When a filter finds nothing?
+- What does tapping an item do: open a panel, a new page, expand in place?
+- Many items: scroll, "Show more", or pages? Can items be searched, sorted, dragged?
+
+**Panels, dialogs and menus**
+- Open as a side panel, a pop-up in the middle, or a full screen on phones?
+- How do they close: a close button, clicking outside, Escape, swiping down?
+
+**Time and state**
+- What is saved between visits (in this browser), and what resets?
+- Anything that changes by itself (a timer, a countdown, "overdue"): when, and how is it shown?
+- Several people or devices: shared, or each separate? (Without a server, data stays in one browser.)
+
+**Phone and keyboard**
+- Any swipes or long-presses? Any keyboard shortcuts?
+- Where do the main buttons sit on a phone (top, bottom, floating)?
+
+**Sites and pages**
+- Navigation: a sticky top bar, a menu button on phones, smooth scrolling to sections?
+- External links: same tab or new tab? Contact and booking buttons: open a form, email, phone, WhatsApp, or a booking site (which)?
+
 ---
 
 ## 1. Website, landing page, product page, portfolio

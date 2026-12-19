@@ -38,7 +38,8 @@ Find out what is known and what is missing, using `intake/CHECKLISTS.md` in this
 **What to ask.** Keep asking until you could fill every slot of the picker that matters for this kind of project, and every other item on the checklist, with confidence:
 - the content items (what it does or is for, who it is for, the main action, inputs and results, language, scope);
 - every catalogue the checklist's section for this kind names (in `backticks`), in the checklist's order;
-- the design questions that aren't catalogues (heading lettering, number of sections, wordmark, and so on).
+- the design questions that aren't catalogues (heading lettering, number of sections, wordmark, and so on);
+- then how everything works (the behaviour rounds below).
 
 Never ask what the request, the spec or the files already answer. Real facts are asked as content questions; if the user doesn't have them, they become placeholders.
 
@@ -50,11 +51,20 @@ Never ask what the request, the spec or the files already answer. Real facts are
 - In the first call, add one line before it: "Type 'just build it' any time and I'll decide the rest."
 - A skipped question stays open: ask it again once in a later round, worded differently. If it's skipped again, a design choice uses the **placeholder look** (white and light-grey surfaces, near-black text, one mid-grey accent, `system-ui` type, no effects, no animation, marked `/* placeholder look: <choice> not chosen */`) and a text or fact becomes a placeholder field.
 
+**The behaviour rounds (required, after the design).** When the look is planned and before the text question, plan how everything works. Never skip this for anything with buttons, links, forms, lists or anything that changes on screen (for a plain one-page site with only links, one short round is enough).
+1. List to yourself every interactive part the plan now has: each button, toggle, tab, filter, form and field, list or card, menu, dialog, link, timer, counter and saved value.
+2. For each one, go through "Behaviour" in `intake/CHECKLISTS.md` and find what is still open: what a click does; whether it stays on (a toggle) or springs back; whether it is disabled sometimes; what it looks like while working, after success and on error; confirm or undo for anything that removes or overwrites; what other parts change with it; what is saved and for how long; what happens with nothing, one, many or too much; keyboard and phone use.
+3. Ask about what is open, in rounds of up to 10 under the same rules as above (independent questions in one pop-up; every option fits every earlier answer, including the design). Name the part in each question, such as "When you press **Watered** on a plant:". Offer concrete behaviours as options, never vague ones.
+4. Answers raise new questions (if "Watered" can be undone, for how long?). After each round, list again what is still open and ask another round. Keep going, round after round, until every interactive part's behaviour is settled. There is no limit on rounds; the user can say "just build it" to let you decide the rest.
+5. In Follow my spec, behaviours the spec already describes are not asked again.
+
+Then sum up the behaviours in a short list ("**Watered**: marks today, shows an undo toast for 5 seconds, moves the plant down the list") and build exactly that. In Just build it mode, decide these yourself the same careful way.
+
 **The text question.** When the planning is done, ask one last pop-up, "Who writes the text?":
 - "Fill it in for me" — "Write the name, headings, sentences and labels. I can change any of them on the prototype page."
 - "Leave placeholders" — "Show empty labelled fields; I'll type the text on the prototype page."
 
-Before building, say in two or three lines what you are building and what you chose, in plain words.
+Before building, say in a few lines what you are building, what you chose, and the behaviour list, in plain words.
 
 ## Answers → parts
 
