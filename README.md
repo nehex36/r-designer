@@ -10,7 +10,7 @@ A Claude Code plugin for designing web pages, apps and UI. It adds one skill tha
 
 Made by me, including 50 original brand style files. Built on open-source work by Leonxlnx, Vercel and VoltAgent: see [Credits](#credits).
 
-Cost: about 125 tokens per conversation while idle, about 2,000 when it loads, plus the one guide it opens and, with project files, one short Sonnet scout run.
+Cost: about 125 tokens per conversation while idle, about 3,500 when it loads (menu and checklists), plus the one guide it opens and, with project files, one short Sonnet scout run.
 
 ## Install
 

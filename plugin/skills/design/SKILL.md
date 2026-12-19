@@ -26,6 +26,7 @@ Otherwise ask with the AskUserQuestion tool:
 - A round holds at most 10 questions. The tool takes at most 4 per call, so a round is up to 3 calls in a row (4 + 4 + 2).
 - Ask foundational questions first (what it is for, who it is for, the main action, the kind of look), then the ones that depend on them. Questions in the same call must not depend on each other; put a dependent question in a later call.
 - Write each call only after reading the answers to the previous one. Don't plan the later calls in advance: rewrite their questions and options so every option fits what the user already chose, drop questions the answers made pointless, and never offer an option that contradicts an earlier answer. For example, after "luxury bakery, dark and elegant", don't offer "playful pastel" as a colour option.
+- Take the questions and options from the checklist. Every option maps to an input of a part (the `→` in the checklist), so the answer can be passed on as it is. Word options in plain language, never as flags. When a question has more inputs than fit in 4 options, offer the 3 that fit the answers so far best; "Other" covers the rest.
 - Each question gets 2 to 4 short options (the tool adds "Other" for the user's own answer). Put your recommended option first and mark it "(Recommended)", recommending what fits the answers so far.
 - In the first call of every round, make the last option of the first question: "Just build it" — "Skip the rest of the questions and use sensible defaults."
 - If the user picks "Just build it" or types something like it, stop asking at once and build with defaults.
@@ -33,6 +34,29 @@ Otherwise ask with the AskUserQuestion tool:
 - Real facts the user didn't give and didn't want to give become placeholders, not inventions.
 
 Before building, say in one or two lines what you are building and with which defaults.
+
+## Answers → parts
+
+Pass every answer to the part it belongs to, as the checklist's `→` says. The user's answers always beat a guide's own defaults and draws.
+
+| Answer | Goes to |
+|---|---|
+| Kind of site | Taste's `style.mjs <kind>` |
+| Purpose, distinctive facts, main action | Taste's brief: `style.mjs <kind> "<trade, distinctive facts, desired action>"` (written in English or German) |
+| Images | Taste's `--media …`, `--single`, and `--image <file>` for each of the user's photos |
+| Brand look | that brand's `guides/styles/<folder>/DESIGN.md`: its colours, type, radii and components replace Taste's picks |
+| Colours (no images, no brand) | Taste's `--light RRGGBB,…` |
+| Heading lettering | Taste's `--display …` |
+| See alternatives | Taste's `--count 3 --sheet`; show them, then continue with `--from <chosen id> --start` |
+| Sections | replaces Taste's `sequence.txt` and its eight-section minimum |
+| Language | Taste's `--words` `lang`; the copywriting guide writes in it |
+| Real facts | Taste's `--words` (`title`, `brand`, `context`, `menu`, `action`) and the page text |
+| Missing facts | visible placeholders such as `[your price]` |
+| App answers (where used, look, extras, saving, name) | the "Apps and tools" build below |
+| Review focus, files | `ui-review`'s file pattern and which guides run |
+| Fidelity, code, content (screenshots) | `image-to-code` |
+
+At the end, list every placeholder you left so the user knows what to fill in.
 
 ## 3. Build
 
