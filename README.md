@@ -8,7 +8,7 @@ A Claude Code plugin for designing web pages, apps and UI. It adds one skill tha
 - **UI review**: Vercel's accessibility and UX checklist
 - **Screenshot to code**: rebuild a page from an image
 
-Made by Roy, including 50 original brand style files. Built on open-source work by Leonxlnx, Vercel and VoltAgent: see [Credits](#credits).
+Made by me, including 50 original brand style files. Built on open-source work by Leonxlnx, Vercel and VoltAgent: see [Credits](#credits).
 
 Cost: about 80 tokens per conversation while idle, about 1,000 when it loads, plus the one guide it opens.
 
@@ -54,7 +54,7 @@ Before sharing, R Designer was scanned with NVIDIA SkillSpector (static mode). T
 
 ## Credits
 
-R Designer is put together by Roy, who wrote the router skill and the 50 *R Designer original* style files. Most of the kit is other people's open-source work, included unchanged under their MIT licences. Thank you to:
+R Designer is put together by me, I wrote the router skill and the 50 *R Designer original* style files. Most of the kit is other people's open-source work, included unchanged under their MIT licences. Thank you to:
 
 - **Leonxlnx**: [taste-skill](https://github.com/Leonxlnx/taste-skill) (Taste 2.6 and the copywriting guide) and [imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) (screenshot to code)
 - **Vercel**: [agent-skills](https://github.com/vercel-labs/agent-skills) (Web Interface Guidelines review)
