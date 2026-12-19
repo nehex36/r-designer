@@ -6,6 +6,8 @@
    - Every other visible text is made editable too and reported as {was, now} when changed.
    - Text that the page's own code changes while it runs: mark its element data-rd-skip.
    While editing, buttons and links don't run, so their text can be edited too.
+   With data-mode="pane" on the script element (the page is open in Claude's own browser
+   pane), the bar has no Copy button: Claude reads the edits itself with rdEditKit.collect().
    No network use; edits are kept in this browser (localStorage) until the page is rebuilt. */
 (() => {
   const SKIP = 'script,style,noscript,template,textarea,input,select,option,svg,canvas,iframe,code,pre,[data-rd-skip],#rd-bar,#rd-help,#rd-out';
@@ -42,12 +44,15 @@
   if (!fields.length) return;
 
   // 2. Style and the bar: one short line in the page's language, one button.
+  const pane = (document.getElementById('rd-edit-kit') || {}).dataset?.mode === 'pane';
   const he = /^he|^iw/i.test(document.documentElement.lang || '') || document.documentElement.dir === 'rtl';
   const T = he ? {
     tip: 'אפשר לערוך כל טקסט: פשוט ללחוץ עליו ולהקליד. בסיום: ללחוץ על "העתקה", להדביק בצ׳אט עם Claude ‏(Ctrl+V) וללחוץ Enter.',
+    pane: 'אפשר לערוך כל טקסט: פשוט ללחוץ עליו ולהקליד. בסיום: לחזור לצ׳אט וללחוץ "סיום".',
     copy: 'העתקה', done: 'הועתק ✓ עכשיו להדביק בצ׳אט וללחוץ Enter', manual: 'ההעתקה נחסמה: ללחוץ Ctrl+C, להדביק בצ׳אט וללחוץ Enter'
   } : {
     tip: 'Click any text to edit it. When you’re done, press Copy, paste it into the Claude chat (Ctrl+V) and press Enter.',
+    pane: 'Click any text to edit it. When you’re done, go back to the chat and press Finish.',
     copy: 'Copy', done: 'Copied ✓ Now paste it in the chat and press Enter', manual: 'Copying was blocked: press Ctrl+C, paste it in the chat and press Enter'
   };
   const css = document.createElement('style');
@@ -67,10 +72,11 @@
 
   const bar = document.createElement('div'); bar.id = 'rd-bar'; bar.dir = he ? 'rtl' : 'ltr';
   bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', he ? 'עריכת טקסט' : 'Text editor');
-  const tip = document.createElement('span'); tip.textContent = T.tip;
+  const tip = document.createElement('span'); tip.textContent = pane ? T.pane : T.tip;
   const btn = document.createElement('button'); btn.type = 'button'; btn.textContent = T.copy;
   const out = document.createElement('textarea'); out.id = 'rd-out'; out.readOnly = true; out.tabIndex = -1; out.setAttribute('aria-hidden', 'true');
-  bar.append(tip, btn); document.body.append(out, bar);
+  if (pane) bar.append(tip); else bar.append(tip, btn);
+  document.body.append(out, bar);
 
   // 3. Make fields editable; restore saved edits.
   fields.forEach(f => {
@@ -96,20 +102,24 @@
   }
   update();
 
-  // 4. Copy: placeholders by key, every other change as {was, now}.
-  btn.onclick = async () => {
+  // 4. Collect: placeholders by key, every other change as {was, now}.
+  const collect = () => {
     const data = { fields: {}, changes: [] };
     fields.forEach(f => {
       if (f.marked) data.fields[f.key] = now(f);
       else if (now(f) !== f.was) data.changes.push({ was: f.was, now: now(f), in: f.where, ...(f.nth > 1 ? { occurrence: f.nth } : {}) });
     });
-    const text = 'My R Designer text:\n' + JSON.stringify(data, null, 1);
+    return data;
+  };
+  window.rdEditKit = { collect };
+  btn.onclick = async () => {
+    const text = 'My R Designer text:\n' + JSON.stringify(collect(), null, 1);
     let ok = false;
     try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {}
     if (!ok) { out.value = text; out.select(); try { ok = document.execCommand('copy'); } catch (e) {} }
     tip.textContent = ok ? T.done : T.manual;
     btn.textContent = ok ? T.copy + ' ✓' : T.copy;
     if (!ok) { out.focus(); out.select(); }
-    setTimeout(() => { tip.textContent = T.tip; btn.textContent = T.copy; }, 6000);
+    setTimeout(() => { tip.textContent = pane ? T.pane : T.tip; btn.textContent = T.copy; }, 6000);
   };
 })();

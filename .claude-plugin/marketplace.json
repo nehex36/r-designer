@@ -7,7 +7,7 @@
       "name": "r-designer",
       "source": "./plugin",
       "description": "R Designer: a design skill that asks what it needs before building (with a Sonnet scout for project files). Taste 2.6 design rules, interface copywriting, 134 brand styles, Vercel UI review and screenshot-to-code.",
-      "version": "1.8.1"
+      "version": "1.9.0"
     }
   ]
 }

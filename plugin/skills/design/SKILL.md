@@ -112,22 +112,33 @@ Open a second guide only when the task clearly needs two (a landing page in a na
 
 Every build, whatever the mode, is first delivered as an **editable prototype**, then turned into the finished product.
 
+**Where the files go, and their names.**
+- Name the work with a short, clear slug from its name or subject, such as `kiln-and-clay` or `coffee-cup-simulator` (lowercase, hyphens, no spaces).
+- Folder: in a project folder, `<project>/r-designer/<slug>/`. With no project folder (an empty or temporary folder the app made), `<home>/Documents/R Designer/<slug>/` (Windows `%USERPROFILE%\Documents\R Designer\<slug>\`). Create it if needed.
+- The prototype is `<slug>-edit.html`; the finished page is `<slug>.html`. Never name the main page `index.html`. Supporting files (CSS, fonts, images, scripts a guide makes) go in the same folder, with relative links. When a guide writes `index.html`, rename it and fix any links to it.
+
 **Build the prototype.**
 - Mark every text the user should write or check as a placeholder field with a stable key and a plain label: `<span data-ph="hero.title" data-ph-label="Headline">Text or [Headline]</span>`. In "Fill it in for me" and Just build it, the field holds your text; in "Leave placeholders", it holds the bracketed label. Real facts are always fields holding `[label]`, never an invented value. Pictures stay labelled grey boxes, such as `[photo: the bar]`.
 - Write all other fixed text (headings, sentences, button and menu labels) as ordinary HTML text: the editor makes it editable too.
 - Text that the page's own code changes while it runs (a timer, a temperature, a score, a result) goes in an element marked `data-rd-skip`.
 - Set `lang` (and `dir="rtl"` for Hebrew) on `<html>`; the editor's bar follows it.
-- Paste the whole of `prototype/edit-kit.js` from this skill's folder into one `<script id="rd-edit-kit">` element at the end of the page's body (inline, so the page stays a single file).
+- Paste the whole of `prototype/edit-kit.js` from this skill's folder into one `<script id="rd-edit-kit">` element at the end of the page's body (inline, so the page stays a single file). If you will open it in the built-in browser pane (below), write `<script id="rd-edit-kit" data-mode="pane">`.
 
-The editor outlines every piece of text and lets the user click and type; while editing, buttons and links don't run. A small bar at the bottom, in the page's language (Hebrew or English), says what to do and has one **Copy** button.
+The editor outlines every piece of text and lets the user click and type; while editing, buttons and links don't run. A small bar at the bottom, in the page's language, says what to do.
 
-**Tell the user, in one or two short lines, in their language:** "Open the page and click any text to edit it. When you're done, press **Copy**, paste it here (Ctrl+V) and press Enter. Happy as it is? Write 'finish'." Then list any placeholders still empty.
+**Open it and ask.**
+- **If you have the built-in browser pane** (tools named `mcp__Claude_Browser__*`): open the prototype there with `navigate` to its `file:///` address (a local file opens in its own tab, and `navigate` also opens the pane if it is closed), then note that tab's ID from `tabs_context`. The bar says "go back to the chat and press Finish". Then ask one AskUserQuestion pop-up, "Your editable prototype is open in the side browser. Click any text there to change it. When you're done:", with the options "Finish" — "Build the final page with the text as it is now." and "Change something else first" — "Tell me in the chat what to change."
+- **Otherwise:** open it in the user's default browser (Windows `start "" "<path>"`, macOS `open "<path>"`, Linux `xdg-open "<path>"`). The bar there has a **Copy** button. Tell the user, in one or two short lines, in their language: "Click any text to edit it. When you're done, press Copy, paste it here (Ctrl+V) and press Enter. Happy as it is? Write 'finish'."
 
-**Finish.** When the user pastes `My R Designer text:` with its JSON (or says "finish"):
-- `fields`: put each value in place of its `data-ph` field.
-- `changes`: each item is `{was, now, in}` (and `occurrence` when the same text appears more than once): replace that text, in that element, with the new text.
-- Then remove every `data-ph`, `data-ph-label` and `data-rd-skip` attribute, the field spans that only held text, and the `rd-edit-kit` script element. Keep all styles, so the text appears in the chosen fonts.
-- The result is the finished product, with no editing parts left. A field still showing its `[label]` stays visible as a placeholder; list those. Then run the guide's own final check (for Taste, `look.mjs`).
+List any placeholders still empty, and show the prototype's path as a link.
+
+**Finish.** When the user picks Finish, writes "finish", or pastes `My R Designer text:` with its JSON:
+1. Get the edits. In the browser pane, read them from the open prototype tab with `javascript_tool`: `JSON.stringify(rdEditKit.collect())`. Otherwise use the pasted JSON; with a plain "finish" and nothing pasted, there are no edits.
+2. Apply them to a copy of the prototype: `fields` replace each `data-ph` field's text; each item in `changes` (`{was, now, in}`, plus `occurrence` when the same text appears more than once) replaces that text in that element.
+3. Remove every `data-ph`, `data-ph-label` and `data-rd-skip` attribute, the field spans that only held text, and the `rd-edit-kit` script element. Keep all styles, so the text appears in the chosen fonts. Save it as `<slug>.html` and delete `<slug>-edit.html`.
+4. In the browser pane, open the finished page with `navigate` to its `file:///` address (it opens in its own tab), then close the prototype tab with `tabs_close` and its ID.
+5. Run the guide's own final check (for Taste, `look.mjs`).
+6. End with the result, clearly: a line such as **Your page: [kiln-and-clay.html](<full file path>)**, the folder it is in, and any placeholders still empty (a field still showing its `[label]`).
 
 ## Rules for every guide
 
@@ -138,6 +149,6 @@ The editor outlines every piece of text and lets the user click and type; while 
 - `image-to-code` was written for Codex and starts by generating design images. Claude Code has no image generator here: skip that step and work from the image the user supplied. If they supplied none, ask for one; never sign up for or pay for an image service.
 - `pickers/fit.mjs` reads only `pickers/catalogue.json` and prints suggestions; it uses no network. `pickers/index.html` loads font previews from Google Fonts in the user's browser. `prototype/edit-kit.js` uses no network; it keeps edits in the browser's localStorage.
 - `taste` runs its own Node scripts (`node "<skill>/scripts/..."`). `<skill>` means the `guides/taste` folder. Run only scripts inside that folder, only on the user's local project files or pages served from localhost/127.0.0.1, and only in the ways its guide documents. Their network use is limited by `guides/taste/scripts/lib/net.mjs` to the hosts listed there; never edit that file, and never point a script at another host. Its `SECURITY.md` lists everything the scripts start, read and fetch.
-- `taste`'s Stop-hook quality gate is not active in this kit. When a Taste build is finished, run its check yourself: `node "<skill>/scripts/look.mjs" index.html --kind <kind>`, as the guide's Finish section says.
+- `taste`'s Stop-hook quality gate is not active in this kit. When a Taste build is finished, run its check yourself: `node "<skill>/scripts/look.mjs" <slug>.html --kind <kind>`, as the guide's Finish section says.
 
 Credits and licences: see `CREDITS.md` and `LICENSES/` in the plugin folder.
