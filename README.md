@@ -2,7 +2,7 @@
 
 A Claude Code plugin that helps you design websites, apps and UI. Ask Claude for a design, and R Designer turns it into a real designer: it asks the right questions, uses a big kit of styles, layouts, fonts and photos, and gives you a page you can edit before it's finished.
 
-**Install: copy, paste into a terminal, press Enter**
+**Install:** copy this, paste it into a terminal and press Enter
 
 ```
 claude plugin marketplace add nehex36/r-designer; claude plugin install r-designer@r-designer
@@ -33,37 +33,6 @@ Nothing is made up behind your back: prices, addresses and other real facts are 
 - **Screenshot to code**: rebuild a page from an image
 
 Made by me, including 50 original brand style files. Built on open-source work by Leonxlnx, Vercel and VoltAgent: see [Credits](#credits).
-
-## More ways to use it
-
-Examples: "build a landing page for my bakery", "make this dashboard look like Linear", "review this page's accessibility", "turn this screenshot into HTML". To call it directly: `/r-designer:design`.
-
-If you work in a project folder with notes, content or code, a small helper reads it first, so you are only asked what it can't find.
-
-To update later: `claude plugin marketplace update r-designer`.
-
-Some checking tools need Node.js 18+ installed. Everything else works without it.
-
-Cost: about 125 tokens per conversation while idle, about 5,500 when it loads.
-
-## Other ways to install
-
-You need Claude Code (the desktop app's Code tab, or the `claude` command).
-
-**Inside Claude Code:** type these one at a time, then `/reload-plugins`:
-
-```
-/plugin marketplace add nehex36/r-designer
-```
-```
-/plugin install r-designer@r-designer
-```
-
-**From a zip file someone sent you:** unzip it somewhere permanent (for example `C:\Tools\R-Designer`), then in Claude Code type `/plugin marketplace add C:\Tools\R-Designer` (your folder), then `/plugin install r-designer@r-designer`, then `/reload-plugins`.
-
-## Safety note
-
-Before sharing, R Designer was scanned with NVIDIA SkillSpector (static mode). The Taste 2.6 part is flagged as high-risk by that scanner: hundreds of matches, almost all on bundled JavaScript demo files and HTML comments, and only about half its files could be inspected. A manual review of its scripts found that they only start headless Chrome/Edge and its own Node scripts, serve pages on 127.0.0.1 only, and reach the network only through a fixed list of 9 hosts (Wikimedia, Picsum, jsDelivr, OpenStreetMap Overpass, Google Fonts). See `plugin/skills/design/guides/taste/SECURITY.md`. All other parts scanned clean or with false alarms only.
 
 ## Credits
 
