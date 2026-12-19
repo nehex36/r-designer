@@ -1,6 +1,6 @@
 # R Designer
 
-A Claude Code plugin for designing web pages, apps and UI. It adds one skill that loads automatically when you design something, then opens only the part it needs:
+A Claude Code plugin for designing web pages, apps and UI. It adds one skill that loads automatically when you design something. Before building, it checks what it already knows and asks you what is missing: pop-up questions with options, at most 10 per round. Say "just build it" at any point to skip them. Then it opens only the part it needs:
 
 - **design rules for good-looking pages**, with checking tools and a photo and icon library
 - **rules for headings**, buttons, forms and error messages
@@ -10,7 +10,7 @@ A Claude Code plugin for designing web pages, apps and UI. It adds one skill tha
 
 Made by me, including 50 original brand style files. Built on open-source work by Leonxlnx, Vercel and VoltAgent: see [Credits](#credits).
 
-Cost: about 80 tokens per conversation while idle, about 1,000 when it loads, plus the one guide it opens.
+Cost: about 125 tokens per conversation while idle, about 2,000 when it loads, plus the one guide it opens and, with project files, one short Haiku scout run.
 
 ## Install
 
@@ -44,7 +44,7 @@ Or ask Claude in the Code tab: "install the plugin marketplace in C:\Tools\R-Des
 
 ## Use
 
-Just ask for design work: "build a landing page for my bakery", "make this dashboard look like Linear", "review this page's accessibility", "turn this screenshot into HTML". To call it directly: `/r-designer:design`.
+Just ask for design work. If you work in a project folder with notes, content or code, a cheap Haiku "scout" agent reads it first, so you are only asked what it cannot find. Real facts like prices, names and addresses are never made up: you are asked, or you get a visible placeholder. Examples: "build a landing page for my bakery", "make this dashboard look like Linear", "review this page's accessibility", "turn this screenshot into HTML". To call it directly: `/r-designer:design`.
 
 Taste's checking tools need Node.js 18+ installed. Everything else works without it.
 
