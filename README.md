@@ -18,7 +18,7 @@ claude plugin marketplace add nehex36/r-designer; claude plugin install r-design
 /reload-plugins
 ```
 
-## How to use it
+## ❓ How to use it
 
 Type this, then your prompt with all the details about what you're building:
 
