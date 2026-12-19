@@ -5,8 +5,8 @@ What R Designer needs to know before building, by kind of project. Used by the `
 How to read each list:
 
 - **Must know**: the result changes a lot with the answer and it can't be safely guessed. Ask if missing.
-- **Decide**: has a sensible default, but the user wants to choose. Ask every Decide item the request or files don't already answer (in rounds of at most 10). Use the default only if the user skips.
-- **Real facts**: facts about the real world (names, prices, addresses, people, numbers, quotes). Never invent them. Ask, take them from the user's files, or put a visible placeholder such as `[your price]`.
+- **Decide**: the user chooses. Ask every Decide item the request or files don't already answer (in rounds of at most 10). An option marked **(default)** is what Claude uses in **just build it** mode only. In **answers only** mode (the normal mode), an unanswered item becomes a placeholder: bracketed text, a labelled grey box, or the placeholder look (see the skill).
+- **Real facts**: facts about the real world (names, prices, addresses, people, numbers, quotes). Never invent them, in either mode. Ask, take them from the user's files, or put a visible placeholder such as `[your price]`.
 - **Parts**: which guides of the kit to open.
 
 Every question is written as `→ input`: the option the user picks is a value that a part of the kit accepts, shown here after the arrow. Offer only options that map to an input (plus the tool's own "Other"). Word the options in plain language, never as flags; keep the arrow for yourself. If the user types their own answer, map it to the nearest input and say which one you used.

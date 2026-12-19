@@ -37,8 +37,8 @@ KNOWN
 - <item>: <value> (source: request | path)
 
 TO DECIDE  (foundational first, then dependent)
-- Q1 <question in plain words> | options: <2 to 4 short options> | default if skipped: <default>
-- Q2 <question> | depends on: Q1 (<how its options change with Q1's answer>) | options if <Q1 answer>: <…> | default: <default>
+- Q1 <question in plain words> | options: <2 to 4 short options> | default (used only if the user says just build it): <default>
+- Q2 <question> | depends on: Q1 (<how its options change with Q1's answer>) | options if <Q1 answer>: <…> | default (just build it only): <default>
 
 MISSING FACTS  (never invent; ask or use a placeholder)
 - <fact> | placeholder: [<placeholder>]
