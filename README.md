@@ -2,8 +2,8 @@
 
 A Claude Code plugin for designing web pages, apps and UI. It adds one skill that loads automatically when you design something, then opens only the part it needs:
 
-- **Taste 2.6**: design rules for good-looking pages, with checking tools and a photo and icon library
-- **Copywriting**: rules for headings, buttons, forms and error messages
+- **design rules for good-looking pages**, with checking tools and a photo and icon library
+- **rules for headings**, buttons, forms and error messages
 - **134 brand styles**: "make it look like Stripe / Linear / Apple…"
 - **UI review**: Vercel's accessibility and UX checklist
 - **Screenshot to code**: rebuild a page from an image
