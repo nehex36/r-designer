@@ -10,7 +10,7 @@ A Claude Code plugin for designing web pages, apps and UI. It adds one skill tha
 
 Made by me, including 50 original brand style files. Built on open-source work by Leonxlnx, Vercel and VoltAgent: see [Credits](#credits).
 
-Cost: about 125 tokens per conversation while idle, about 2,000 when it loads, plus the one guide it opens and, with project files, one short Haiku scout run.
+Cost: about 125 tokens per conversation while idle, about 2,000 when it loads, plus the one guide it opens and, with project files, one short Sonnet scout run.
 
 ## Install
 
@@ -44,7 +44,7 @@ Or ask Claude in the Code tab: "install the plugin marketplace in C:\Tools\R-Des
 
 ## Use
 
-Just ask for design work. If you work in a project folder with notes, content or code, a cheap Haiku "scout" agent reads it first, so you are only asked what it cannot find. Real facts like prices, names and addresses are never made up: you are asked, or you get a visible placeholder. Examples: "build a landing page for my bakery", "make this dashboard look like Linear", "review this page's accessibility", "turn this screenshot into HTML". To call it directly: `/r-designer:design`.
+Just ask for design work. If you work in a project folder with notes, content or code, a Sonnet "scout" agent reads it first, so you are only asked what it cannot find. Real facts like prices, names and addresses are never made up: you are asked, or you get a visible placeholder. Examples: "build a landing page for my bakery", "make this dashboard look like Linear", "review this page's accessibility", "turn this screenshot into HTML". To call it directly: `/r-designer:design`.
 
 Taste's checking tools need Node.js 18+ installed. Everything else works without it.
 

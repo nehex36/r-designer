@@ -23,8 +23,10 @@ Skip this step entirely when:
 Otherwise ask with the AskUserQuestion tool:
 
 - Ask only what is necessary: items that change the result and can't be read from the request or the files. Never ask what is already answered.
-- A round holds at most 10 questions. The tool takes at most 4 per call, so a round is up to 3 calls in a row (4 + 4 + 2). Most important first.
-- Each question gets 2 to 4 short options (the tool adds "Other" for the user's own answer). Put your recommended option first and mark it "(Recommended)".
+- A round holds at most 10 questions. The tool takes at most 4 per call, so a round is up to 3 calls in a row (4 + 4 + 2).
+- Ask foundational questions first (what it is for, who it is for, the main action, the kind of look), then the ones that depend on them. Questions in the same call must not depend on each other; put a dependent question in a later call.
+- Write each call only after reading the answers to the previous one. Don't plan the later calls in advance: rewrite their questions and options so every option fits what the user already chose, drop questions the answers made pointless, and never offer an option that contradicts an earlier answer. For example, after "luxury bakery, dark and elegant", don't offer "playful pastel" as a colour option.
+- Each question gets 2 to 4 short options (the tool adds "Other" for the user's own answer). Put your recommended option first and mark it "(Recommended)", recommending what fits the answers so far.
 - In the first call of every round, make the last option of the first question: "Just build it" — "Skip the rest of the questions and use sensible defaults."
 - If the user picks "Just build it" or types something like it, stop asking at once and build with defaults.
 - After a round, check the list again. Start another round only if something important is still missing, and only questions that follow from the answers. Usually one round is enough.
