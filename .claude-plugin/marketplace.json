@@ -1,0 +1,13 @@
+{
+  "name": "r-designer",
+  "owner": { "name": "Roy" },
+  "metadata": { "description": "R Designer: a design kit plugin for Claude Code." },
+  "plugins": [
+    {
+      "name": "r-designer",
+      "source": "./plugin",
+      "description": "R Designer: one router skill for page and app design. Taste 2.6, copywriting, 134 brand styles, Vercel UI review, screenshot-to-code.",
+      "version": "1.0.0"
+    }
+  ]
+}
