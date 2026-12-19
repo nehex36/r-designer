@@ -1,6 +1,6 @@
 # R Designer
 
-A Claude Code plugin for designing web pages, apps and UI. It adds one skill that loads automatically when you design something. Before building, it checks what it already knows and asks you what is missing: pop-up questions with options, at most 10 per round. Say "just build it" at any point to skip them. Then it opens only the part it needs:
+A Claude Code plugin for designing web pages, apps and UI. It adds one skill that loads automatically when you design something. Before building, it checks what it already knows and asks you what is missing: pop-up questions with options, at most 10 per round. Big choices (134 brand styles, 76 layouts, 64 palettes, 60 font pairings, 11 page stories, 25 effects) come with 3 best-fit suggestions and a "Show me all" picker page where every option is drawn out. Say "just build it" at any point to skip the questions. Then it opens only the part it needs:
 
 - **design rules for good-looking pages**, with checking tools and a photo and icon library
 - **rules for headings**, buttons, forms and error messages
@@ -10,7 +10,7 @@ A Claude Code plugin for designing web pages, apps and UI. It adds one skill tha
 
 Made by me, including 50 original brand style files. Built on open-source work by Leonxlnx, Vercel and VoltAgent: see [Credits](#credits).
 
-Cost: about 125 tokens per conversation while idle, about 3,500 when it loads (menu and checklists), plus the one guide it opens and, with project files, one short Sonnet scout run.
+Cost: about 125 tokens per conversation while idle, about 4,500 when it loads (menu and checklists), plus the one guide it opens and, with project files, one short Sonnet scout run.
 
 ## Install
 

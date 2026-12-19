@@ -1,0 +1,7032 @@
+{
+"brands": [
+{
+"id": "1win",
+"label": "An analysis of 1win's design language — a near-black crypto casino and sportsbook…",
+"colors": [
+"#00b24b",
+"#0075ff",
+"#ffffff",
+"#141415",
+"#2e3035",
+"#2d2f33"
+],
+"tags": []
+},
+{
+"id": "airbnb",
+"label": "A warm, generous consumer marketplace anchored on a clean white canvas and Airbnb…",
+"colors": [
+"#ff385c",
+"#e00b41",
+"#ffd1da",
+"#c13515",
+"#b32505",
+"#460479"
+],
+"tags": []
+},
+{
+"id": "airtable",
+"label": "A sober, editorial workflow-software interface anchored on white canvas and dark-ink…",
+"colors": [
+"#181d26",
+"#0d1218",
+"#333840",
+"#41454d",
+"#dddddd",
+"#9297a0"
+],
+"tags": []
+},
+{
+"id": "algolia",
+"label": "A confident, dark-navy developer-platform look with big tight geometric headlines, an…",
+"colors": [
+"#f6f6f6",
+"#000033",
+"#06133d",
+"#ffffff",
+"#23263b",
+"#000000"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "aljazeera",
+"label": "An analysis of Al Jazeera's design language — a hard-news editorial system built on…",
+"colors": [
+"#fa9000",
+"#ffffff",
+"#c31833",
+"#000000",
+"#333333",
+"#595959"
+],
+"tags": []
+},
+{
+"id": "anthropic",
+"label": "A warm, paper-like editorial look: cream backgrounds, near-black ink, a literary serif…",
+"colors": [
+"#faf9f5",
+"#f5f4ed",
+"#e8e6dc",
+"#141413",
+"#3d3d3a",
+"#5e5d59"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "apple",
+"label": "A photography-first interface that turns marketing into a museum gallery",
+"colors": [
+"#0066cc",
+"#0071e3",
+"#2997ff",
+"#1d1d1f",
+"#ffffff",
+"#cccccc"
+],
+"tags": []
+},
+{
+"id": "arc",
+"label": "A soft, playful-but-refined browser-maker look, with a near-black hero carrying a…",
+"colors": [
+"#0b0b0b",
+"#ffffff",
+"#000000",
+"#1a1a1a",
+"#7f7f7f",
+"#d2d2d2"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "basecamp",
+"label": "A warm, friendly, confident marketing look: cream page background, heavy…",
+"colors": [
+"#fff9f5",
+"#ffffff",
+"#29353c",
+"#117af3",
+"#0a76ed",
+"#146dc7"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "binance",
+"label": "A confident financial-platform interface anchored on a deep near-black canvas, where…",
+"colors": [
+"#fcd535",
+"#f0b90b",
+"#3a3a1f",
+"#181a20",
+"#eaecef",
+"#707a8a"
+],
+"tags": []
+},
+{
+"id": "bitbucket",
+"label": "A clean, white, corporate-friendly marketing look with a single saturated blue for…",
+"colors": [
+"#ffffff",
+"#f8f8f8",
+"#e9f2fe",
+"#292a2e",
+"#101214",
+"#505258"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "bmw",
+"label": "BMW's corporate site — distinct from BMW M's motorsport-bombastic variant, this is a…",
+"colors": [
+"#1c69d4",
+"#0653b6",
+"#d6d6d6",
+"#262626",
+"#3c3c3c",
+"#1a1a1a"
+],
+"tags": []
+},
+{
+"id": "bmw-m",
+"label": "A motorsport-engineering interface anchored on a near-black canvas with white BMW Type…",
+"colors": [
+"#ffffff",
+"#bbbbbb",
+"#e6e6e6",
+"#7e7e7e",
+"#3c3c3c",
+"#262626"
+],
+"tags": []
+},
+{
+"id": "bugatti",
+"label": "An austere luxury-automotive interface that uses near-pure black canvas, white…",
+"colors": [
+"#ffffff",
+"#cccccc",
+"#e6e6e6",
+"#999999",
+"#666666",
+"#262626"
+],
+"tags": []
+},
+{
+"id": "cal",
+"label": "A clean, calendar-software-first interface anchored on white canvas with black primary…",
+"colors": [
+"#111111",
+"#242424",
+"#e5e7eb",
+"#374151",
+"#6b7280",
+"#898989"
+],
+"tags": []
+},
+{
+"id": "character",
+"label": "A soft, near-monochrome interface with warm light-grey canvas, near-black pill…",
+"colors": [
+"#f4f4f5",
+"#fafafa",
+"#ffffff",
+"#e4e4e7",
+"#26272b",
+"#1f2937"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "chase",
+"label": "A trustworthy, plain banking look built on white space, deep navy text, one strong…",
+"colors": [
+"#ffffff",
+"#f6f6f6",
+"#f5f7f8",
+"#e8f5fe",
+"#101820",
+"#333333"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "circleci",
+"label": "A clean, light developer-tool site with a dark navy hero panel, big medium-weight…",
+"colors": [
+"#ffffff",
+"#f7f9fc",
+"#f4f6f9",
+"#343434",
+"#161616",
+"#4e5a6a"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "claude",
+"label": "A warm-canvas editorial interface for Anthropic's Claude product",
+"colors": [
+"#cc785c",
+"#a9583e",
+"#e6dfd8",
+"#141413",
+"#3d3d3a",
+"#252523"
+],
+"tags": []
+},
+{
+"id": "clay",
+"label": "A vibrant claymation-meets-data interface for Clay.com (GTM data-orchestration platform)",
+"colors": [
+"#0a0a0a",
+"#1f1f1f",
+"#e5e5e5",
+"#3a3a3a",
+"#1a1a1a",
+"#6a6a6a"
+],
+"tags": []
+},
+{
+"id": "clickhouse",
+"label": "A high-performance database interface anchored on near-pure black canvas with electric…",
+"colors": [
+"#faff69",
+"#e6eb52",
+"#3a3a1f",
+"#ffffff",
+"#cccccc",
+"#e6e6e6"
+],
+"tags": []
+},
+{
+"id": "cohere",
+"label": "Cohere's 2026 web system is a controlled enterprise AI interface built from stark…",
+"colors": [
+"#17171c",
+"#000000",
+"#212121",
+"#003c33",
+"#071829",
+"#ffffff"
+],
+"tags": []
+},
+{
+"id": "coinbase",
+"label": "An institutional-grade crypto exchange whose marketing surfaces read like a…",
+"colors": [
+"#0052ff",
+"#0a0b0d",
+"#003ecc",
+"#a8b8cc",
+"#5b616e",
+"#7c828a"
+],
+"tags": []
+},
+{
+"id": "composio",
+"label": "A developer-tools brand for AI-agent tool integration whose marketing surfaces lean…",
+"colors": [
+"#0007cd",
+"#0f0f0f",
+"#0005a3",
+"#1a26ff",
+"#ffffff",
+"#a8a8a8"
+],
+"tags": []
+},
+{
+"id": "cursor",
+"label": "An AI-first code editor whose marketing site reads like a quietly-confident…",
+"colors": [
+"#f7f7f4",
+"#26251e",
+"#f54e00",
+"#d04200",
+"#5a5852",
+"#807d72"
+],
+"tags": []
+},
+{
+"id": "databricks",
+"label": "A warm, editorial enterprise-data look: deep teal-navy and warm off-white bands, a…",
+"colors": [
+"#ffffff",
+"#f9f7f4",
+"#eeede9",
+"#1b3139",
+"#0b2026",
+"#618794"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "deepseek",
+"label": "A calm, airy, near-white page with a single cornflower-blue accent, soft frosted pill…",
+"colors": [
+"#f9f8f8",
+"#ffffff",
+"#1e232c",
+"#e5e7eb",
+"#4176e6",
+"#3563c4"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "dell-1996",
+"label": "An inspired interpretation of Dell.com's 1996 design language — a catalog-era…",
+"colors": [
+"#e91d2a",
+"#ffffff",
+"#000000",
+"#fcc20f",
+"#6a26a4",
+"#0000ee"
+],
+"tags": []
+},
+{
+"id": "deloitte",
+"label": "A restrained corporate look built on a black header and hero, large light-weight white…",
+"colors": [
+"#ffffff",
+"#000000",
+"#f5f5f5",
+"#f5f6f6",
+"#ddefe8",
+"#d0d0ce"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "dji",
+"label": "An analysis of DJI's design language — a product-photography showroom for drones and…",
+"colors": [
+"#0070d5",
+"#0060ef",
+"#deeafd",
+"#ffffff",
+"#1890ff",
+"#be4e04"
+],
+"tags": []
+},
+{
+"id": "docker",
+"label": "A calm, warm-paper marketing look with a near-black hero, one electric indigo-blue…",
+"colors": [
+"#fffdfa",
+"#f5f2ee",
+"#101010",
+"#1d1d1d",
+"#4a4f58",
+"#6b6b6b"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "dribbble",
+"label": "A bright, airy white canvas with near-black navy ink, one hot-pink accent, pill-shaped…",
+"colors": [
+"#ffffff",
+"#faf9fb",
+"#ecebf0",
+"#0d0c22",
+"#060318",
+"#524b63"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "elevenlabs",
+"label": "A voice-AI brand whose marketing surfaces read like a quietly editorial print magazine",
+"colors": [
+"#f5f5f5",
+"#292524",
+"#0c0a09",
+"#4e4e4e",
+"#777169",
+"#a8a29e"
+],
+"tags": []
+},
+{
+"id": "expo",
+"label": "A React Native developer-platform whose marketing site reads like a quietly-confident…",
+"colors": [
+"#171717",
+"#000000",
+"#0d74ce",
+"#1a1a1a",
+"#476cff",
+"#60646c"
+],
+"tags": []
+},
+{
+"id": "ferrari",
+"label": "A luxury-automotive brand whose marketing surfaces read as cinematic editorial",
+"colors": [
+"#181818",
+"#da291c",
+"#b01e0a",
+"#9d2211",
+"#ffffff",
+"#969696"
+],
+"tags": []
+},
+{
+"id": "figma",
+"label": "A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel…",
+"colors": [
+"#000000",
+"#ffffff",
+"#e6e6e6",
+"#f1f1f1",
+"#f7f7f5",
+"#dceeb1"
+],
+"tags": []
+},
+{
+"id": "framer",
+"label": "A confident dark-canvas builder marketing site that treats the page like a working…",
+"colors": [
+"#0099ff",
+"#ffffff",
+"#000000",
+"#999999",
+"#090909",
+"#141414"
+],
+"tags": []
+},
+{
+"id": "gamma",
+"label": "An airy, friendly marketing look with a deep night-sky blue hero, crisp white…",
+"colors": [
+"#ffffff",
+"#ebf3fe",
+"#d0e6fe",
+"#38383c",
+"#262527",
+"#66666b"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "gemini",
+"label": "A calm, airy, near-white assistant interface with pill-shaped controls, a pale-blue…",
+"colors": [
+"#faf9f9",
+"#ffffff",
+"#f2f0f0",
+"#f8fafd",
+"#f0f4fa",
+"#1f1f1f"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "ghost",
+"label": "A confident, editorial-modern publishing-platform look, with a huge tightly-set bold…",
+"colors": [
+"#ffffff",
+"#15171a",
+"#18181b",
+"#000000",
+"#112220",
+"#4b5563"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "gitbook",
+"label": "A calm, warm-neutral documentation-product look with huge tight-tracked geometric…",
+"colors": [
+"#ffffff",
+"#fafaf9",
+"#efeeed",
+"#1c1917",
+"#57534d",
+"#79716b"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "github",
+"label": "A calm, utilitarian developer look",
+"colors": [
+"#ffffff",
+"#f2f5f3",
+"#f9fbf9",
+"#f6f8fa",
+"#1f2328",
+"#000000"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "gitlab",
+"label": "A confident, near-black \"engineering console\" look on the home page, with warm…",
+"colors": [
+"#fcfbfc",
+"#18171d",
+"#f2f1f5",
+"#28272d",
+"#35333b",
+"#74717a"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "hashicorp",
+"label": "An enterprise-infrastructure marketing canvas built around a near-black ground…",
+"colors": [
+"#000000",
+"#ffffff",
+"#2b89ff",
+"#b2b6bd",
+"#656a76",
+"#15181e"
+],
+"tags": []
+},
+{
+"id": "hp",
+"label": "An inspired interpretation of HP's design language — a white-paper enterprise-consumer…",
+"colors": [
+"#024ad8",
+"#1a1a1a",
+"#296ef9",
+"#0e3191",
+"#c9e0fc",
+"#ffffff"
+],
+"tags": []
+},
+{
+"id": "huggingface",
+"label": "A friendly, utilitarian developer-community look: crisp white pages with cool-grey…",
+"colors": [
+"#ffffff",
+"#f3f4f6",
+"#0b0f19",
+"#000000",
+"#6b7280",
+"#9ca3af"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "ibm",
+"label": "An enterprise-marketing canvas faithful to Carbon Design System: white surfaces,…",
+"colors": [
+"#0f62fe",
+"#ffffff",
+"#161616",
+"#525252",
+"#8c8c8c",
+"#f4f4f4"
+],
+"tags": []
+},
+{
+"id": "intercom",
+"label": "An editorial customer-service marketing canvas built around a soft cream-white ground,…",
+"colors": [
+"#ff5600",
+"#111111",
+"#ffffff",
+"#626260",
+"#7b7b78",
+"#9c9fa5"
+],
+"tags": []
+},
+{
+"id": "jenkins",
+"label": "A friendly, light and airy open-source project site that pairs a bookish serif…",
+"colors": [
+"#ffffff",
+"#f7f7f7",
+"#000c1a",
+"#476485",
+"#e5e8ec",
+"#1b6ceb"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "jobright",
+"label": "An analysis of Jobright's design language — an AI job-hunting platform built on an…",
+"colors": [
+"#00f0a0",
+"#000000",
+"#ffffff",
+"#ecffe0",
+"#86909c",
+"#e5e7eb"
+],
+"tags": []
+},
+{
+"id": "kraken",
+"label": "**Primary Purple**",
+"colors": [
+"#7132f5",
+"#5741d8",
+"#5b1ecf",
+"#101114",
+"#149e61",
+"#686b82"
+],
+"tags": []
+},
+{
+"id": "lamborghini",
+"label": "All buttons use **zero border-radius** — sharp, angular rectangles that echo the…",
+"colors": [
+"#000000",
+"#ffc000",
+"#ffffff",
+"#917300",
+"#ffce3e",
+"#29abe2"
+],
+"tags": []
+},
+{
+"id": "langchain",
+"label": "A near-black, deep-navy dark theme with pale ice-blue text, very light thin display…",
+"colors": [
+"#030710",
+"#0b1018",
+"#161f34",
+"#0d1322",
+"#cce9ff",
+"#8b96a8"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "linear.app",
+"label": "A near-black product-focused marketing canvas built around #010102 (the deepest dark…",
+"colors": [
+"#010102",
+"#f7f8f8",
+"#5e6ad2",
+"#0f1011",
+"#ffffff",
+"#828fff"
+],
+"tags": []
+},
+{
+"id": "loom",
+"label": "A friendly, airy light-mode product site with a single confident blue, big centred…",
+"colors": [
+"#ffffff",
+"#f8f8f8",
+"#e9f2fe",
+"#cfe1fd",
+"#292a2e",
+"#101214"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "lovable",
+"label": "**Primary Dark (Inset Shadow)**",
+"colors": [
+"#f7f4ed",
+"#1c1c1c",
+"#eceae4",
+"#fcfbf8",
+"#5f5f5d",
+"#3b82f6"
+],
+"tags": []
+},
+{
+"id": "mastercard",
+"label": "MarkForMC is proprietary and licensed",
+"colors": [
+"#f3f0ee",
+"#141413",
+"#eb001b",
+"#f79e1b",
+"#cf4500",
+"#f37338"
+],
+"tags": []
+},
+{
+"id": "mckinsey",
+"label": "A dark-navy, editorial corporate look that pairs a light, elegant serif for big…",
+"colors": [
+"#031119",
+"#051c2c",
+"#ffffff",
+"#f0f0f0",
+"#f5f5f5",
+"#e6e6e6"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "mercury",
+"label": "An analysis of Mercury's design language — a fintech system that moves between a deep…",
+"colors": [
+"#5266eb",
+"#ffffff",
+"#9cb4e8",
+"#fbfcfd",
+"#fbfbff",
+"#edecfb"
+],
+"tags": []
+},
+{
+"id": "meta",
+"label": "Meta's design system spans hardware commerce (Quest VR, Ray-Ban Meta AI glasses) and…",
+"colors": [
+"#0064e0",
+"#0457cb",
+"#0091ff",
+"#ffffff",
+"#000000",
+"#1876f2"
+],
+"tags": []
+},
+{
+"id": "midjourney",
+"label": "A dark, terminal-flavoured page in deep midnight navy, set entirely in monospace, with…",
+"colors": [
+"#06051d",
+"#061434",
+"#101a2d",
+"#cbd5e1",
+"#ffffff",
+"#94a3b8"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "minimax",
+"label": "MiniMax presents itself as a premium AI infrastructure brand through a striking…",
+"colors": [
+"#0a0a0a",
+"#ffffff",
+"#181e25",
+"#ff5530",
+"#ea5ec1",
+"#1456f0"
+],
+"tags": []
+},
+{
+"id": "mintlify",
+"label": "Mintlify presents documentation infrastructure with a dual-mode aesthetic —…",
+"colors": [
+"#0a0a0a",
+"#ffffff",
+"#00d4a4",
+"#00b48a",
+"#7cebcb",
+"#3772cf"
+],
+"tags": []
+},
+{
+"id": "miro",
+"label": "Miro presents itself as the AI-powered visual workspace through a confident, almost…",
+"colors": [
+"#1c1c1e",
+"#ffffff",
+"#ffd02f",
+"#fcb900",
+"#fff4c4",
+"#746019"
+],
+"tags": []
+},
+{
+"id": "mistral.ai",
+"label": "Mistral AI brands itself with a singular signature — atmospheric sunset gradients…",
+"colors": [
+"#fa520f",
+"#cc3a05",
+"#ffffff",
+"#ffd06a",
+"#ffb83e",
+"#ffa110"
+],
+"tags": []
+},
+{
+"id": "mixpanel",
+"label": "A calm, airy analytics-product look with near-black ink on off-white, soft…",
+"colors": [
+"#fafafa",
+"#ffffff",
+"#1f2023",
+"#666666",
+"#e4e4e7",
+"#7856ff"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "monday",
+"label": "A bright, friendly, rounded work-platform look with a light Poppins-set interface,…",
+"colors": [
+"#ffffff",
+"#f3f4f5",
+"#d9d7ff",
+"#000000",
+"#333333",
+"#585965"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "mongodb",
+"label": "MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with…",
+"colors": [
+"#00ed64",
+"#00b545",
+"#008c34",
+"#001e2b",
+"#00684a",
+"#00a35c"
+],
+"tags": []
+},
+{
+"id": "mydealz",
+"label": "An analysis of mydealz's design language — a high-density German deals-community…",
+"colors": [
+"#30a83c",
+"#ffffff",
+"#197e25",
+"#defde4",
+"#ce1736",
+"#034eb1"
+],
+"tags": []
+},
+{
+"id": "nerdwallet",
+"label": "An analysis of NerdWallet's design language — a personal-finance comparison platform…",
+"colors": [
+"#008254",
+"#006642",
+"#00482f",
+"#ffffff",
+"#9ae600",
+"#e8fdac"
+],
+"tags": []
+},
+{
+"id": "netlify",
+"label": "A warm, light, friendly developer-platform look with a warm off-white page, near-black…",
+"colors": [
+"#f7f6f4",
+"#ffffff",
+"#f0eeea",
+"#131619",
+"#56534c",
+"#736f67"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "nike",
+"label": "A photography-first commerce system built on extreme typographic contrast — towering…",
+"colors": [
+"#111111",
+"#ffffff",
+"#f5f5f5",
+"#39393b",
+"#4b4b4d",
+"#707072"
+],
+"tags": []
+},
+{
+"id": "nintendo-2001",
+"label": "An analysis of Nintendo.com's 2001 design language — a brushed-periwinkle \"console…",
+"colors": [
+"#e60012",
+"#f68d1f",
+"#ecab37",
+"#e48600",
+"#7a8aba",
+"#9fbee7"
+],
+"tags": []
+},
+{
+"id": "notion",
+"label": "Notion presents itself as the all-in-one workspace through a confident,…",
+"colors": [
+"#5645d4",
+"#4534b3",
+"#3a2a99",
+"#ffffff",
+"#0a1530",
+"#070f24"
+],
+"tags": []
+},
+{
+"id": "nuxt",
+"label": "A near-black, neutral-grey developer-framework site where one electric green accent, a…",
+"colors": [
+"#0a0a0a",
+"#171717",
+"#e5e5e5",
+"#ffffff",
+"#a3a3a3",
+"#262626"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "nvidia",
+"label": "An engineering-grade marketing system organized around two surface modes — a deep…",
+"colors": [
+"#76b900",
+"#000000",
+"#5a8d00",
+"#ffffff",
+"#f7f7f7",
+"#1a1a1a"
+],
+"tags": []
+},
+{
+"id": "ollama",
+"label": "An almost defiantly minimal documentation-first system that treats the home page like…",
+"colors": [
+"#000000",
+"#ffffff",
+"#090909",
+"#525252",
+"#737373",
+"#a3a3a3"
+],
+"tags": []
+},
+{
+"id": "openai",
+"label": "A near-monochrome, airy editorial look: pure white canvas, black type in a soft…",
+"colors": [
+"#ffffff",
+"#f1f1f1",
+"#000000",
+"#8ad1fd"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "opencode.ai",
+"label": "A terminal-native marketing system rendered entirely in Berkeley Mono — every word on…",
+"colors": [
+"#fdfcfc",
+"#201d1d",
+"#0f0000",
+"#302c2c",
+"#424245",
+"#646262"
+],
+"tags": []
+},
+{
+"id": "oracle",
+"label": "An analysis of Oracle's design language — an enterprise system built on a warm neutral…",
+"colors": [
+"#312d2a",
+"#47423e",
+"#ffffff",
+"#c74634",
+"#161513",
+"#211e1c"
+],
+"tags": []
+},
+{
+"id": "oura",
+"label": "An analysis of Oura's design language — a warm-paper wellness system that pairs a…",
+"colors": [
+"#2a72de",
+"#ffffff",
+"#4a4741",
+"#6b443d",
+"#39221e",
+"#af751b"
+],
+"tags": []
+},
+{
+"id": "palantir",
+"label": "A stark, monochrome enterprise look with full-bleed dark photography, huge tightly…",
+"colors": [
+"#ffffff",
+"#f3f3f3",
+"#efefef",
+"#1e2124",
+"#1e1f2b",
+"#666666"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "paypal",
+"label": "A clean, confident white-and-black payments look with heavy tightly-tracked headlines,…",
+"colors": [
+"#ffffff",
+"#f5f7fa",
+"#f1efea",
+"#000000",
+"#686a6d",
+"#222222"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "perplexity",
+"label": "A calm, quiet, off-white interface in deep teal-ink text with one muted teal accent,…",
+"colors": [
+"#fbfbfb",
+"#faf8f5",
+"#ffffff",
+"#1a1d20",
+"#15171b",
+"#0b2833"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "pinterest",
+"label": "A photography-first discovery system organized around the Pinterest Red CTA, the…",
+"colors": [
+"#e60023",
+"#ffffff",
+"#cc001f",
+"#000000",
+"#211922",
+"#33332e"
+],
+"tags": []
+},
+{
+"id": "planetscale",
+"label": "A austere, terminal-flavoured documentation look where everything is set in one…",
+"colors": [
+"#fafafa",
+"#ffffff",
+"#ebebeb",
+"#111111",
+"#414141",
+"#000000"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "playstation",
+"label": "A three-surface marketing system organized around alternating black, white, and…",
+"colors": [
+"#0070d1",
+"#0064b7",
+"#004d8d",
+"#ffffff",
+"#53b1ff",
+"#d53b00"
+],
+"tags": []
+},
+{
+"id": "posthog",
+"label": "A playful developer-tools system rendered on a warm cream canvas with hand-drawn…",
+"colors": [
+"#4d4f46",
+"#23251d",
+"#f7a501",
+"#dd9001",
+"#b17816",
+"#33342d"
+],
+"tags": []
+},
+{
+"id": "prisma",
+"label": "A clean, airy, near-white developer-product site with a soft warm-grey palette,…",
+"colors": [
+"#ffffff",
+"#f9faf5",
+"#f5f5f5",
+"#3a3b3c",
+"#151515",
+"#646567"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "ramp",
+"label": "A confident, minimal fintech look built from near-black ink, warm off-white paper and…",
+"colors": [
+"#f9f8f5",
+"#ffffff",
+"#f4f2f0",
+"#0c0a08",
+"#6e6a68",
+"#d7d4ce"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "raycast",
+"label": "Raycast's marketing system reads like an extended product screenshot",
+"colors": [
+"#07080a",
+"#0d0d0d",
+"#101111",
+"#242728",
+"#ffffff",
+"#e8e8e8"
+],
+"tags": []
+},
+{
+"id": "renault",
+"label": "Renault's web presence pairs the freshly-modernised Renault diamond",
+"colors": [
+"#ffed00",
+"#e6d200",
+"#000000",
+"#222222",
+"#333333",
+"#666666"
+],
+"tags": []
+},
+{
+"id": "replicate",
+"label": "Replicate's marketing surfaces pair the warm-cream developer-tools aesthetic",
+"colors": [
+"#ea2804",
+"#c01f00",
+"#ffffff",
+"#202020",
+"#3a3a3a",
+"#575757"
+],
+"tags": []
+},
+{
+"id": "replit",
+"label": "A warm, airy, near-white marketing site with a single vivid orange-red accent,…",
+"colors": [
+"#fafafa",
+"#faf6f1",
+"#ffffff",
+"#f2f2f2",
+"#f5f5f5",
+"#f6f5f4"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "resend",
+"label": "Resend's marketing surfaces sit on a near-pure black canvas with off-white",
+"colors": [
+"#fcfdff",
+"#000000",
+"#a1a4a5",
+"#888e90",
+"#464a4d",
+"#0a0a0c"
+],
+"tags": []
+},
+{
+"id": "retool",
+"label": "A dark, cinematic enterprise-software look with warm off-white type on near-black,…",
+"colors": [
+"#151515",
+"#0e0e0e",
+"#242424",
+"#e9ebdf",
+"#cbccc4",
+"#f7f8f4"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "revolut",
+"label": "Revolut's marketing surfaces pair a stark black canvas with the brand's",
+"colors": [
+"#494fdf",
+"#4f55f1",
+"#3a40c4",
+"#ffffff",
+"#191c1f",
+"#1f2226"
+],
+"tags": []
+},
+{
+"id": "runwayml",
+"label": "**Cinematic Hero**",
+"colors": [
+"#767d88",
+"#7d848e",
+"#000000",
+"#030303",
+"#1a1a1a",
+"#ffffff"
+],
+"tags": []
+},
+{
+"id": "sanity",
+"label": "**Primary CTA (Pill)**",
+"colors": [
+"#0b0b0b",
+"#212121",
+"#353535",
+"#797979",
+"#b9b9b9",
+"#ededed"
+],
+"tags": []
+},
+{
+"id": "sap",
+"label": "An analysis of SAP's design language — an enterprise system that keeps almost…",
+"colors": [
+"#0057d2",
+"#0040b0",
+"#ffffff",
+"#022879",
+"#6bc0ff",
+"#f5f6f7"
+],
+"tags": []
+},
+{
+"id": "sentry",
+"label": "An inspired interpretation of Sentri's design language — a developer-tools brand built…",
+"colors": [
+"#150f23",
+"#1f1633",
+"#ffffff",
+"#c2ef4e",
+"#fa7faa",
+"#6a5fc1"
+],
+"tags": []
+},
+{
+"id": "shopify",
+"label": "An inspired interpretation of Shopifi's design language — a cinematic commerce…",
+"colors": [
+"#000000",
+"#ffffff",
+"#0a0a0a",
+"#fbfbf5",
+"#1e2c31",
+"#d4d4d8"
+],
+"tags": []
+},
+{
+"id": "sketch",
+"label": "A calm, light, editorial look pairing a large high-contrast serif headline with a…",
+"colors": [
+"#f5f5f5",
+"#ffffff",
+"#212123",
+"#000",
+"#151515",
+"#000000"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "slack",
+"label": "An inspired interpretation of Slacc's design language — a workplace messaging brand…",
+"colors": [
+"#4a154b",
+"#481a54",
+"#611f69",
+"#592466",
+"#ffffff",
+"#1d1d1d"
+],
+"tags": []
+},
+{
+"id": "snowflake",
+"label": "A clean, airy, white-dominant enterprise look with a single bright sky-blue accent,…",
+"colors": [
+"#ffffff",
+"#f6f9fa",
+"#f4f5f7",
+"#f8fafd",
+"#d4f0fa",
+"#000000"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "spacex",
+"label": "An inspired interpretation of Spasex's design language — a mission-oriented aerospace…",
+"colors": [
+"#000000",
+"#ffffff",
+"#f0f0fa",
+"#0a0a0a",
+"#3a3a3f",
+"#e0e0e8"
+],
+"tags": []
+},
+{
+"id": "spotify",
+"label": "**Dark Pill**",
+"colors": [
+"#121212",
+"#181818",
+"#1f1f1f",
+"#1ed760",
+"#f3727f",
+"#ffa42b"
+],
+"tags": []
+},
+{
+"id": "squareup",
+"label": "A confident, plain-spoken commerce site that pairs black-and-white minimalism with a…",
+"colors": [
+"#ffffff",
+"#f7f6f5",
+"#000000",
+"#707070",
+"#999999",
+"#cccccc"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "starbucks",
+"label": "**Letter-spacing tokens:**",
+"colors": [
+"#f2f0eb",
+"#edebe9",
+"#006241",
+"#cba258",
+"#00754a",
+"#1e3932"
+],
+"tags": []
+},
+{
+"id": "storybook",
+"label": "A friendly, rounded developer-tool look that pairs a dark, glowing magenta-to-orange…",
+"colors": [
+"#ffffff",
+"#0b1030",
+"#f8fafc",
+"#000000",
+"#2e3338",
+"#73828c"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "stripe",
+"label": "An inspired interpretation of Stripi's design language — a financial-infrastructure…",
+"colors": [
+"#533afd",
+"#4434d4",
+"#2e2b8c",
+"#665efd",
+"#b9b9f9",
+"#1c1e54"
+],
+"tags": []
+},
+{
+"id": "suno",
+"label": "A near-black, immersive music-creation stage with warm off-white type, pill-shaped…",
+"colors": [
+"#000000",
+"#1c1c1f",
+"#252529",
+"#f7f4ef",
+"#fcfbf9",
+"#a3a3a3"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "supabase",
+"label": "An inspired interpretation of Supabaze's design language — an open-source database…",
+"colors": [
+"#3ecf8e",
+"#24b47e",
+"#4ade80",
+"#171717",
+"#212121",
+"#707070"
+],
+"tags": []
+},
+{
+"id": "superhuman",
+"label": "An inspired interpretation of Superhumon's design language — a fast-email productivity…",
+"colors": [
+"#1b1938",
+"#0e0c1f",
+"#ffffff",
+"#292827",
+"#73706d",
+"#9a9794"
+],
+"tags": []
+},
+{
+"id": "svelte",
+"label": "A warm, editorial and slightly playful framework site that pairs a bookish serif voice…",
+"colors": [
+"#ffffff",
+"#fafafa",
+"#fdfdfd",
+"#f2f2f2",
+"#262626",
+"#141414"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "tailwindcss",
+"label": "A crisp, near-white documentation and marketing look with oversized tightly tracked…",
+"colors": [
+"#ffffff",
+"#f8fafc",
+"#030712",
+"#4a5565",
+"#6a7282",
+"#90a1b9"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "tesla",
+"label": "All buttons use barely-rounded rectangles (4px border-radius) — creating a sharp,…",
+"colors": [
+"#3e6ae1",
+"#ffffff",
+"#f4f4f4",
+"#171a20",
+"#393c41",
+"#5c5e62"
+],
+"tags": []
+},
+{
+"id": "theverge",
+"label": "The 0.80 line-height on Manuka display (107px, 90px, 60px) assumes the **proprietary…",
+"colors": [
+"#131313",
+"#3cffd0",
+"#5200ff",
+"#ffffff",
+"#2d2d2d",
+"#309875"
+],
+"tags": []
+},
+{
+"id": "threads",
+"label": "A quiet, near-monochrome social feed - white canvas, black type, hairline-free soft…",
+"colors": [
+"#ffffff",
+"#fafafa",
+"#efefef",
+"#000000",
+"#424242",
+"#999999"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "todoist",
+"label": "A warm, friendly productivity-app look - off-white pages with a faint peach cast,…",
+"colors": [
+"#fefdfc",
+"#ffffff",
+"#f9f7f6",
+"#25221e",
+"#7f7c7a",
+"#e34432"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "together.ai",
+"label": "An inspired interpretation of Together AI's design language — an AI infrastructure…",
+"colors": [
+"#000000",
+"#ffffff",
+"#959494",
+"#010120",
+"#313641",
+"#fc4c02"
+],
+"tags": []
+},
+{
+"id": "uber",
+"label": "An inspired interpretation of Uber's design language — a transportation-and-delivery…",
+"colors": [
+"#000000",
+"#ffffff",
+"#5e5e5e",
+"#afafaf",
+"#4b4b4b",
+"#efefef"
+],
+"tags": []
+},
+{
+"id": "v0",
+"label": "A quiet, near-monochrome light interface in neutral greys with a single near-black…",
+"colors": [
+"#fafafa",
+"#ffffff",
+"#ebebeb",
+"#f2f2f2",
+"#171717",
+"#4d4d4d"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "vercel",
+"label": "An inspired interpretation of Vercel's design language — a developer-platform brand…",
+"colors": [
+"#171717",
+"#ffffff",
+"#4d4d4d",
+"#888888",
+"#ebebeb",
+"#a1a1a1"
+],
+"tags": []
+},
+{
+"id": "vite",
+"label": "A near-black, developer-tool landing page with crisp white grotesque headlines, a…",
+"colors": [
+"#16171d",
+"#14121a",
+"#ffffff",
+"#98989f",
+"#867e8e",
+"#3b3440"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "vodafone",
+"label": "An inspired interpretation of Vodafone's design language — a telecom super-brand whose…",
+"colors": [
+"#e60000",
+"#ffffff",
+"#25282b",
+"#7e7e7e",
+"#bebebe",
+"#f2f2f2"
+],
+"tags": []
+},
+{
+"id": "voltagent",
+"label": "An inspired interpretation of Voltagent's design language — a developer-focused AI…",
+"colors": [
+"#00d992",
+"#2fd6a1",
+"#10b981",
+"#101010",
+"#f2f2f2",
+"#ffffff"
+],
+"tags": []
+},
+{
+"id": "warp",
+"label": "An inspired interpretation of Warp's design language — an agentic…",
+"colors": [
+"#f7f5f0",
+"#2b2622",
+"#c9c0ad",
+"#dad2c1",
+"#aea69c",
+"#383330"
+],
+"tags": []
+},
+{
+"id": "webflow",
+"label": "An inspired interpretation of Webflow's design language — a visual web development…",
+"colors": [
+"#080808",
+"#ffffff",
+"#222222",
+"#363636",
+"#5a5a5a",
+"#898989"
+],
+"tags": []
+},
+{
+"id": "wired",
+"label": "An inspired interpretation of Wired's design language — a flagship technology-magazine…",
+"colors": [
+"#000000",
+"#ffffff",
+"#1a1a1a",
+"#757575",
+"#e0e0e0",
+"#f5f5f5"
+],
+"tags": []
+},
+{
+"id": "wise",
+"label": "An inspired interpretation of Wise's design language — a global money-transfer brand…",
+"colors": [
+"#9fe870",
+"#0e0f0c",
+"#cdffad",
+"#c5edab",
+"#e2f6d5",
+"#163300"
+],
+"tags": []
+},
+{
+"id": "x.ai",
+"label": "An inspired interpretation of xAI's design language — Elon Musk's frontier-AI company…",
+"colors": [
+"#ffffff",
+"#0a0a0a",
+"#fafaf7",
+"#dadbdf",
+"#7d8187",
+"#212327"
+],
+"tags": []
+},
+{
+"id": "ysl",
+"label": "A stark, monochrome luxury storefront where everything is tiny uppercase Helvetica in…",
+"colors": [
+"#ffffff",
+"#f8f7f5",
+"#e6e6e6",
+"#000000",
+"#f2f2f2",
+"#ff0000"
+],
+"tags": [
+"R Designer original"
+]
+},
+{
+"id": "zapier",
+"label": "An inspired interpretation of Zapier's design language — a workflow-automation…",
+"colors": [
+"#fffefb",
+"#f8f4f0",
+"#201515",
+"#ff4f00",
+"#2f2a26",
+"#36342e"
+],
+"tags": []
+}
+],
+"layouts": [
+{
+"id": "horizon",
+"label": "Wide view with quiet ground",
+"detail": "Set type on open sky, water or floor. Leave the subject clear.",
+"group": "photographic",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film"
+],
+"tags": [
+"cover",
+"nav: corner",
+"motion: reframe"
+]
+},
+{
+"id": "portrait",
+"label": "Portrait with a clear gaze",
+"detail": "Bleed left. Give a sentence the portrait’s background color.",
+"group": "photographic",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work"
+],
+"tags": [
+"side",
+"nav: edge",
+"motion: slide"
+]
+},
+{
+"id": "diptych",
+"label": "Matched views of a change",
+"detail": "Match edges at equal scale. Title below the join.",
+"group": "photographic",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film"
+],
+"tags": [
+"spread",
+"nav: center",
+"motion: reveal"
+]
+},
+{
+"id": "cinema",
+"label": "Film or sequence with a decisive cut",
+"detail": "Full-width still. Balance title and action below.",
+"group": "photographic",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"film",
+"work",
+"photo"
+],
+"tags": [
+"caption",
+"nav: pair",
+"motion: dock"
+]
+},
+{
+"id": "salon",
+"label": "Two works at different scales",
+"detail": "Hang a small portrait high across from a low landscape. Keep every edge.",
+"group": "photographic",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"work",
+"photo"
+],
+"tags": [
+"offset",
+"nav: rail",
+"motion: stack"
+]
+},
+{
+"id": "panorama",
+"label": "Long photo with a destination",
+"detail": "Show the destination and a glimpse of the route.",
+"group": "photographic",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film"
+],
+"tags": [
+"cap",
+"nav: inset",
+"motion: slide"
+]
+},
+{
+"id": "cameo",
+"label": "Small photo with room to grow",
+"detail": "Isolate a small, sharp photo in open space.",
+"group": "photographic",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film"
+],
+"tags": [
+"island",
+"nav: local",
+"motion: reframe"
+]
+},
+{
+"id": "broadside",
+"label": "Two inks and a short offer",
+"detail": "Cut the subject into the foot of a deep field of color under the offer.",
+"group": "print",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"cap",
+"nav: edge",
+"motion: reveal"
+]
+},
+{
+"id": "foldout",
+"label": "Folding book of 2–12 prints or a panorama",
+"detail": "Use pages or a panorama. Keep faces off folds and links outside.",
+"group": "print",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"none",
+"type"
+],
+"tags": [
+"spread",
+"nav: rail",
+"motion: hinge"
+]
+},
+{
+"id": "register",
+"label": "Two passes of ink make a picture",
+"detail": "Cross two shapes below the title. Mix inks in the overlap.",
+"group": "print",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"work",
+"photo",
+"ui",
+"none",
+"type"
+],
+"tags": [
+"cap",
+"nav: local",
+"motion: draw"
+]
+},
+{
+"id": "feature",
+"label": "Photo with a corner for type",
+"detail": "Cut a step low in the right photo for the title. Introduce it at left.",
+"group": "print",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"inset",
+"nav: quiet",
+"motion: dock"
+]
+},
+{
+"id": "edition",
+"label": "Ordered editions or events",
+"detail": "Step covers along a baseline by a side index. Lead with the current one.",
+"group": "print",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"type",
+"film",
+"none"
+],
+"tags": [
+"offset",
+"nav: rail",
+"motion: stack"
+]
+},
+{
+"id": "cutout",
+"label": "Parts of one subject in collage",
+"detail": "Arc two or three cut parts around the name on solid color.",
+"group": "print",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"none",
+"model",
+"type",
+"ui"
+],
+"tags": [
+"caption",
+"nav: corner",
+"motion: orbit"
+]
+},
+{
+"id": "stencil",
+"label": "Recognizable outline in solid ink",
+"detail": "Cut a detail from a bold shape. Fit type to the cut.",
+"group": "print",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"work",
+"type",
+"none",
+"model",
+"ui"
+],
+"tags": [
+"side",
+"nav: center",
+"motion: draw"
+]
+},
+{
+"id": "threshold",
+"label": "Door with a short name along the jamb",
+"detail": "Run the name up the frame. Link along the sill. Group visits and action.",
+"group": "space",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film",
+"model",
+"none"
+],
+"tags": [
+"axis",
+"nav: pair",
+"motion: reframe"
+]
+},
+{
+"id": "section",
+"label": "Side view through an interior",
+"detail": "Draw a continuous section on strong color. Link by the entrance. Skip rulers.",
+"group": "space",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"work",
+"model",
+"none"
+],
+"tags": [
+"caption",
+"nav: rail",
+"motion: reveal"
+]
+},
+{
+"id": "terrain",
+"label": "Real route or ordered steps",
+"detail": "Draw the journey in one stroke. Defer stops and times.",
+"group": "space",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"cap",
+"nav: edge",
+"motion: draw"
+]
+},
+{
+"id": "light",
+"label": "Light across an object or room",
+"detail": "Tilt a slit in the dark to match the light. Set fine type at its high end.",
+"group": "space",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film",
+"model",
+"none"
+],
+"tags": [
+"axis",
+"nav: corner",
+"motion: reveal"
+]
+},
+{
+"id": "courtyard",
+"label": "Views frame a central gap",
+"detail": "Leave a tall gap for name and booking. Lift a pale tone from the view.",
+"group": "space",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film",
+"model"
+],
+"tags": [
+"bracket",
+"nav: inset",
+"motion: slide"
+]
+},
+{
+"id": "model-table",
+"label": "Small world from above",
+"detail": "Share floor and light across a model or paper plan.",
+"group": "space",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"model",
+"none",
+"ui",
+"work"
+],
+"tags": [
+"caption",
+"nav: local",
+"motion: orbit"
+]
+},
+{
+"id": "sightline",
+"label": "Long view to a destination",
+"detail": "Aim two edges at the subject. Keep the offer left.",
+"group": "space",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"film",
+"work",
+"model",
+"none"
+],
+"tags": [
+"cover",
+"nav: corner",
+"motion: reframe"
+]
+},
+{
+"id": "balance",
+"label": "Object with a real pivot",
+"detail": "Balance type against the object. Place the action by its contact shadow.",
+"group": "objects",
+"kinds": [
+"product",
+"portfolio",
+"software",
+"site"
+],
+"media": [
+"work",
+"photo",
+"model",
+"none"
+],
+"tags": [
+"center",
+"nav: quiet",
+"motion: hinge"
+]
+},
+{
+"id": "exploded",
+"label": "Parts assembled in order",
+"detail": "Shade each layer along the assembly axis. Keep the title outside.",
+"group": "objects",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"site",
+"place"
+],
+"media": [
+"work",
+"model",
+"ui",
+"none"
+],
+"tags": [
+"caption",
+"nav: pair",
+"motion: slide"
+]
+},
+{
+"id": "macro",
+"label": "One tactile detail",
+"detail": "Fill the view with a real joint. Set type in a quiet patch.",
+"group": "objects",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film",
+"model"
+],
+"tags": [
+"cover",
+"nav: inset",
+"motion: reframe"
+]
+},
+{
+"id": "shelf-life",
+"label": "Range on a shared baseline",
+"detail": "Align the range low at known sizes under the title.",
+"group": "objects",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"none",
+"type",
+"model"
+],
+"tags": [
+"row",
+"nav: center",
+"motion: dock"
+]
+},
+{
+"id": "showcase",
+"label": "One exhibit against flat color",
+"detail": "Cut a rectangular window in solid color. Set name and action just outside.",
+"group": "objects",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"work",
+"photo",
+"model",
+"ui",
+"film",
+"none"
+],
+"tags": [
+"center",
+"nav: corner",
+"motion: reveal"
+]
+},
+{
+"id": "sampler",
+"label": "Fan of real options",
+"detail": "Fan samples from one base. Keep one upright. Price them below.",
+"group": "objects",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"ui",
+"none"
+],
+"tags": [
+"fan",
+"nav: local",
+"motion: stack"
+]
+},
+{
+"id": "pairing",
+"label": "Object by a familiar reference",
+"detail": "Share light and viewpoint. Put the title over the lower object and action by the taller.",
+"group": "objects",
+"kinds": [
+"product",
+"portfolio",
+"site",
+"place"
+],
+"media": [
+"photo",
+"work",
+"model",
+"none"
+],
+"tags": [
+"spread",
+"nav: local",
+"motion: dock"
+]
+},
+{
+"id": "sentence",
+"label": "Example inside a sentence",
+"detail": "Insert at a natural pause. Keep one weight and reading order.",
+"group": "type",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"type",
+"nav: corner",
+"motion: slide"
+]
+},
+{
+"id": "playbill",
+"label": "Event led by name, date or place",
+"detail": "Run the organizer up the spine. Enlarge the event. Include date or place.",
+"group": "type",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"column",
+"nav: local",
+"motion: draw"
+]
+},
+{
+"id": "manifest",
+"label": "Short offer at poster scale",
+"detail": "Fill one side with the offer. Leave the other open.",
+"group": "type",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"type",
+"nav: quiet",
+"motion: reframe"
+]
+},
+{
+"id": "measure",
+"label": "Decisive amount or time",
+"detail": "Lead with a verified amount and terms. Align tabular figures.",
+"group": "type",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"cap",
+"nav: pair",
+"motion: draw"
+]
+},
+{
+"id": "script",
+"label": "Personal line with a small example",
+"detail": "Set a sentence just off center at reading size. Enlarge the name slightly.",
+"group": "type",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"island",
+"nav: inset",
+"motion: dock"
+]
+},
+{
+"id": "specimen",
+"label": "Real words, commands or glyphs",
+"detail": "Enlarge the first useful specimen. Fix the name and keep the action close.",
+"group": "type",
+"kinds": [
+"software",
+"portfolio",
+"product",
+"site"
+],
+"media": [
+"type",
+"none",
+"work",
+"ui",
+"data"
+],
+"tags": [
+"index",
+"nav: center",
+"motion: reveal"
+]
+},
+{
+"id": "steps",
+"label": "Two lines step across a change",
+"detail": "Indent support to match the second phrase.",
+"group": "type",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"type",
+"nav: edge",
+"motion: slide"
+]
+},
+{
+"id": "library",
+"label": "One work opens into a collection",
+"detail": "Set name and browse link by a large work. Defer captions to the list.",
+"group": "index",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"index",
+"nav: edge",
+"motion: slide"
+]
+},
+{
+"id": "dispatch",
+"label": "News of unequal weight",
+"detail": "Give the lead two thirds and title below. Run other stories down the side.",
+"group": "index",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"offset",
+"nav: center",
+"motion: stack"
+]
+},
+{
+"id": "proofs",
+"label": "Contact strip with one large print",
+"detail": "Enlarge one print in a strip. Keep the name below and titles outside.",
+"group": "index",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film",
+"ui",
+"none"
+],
+"tags": [
+"row",
+"nav: local",
+"motion: reframe"
+]
+},
+{
+"id": "catalogue",
+"label": "Archive by a meaningful key",
+"detail": "Put name and scope on a narrow spine. Size by scale or importance.",
+"group": "index",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"index",
+"nav: rail",
+"motion: dock"
+]
+},
+{
+"id": "calendar",
+"label": "Programme or availability",
+"detail": "Set readable openings in a low band under the venue or service.",
+"group": "index",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"row",
+"nav: corner",
+"motion: slide"
+]
+},
+{
+"id": "mosaic",
+"label": "Title between related crops",
+"detail": "Hang crops high left and low right. Run the title through the gap.",
+"group": "index",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"ui",
+"film"
+],
+"tags": [
+"bracket",
+"nav: quiet",
+"motion: reveal"
+]
+},
+{
+"id": "pinboard",
+"label": "Works around open space",
+"detail": "Gather prints near one corner. Set the name low opposite.",
+"group": "index",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film",
+"ui"
+],
+"tags": [
+"offset",
+"nav: corner",
+"motion: stack"
+]
+},
+{
+"id": "instrument",
+"label": "One outcome leads to a demo",
+"detail": "Set one result under a short name. Defer the demo.",
+"group": "signal",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"site"
+],
+"media": [],
+"tags": [
+"cap",
+"nav: inset",
+"motion: draw"
+]
+},
+{
+"id": "afterimage",
+"label": "Matched input and output",
+"detail": "Match one detail across unequal views. Set action on solid color.",
+"group": "signal",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"site"
+],
+"media": [
+"photo",
+"work",
+"film",
+"ui",
+"data",
+"none"
+],
+"tags": [
+"spread",
+"nav: local",
+"motion: reveal"
+]
+},
+{
+"id": "spectrum",
+"label": "Shift in color, light or time",
+"detail": "Blend two colors from the work on one axis. Place the subject at the join.",
+"group": "signal",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [],
+"tags": [
+"cover",
+"nav: pair",
+"motion: slide"
+]
+},
+{
+"id": "track",
+"label": "Playhead across a sequence",
+"detail": "Enlarge one frame over a low strip. Defer time marks to playback.",
+"group": "signal",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"site"
+],
+"media": [],
+"tags": [
+"row",
+"nav: edge",
+"motion: dock"
+]
+},
+{
+"id": "window",
+"label": "One result opens into a tool",
+"detail": "Show a result at left. Group the words. Keep tools below.",
+"group": "signal",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"site"
+],
+"media": [
+"ui",
+"work",
+"data",
+"none"
+],
+"tags": [
+"side",
+"nav: rail",
+"motion: hinge"
+]
+},
+{
+"id": "field",
+"label": "Record among related items",
+"detail": "Plot real links. Outline a choice and name the connection.",
+"group": "signal",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"site"
+],
+"media": [
+"data",
+"none",
+"ui",
+"model",
+"work"
+],
+"tags": [
+"side",
+"nav: center",
+"motion: orbit"
+]
+},
+{
+"id": "viewport",
+"label": "Close view inside a tool",
+"detail": "Show a result at working size. Group offer and action. Defer editing.",
+"group": "signal",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"site"
+],
+"media": [
+"ui",
+"work",
+"data",
+"none"
+],
+"tags": [
+"cap",
+"nav: quiet",
+"motion: reveal"
+]
+},
+{
+"id": "courier",
+"label": "Courier hands over a sample",
+"detail": "Shape a carrier around the delivery. Set it between title and sample.",
+"group": "character",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"none",
+"work",
+"ui",
+"model",
+"type"
+],
+"tags": [
+"angle",
+"nav: edge",
+"motion: orbit"
+]
+},
+{
+"id": "puppet",
+"label": "Hinged figure shows how",
+"detail": "Face a two-tone figure towards the offer. Give it a joint and contact point.",
+"group": "character",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"none",
+"type",
+"ui",
+"work",
+"model"
+],
+"tags": [
+"side",
+"nav: corner",
+"motion: hinge"
+]
+},
+{
+"id": "habitat",
+"label": "Illustrated place with a hidden detail",
+"detail": "Frame type in broad shapes. Outline the subject near the find.",
+"group": "character",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"none",
+"work",
+"model"
+],
+"tags": [
+"cover",
+"nav: local",
+"motion: reframe"
+]
+},
+{
+"id": "imprint",
+"label": "Small figure leaves a useful mark",
+"detail": "Draw a tool of the trade as a two-color character by the offer.",
+"group": "character",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"work",
+"none",
+"ui",
+"type"
+],
+"tags": [
+"island",
+"nav: pair",
+"motion: draw"
+]
+},
+{
+"id": "tabletop",
+"label": "Pieces to arrange on a table",
+"detail": "Lay two or three flat pieces on color. Title in a free corner.",
+"group": "character",
+"kinds": [
+"product",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"none",
+"work",
+"type",
+"model"
+],
+"tags": [
+"side",
+"nav: inset",
+"motion: stack"
+]
+},
+{
+"id": "stage",
+"label": "Performer demonstrates with one prop",
+"detail": "Draw distinct silhouettes on a wide stage.",
+"group": "character",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"none",
+"work",
+"type",
+"ui",
+"model"
+],
+"tags": [
+"caption",
+"nav: quiet",
+"motion: dock"
+]
+},
+{
+"id": "peek",
+"label": "Small figure follows a change",
+"detail": "Place the figure low on one edge and its object high opposite. State the offer.",
+"group": "character",
+"kinds": [
+"product",
+"software",
+"portfolio",
+"place",
+"site"
+],
+"media": [
+"none",
+"type",
+"ui",
+"work",
+"model"
+],
+"tags": [
+"island",
+"nav: inset",
+"motion: hinge"
+]
+},
+{
+"id": "proof",
+"label": "Edits beside their effect",
+"detail": "Align the first field in a contrasting side panel with the detail it edits.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"bench",
+"nav: toolbar",
+"motion: reveal"
+]
+},
+{
+"id": "directory",
+"label": "Index beside a record",
+"detail": "Align record title and index rows. Mark selection in text and color.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"rail",
+"nav: side",
+"motion: dock"
+]
+},
+{
+"id": "inline",
+"label": "Answer under its source",
+"detail": "Name rows clearly. Give each one action. Open a shallow editor in the row.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"rows",
+"nav: bar",
+"motion: slide"
+]
+},
+{
+"id": "folio",
+"label": "Document with aligned facts",
+"detail": "Inset one broad document. Align result with source and action.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"sheet",
+"nav: within",
+"motion: draw"
+]
+},
+{
+"id": "switchboard",
+"label": "Shared scope over changing views",
+"detail": "Set scope and status over a full-width task. Use tabs for distinct views.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"strip",
+"nav: tabs",
+"motion: stack"
+]
+},
+{
+"id": "spotlight",
+"label": "One decision at a time",
+"detail": "Enlarge the choice by its evidence. Mute edges. Give one action strong color.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"focus",
+"nav: within",
+"motion: reframe"
+]
+},
+{
+"id": "ledger-room",
+"label": "Dense comparison with a stable key",
+"detail": "Darken row names. Align units and values. Tint selection. Filter by heading.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"matrix",
+"nav: bar",
+"motion: dock"
+]
+},
+{
+"id": "worktop",
+"label": "Tools at the working edge",
+"detail": "Fill the screen with the work. Align tools left. Mark selection in place and in text.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"canvas",
+"nav: toolbar",
+"motion: hinge"
+]
+},
+{
+"id": "inbox",
+"label": "One request and its next step",
+"detail": "Pair evidence and decision in a full column. Show the next request at the edge.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"pairing",
+"nav: within",
+"motion: dock"
+]
+},
+{
+"id": "inspector",
+"label": "Temporary tool beside selection",
+"detail": "Lead with the active property beside the item. Compare source and value at full size.",
+"group": "workspace",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"focus",
+"nav: toolbar",
+"motion: slide"
+]
+},
+{
+"id": "triage-desk",
+"label": "Queue by next decision",
+"detail": "Group by reason beside one open case. Show known owner and age. Reserve warmth for exceptions.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"lane",
+"nav: side",
+"motion: slide"
+]
+},
+{
+"id": "audit",
+"label": "Verify a change against its source",
+"detail": "Align old and new per field. Mark changes by shape and one accent.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"bench",
+"nav: bar",
+"motion: reveal"
+]
+},
+{
+"id": "roster",
+"label": "Resources by time or capacity",
+"detail": "Pin resources beside a pale grid. Map time or capacity to position. Mark conflicts by texture and text.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"matrix",
+"nav: toolbar",
+"motion: slide"
+]
+},
+{
+"id": "telemetry",
+"label": "Signal above exact readings",
+"detail": "Plot one signal over its readings. Label unit and interval. Keep the baseline faint.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"strip",
+"nav: bar",
+"motion: draw"
+]
+},
+{
+"id": "surveyor",
+"label": "Map with a linked list",
+"detail": "Pair the map with search results. Outline selections. Describe spatial links in the list.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"canvas",
+"nav: side",
+"motion: reframe"
+]
+},
+{
+"id": "editions",
+"label": "Revisions at equal scale",
+"detail": "Compare from one origin on neutral ground. Set version, owner and decision outside.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"focus",
+"nav: tabs",
+"motion: reveal"
+]
+},
+{
+"id": "layers",
+"label": "Inherited and local settings",
+"detail": "Emphasize the effective value over its source. Group local exceptions by exact scope.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"sheet",
+"nav: side",
+"motion: stack"
+]
+},
+{
+"id": "distribution",
+"label": "Claims on a shared amount",
+"detail": "Set remaining capacity in a solid margin. Contrast claims beside it. Include units per row.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"lane",
+"nav: within",
+"motion: dock"
+]
+},
+{
+"id": "agenda",
+"label": "Bookings with conflicts in context",
+"detail": "Align times by a wide booking lane. Size by known duration only. Mark conflicting entries.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"calendar",
+"nav: tabs",
+"motion: dock"
+]
+},
+{
+"id": "handover",
+"label": "Work stages with a handover",
+"detail": "Give each stage a column and total. Widen the bottleneck for cause and next step.",
+"group": "operations",
+"kinds": [
+"dashboard"
+],
+"media": [],
+"tags": [
+"board",
+"nav: bar",
+"motion: slide"
+]
+}
+],
+"palettes": [
+{
+"id": "white-link-blue",
+"label": "Sheet and biro",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"software",
+"finance",
+"professional",
+"care",
+"retail"
+],
+"tags": [
+"light-neutral",
+"mono-accent",
+"saas",
+"devtool",
+"fintech",
+"law",
+"clinic",
+"retail"
+],
+"colors": [
+"#ffffff",
+"#ebebeb",
+"#111111",
+"#4c4c4c",
+"#0a3bd1",
+"#ffffff"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#ebebeb",
+"ink": "#111111",
+"muted": "#4c4c4c",
+"accent": "#0a3bd1",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "cool-white-slate",
+"label": "Frost and slate",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"care",
+"professional",
+"software",
+"finance",
+"tech"
+],
+"tags": [
+"light-neutral",
+"clinic",
+"wellness",
+"saas",
+"fintech",
+"law",
+"hardware"
+],
+"colors": [
+"#fcfcfc",
+"#e3e5e6",
+"#262f33",
+"#4a4a4a",
+"#067987",
+"#ffffff"
+],
+"roles": {
+"bg": "#fcfcfc",
+"surface": "#e3e5e6",
+"ink": "#262f33",
+"muted": "#4a4a4a",
+"accent": "#067987",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "rose-grey-green",
+"label": "Rose grey, green",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"food",
+"care",
+"culture",
+"retail"
+],
+"tags": [
+"light-neutral",
+"cafe",
+"bakery",
+"studio",
+"wellness",
+"wedding",
+"retail"
+],
+"colors": [
+"#fdfdfd",
+"#d7d1cf",
+"#2b2622",
+"#4b4b4b",
+"#068645",
+"#ffffff"
+],
+"roles": {
+"bg": "#fdfdfd",
+"surface": "#d7d1cf",
+"ink": "#2b2622",
+"muted": "#4b4b4b",
+"accent": "#068645",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "paper-grey-brass",
+"label": "Newsprint and brass",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"creative",
+"professional",
+"handmade",
+"culture"
+],
+"tags": [
+"light-neutral",
+"agency",
+"studio",
+"restaurant",
+"workshop",
+"law"
+],
+"colors": [
+"#ffffff",
+"#d4d4cf",
+"#181715",
+"#4c4c4c",
+"#cfc00a",
+"#000000"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#d4d4cf",
+"ink": "#181715",
+"muted": "#4c4c4c",
+"accent": "#cfc00a",
+"accentInk": "#000000"
+}
+},
+{
+"id": "stone-blueprint",
+"label": "Stone and blueprint",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"tech",
+"software",
+"creative"
+],
+"tags": [
+"light-neutral",
+"workshop",
+"hardware",
+"agency",
+"studio",
+"devtool"
+],
+"colors": [
+"#fcfcfc",
+"#cbcbc8",
+"#26251e",
+"#4a4a4a",
+"#0a42d1",
+"#ffffff"
+],
+"roles": {
+"bg": "#fcfcfc",
+"surface": "#cbcbc8",
+"ink": "#26251e",
+"muted": "#4a4a4a",
+"accent": "#0a42d1",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "white-navy-tab",
+"label": "Navy on white",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"places",
+"retail",
+"care",
+"professional",
+"finance"
+],
+"tags": [
+"light-neutral",
+"photographic-neutral",
+"hotel",
+"retail",
+"consumer-product",
+"clinic"
+],
+"colors": [
+"#fdfdfd",
+"#ebebeb",
+"#2a2d34",
+"#4b4b4b",
+"#1d2b5c",
+"#ffffff"
+],
+"roles": {
+"bg": "#fdfdfd",
+"surface": "#ebebeb",
+"ink": "#2a2d34",
+"muted": "#4b4b4b",
+"accent": "#1d2b5c",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "three-stones",
+"label": "Three stones",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"places",
+"care",
+"culture",
+"professional",
+"handmade"
+],
+"tags": [
+"light-neutral",
+"photographic-neutral",
+"hotel",
+"wellness",
+"wedding",
+"studio",
+"law",
+"clinic"
+],
+"colors": [
+"#ffffff",
+"#d9d4cc",
+"#333231",
+"#4c4c4c",
+"#6f655a",
+"#ffffff"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#d9d4cc",
+"ink": "#333231",
+"muted": "#4c4c4c",
+"accent": "#6f655a",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "putty-black-teal",
+"label": "Putty, black, teal",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"tech",
+"retail",
+"creative",
+"care"
+],
+"tags": [
+"light-neutral",
+"photographic-neutral",
+"cafe",
+"restaurant",
+"workshop",
+"studio",
+"hardware",
+"consumer-product"
+],
+"colors": [
+"#fcfcfc",
+"#cbc7c0",
+"#0a0a0a",
+"#4a4a4a",
+"#08809f",
+"#000000"
+],
+"roles": {
+"bg": "#fcfcfc",
+"surface": "#cbc7c0",
+"ink": "#0a0a0a",
+"muted": "#4a4a4a",
+"accent": "#08809f",
+"accentInk": "#000000"
+}
+},
+{
+"id": "moss-sand",
+"label": "Sand and moss",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"food",
+"places",
+"care",
+"handmade"
+],
+"tags": [
+"light-neutral",
+"earth",
+"cafe",
+"bakery",
+"hotel",
+"wellness",
+"restaurant"
+],
+"colors": [
+"#f5f2ee",
+"#cac3b3",
+"#2a2a26",
+"#454545",
+"#4f6238",
+"#ffffff"
+],
+"roles": {
+"bg": "#f5f2ee",
+"surface": "#cac3b3",
+"ink": "#2a2a26",
+"muted": "#454545",
+"accent": "#4f6238",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "green-mat-chocolate",
+"label": "Bone, green, chocolate",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"food",
+"places",
+"handmade"
+],
+"tags": [
+"light-neutral",
+"earth",
+"cafe",
+"bakery",
+"restaurant",
+"hotel"
+],
+"colors": [
+"#f4f2ee",
+"#d1cdc5",
+"#261e1b",
+"#454545",
+"#456f3a",
+"#ffffff"
+],
+"roles": {
+"bg": "#f4f2ee",
+"surface": "#d1cdc5",
+"ink": "#261e1b",
+"muted": "#454545",
+"accent": "#456f3a",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "lunar-grey-bronze",
+"label": "Lunar and bronze",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "dark-neutral",
+"kinds": [
+"tech",
+"finance",
+"games",
+"software"
+],
+"tags": [
+"dark-neutral",
+"hardware",
+"ai",
+"fintech",
+"game"
+],
+"colors": [
+"#111111",
+"#1c1c1c",
+"#f2f2f2",
+"#afafaf",
+"#f7954b",
+"#000000"
+],
+"roles": {
+"bg": "#111111",
+"surface": "#1c1c1c",
+"ink": "#f2f2f2",
+"muted": "#afafaf",
+"accent": "#f7954b",
+"accentInk": "#000000"
+}
+},
+{
+"id": "blue-black-cornflower",
+"label": "Night and sky blue",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "dark-neutral",
+"kinds": [
+"software",
+"finance",
+"games",
+"tech"
+],
+"tags": [
+"dark-neutral",
+"ai",
+"devtool",
+"saas",
+"fintech",
+"game"
+],
+"colors": [
+"#0a0d14",
+"#131824",
+"#e9edf3",
+"#acacac",
+"#5ab9fc",
+"#000000"
+],
+"roles": {
+"bg": "#0a0d14",
+"surface": "#131824",
+"ink": "#e9edf3",
+"muted": "#acacac",
+"accent": "#5ab9fc",
+"accentInk": "#000000"
+}
+},
+{
+"id": "green-black-bone",
+"label": "Green-black and bone",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "dark-neutral",
+"kinds": [
+"software",
+"tech",
+"games"
+],
+"tags": [
+"dark-neutral",
+"earth",
+"ai",
+"devtool",
+"hardware",
+"game"
+],
+"colors": [
+"#161c1a",
+"#1f2725",
+"#e3e2da",
+"#b7b7b7",
+"#6ef8c4",
+"#000000"
+],
+"roles": {
+"bg": "#161c1a",
+"surface": "#1f2725",
+"ink": "#e3e2da",
+"muted": "#b7b7b7",
+"accent": "#6ef8c4",
+"accentInk": "#000000"
+}
+},
+{
+"id": "black-crimson",
+"label": "Black and crimson",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "dark-neutral",
+"kinds": [
+"games",
+"tech",
+"sport"
+],
+"tags": [
+"dark-neutral",
+"mono-accent",
+"game",
+"hardware"
+],
+"colors": [
+"#0a0a0a",
+"#151515",
+"#efefef",
+"#ababab",
+"#f74b60",
+"#000000"
+],
+"roles": {
+"bg": "#0a0a0a",
+"surface": "#151515",
+"ink": "#efefef",
+"muted": "#ababab",
+"accent": "#f74b60",
+"accentInk": "#000000"
+}
+},
+{
+"id": "forest-pale-lime",
+"label": "Forest and lime",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "dark-neutral",
+"kinds": [
+"games",
+"software",
+"sport"
+],
+"tags": [
+"dark-neutral",
+"earth",
+"game",
+"devtool",
+"ai"
+],
+"colors": [
+"#0f1f10",
+"#162a17",
+"#ffffff",
+"#b7b7b7",
+"#c6fa94",
+"#000000"
+],
+"roles": {
+"bg": "#0f1f10",
+"surface": "#162a17",
+"ink": "#ffffff",
+"muted": "#b7b7b7",
+"accent": "#c6fa94",
+"accentInk": "#000000"
+}
+},
+{
+"id": "charcoal-room-sage",
+"label": "Charcoal and sage",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "dark-neutral",
+"kinds": [
+"tech",
+"software",
+"finance"
+],
+"tags": [
+"dark-neutral",
+"photographic-neutral",
+"hardware",
+"ai",
+"fintech"
+],
+"colors": [
+"#1c1c1c",
+"#262626",
+"#f1f1ef",
+"#b8b8b8",
+"#a9bb9c",
+"#1c1c1c"
+],
+"roles": {
+"bg": "#1c1c1c",
+"surface": "#262626",
+"ink": "#f1f1ef",
+"muted": "#b8b8b8",
+"accent": "#a9bb9c",
+"accentInk": "#1c1c1c"
+}
+},
+{
+"id": "warm-black-gold",
+"label": "Warm black, gold",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "dark-neutral",
+"kinds": [
+"games",
+"tech",
+"finance",
+"culture"
+],
+"tags": [
+"dark-neutral",
+"photographic-neutral",
+"game",
+"hardware",
+"fintech"
+],
+"colors": [
+"#0c0a08",
+"#181512",
+"#ffffff",
+"#ababab",
+"#f7bd4b",
+"#000000"
+],
+"roles": {
+"bg": "#0c0a08",
+"surface": "#181512",
+"ink": "#ffffff",
+"muted": "#ababab",
+"accent": "#f7bd4b",
+"accentInk": "#000000"
+}
+},
+{
+"id": "graphite-safety-orange",
+"label": "Graphite and orange",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "mono-accent",
+"kinds": [
+"tech",
+"software",
+"games",
+"sport"
+],
+"tags": [
+"mono-accent",
+"dark-neutral",
+"hardware",
+"devtool",
+"game"
+],
+"colors": [
+"#18191b",
+"#222427",
+"#eff0f1",
+"#b5b5b5",
+"#ff6742",
+"#000000"
+],
+"roles": {
+"bg": "#18191b",
+"surface": "#222427",
+"ink": "#eff0f1",
+"muted": "#b5b5b5",
+"accent": "#ff6742",
+"accentInk": "#000000"
+}
+},
+{
+"id": "soot-pale-lime",
+"label": "Soot and lime",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "mono-accent",
+"kinds": [
+"software",
+"games"
+],
+"tags": [
+"mono-accent",
+"dark-neutral",
+"devtool",
+"ai",
+"saas",
+"game"
+],
+"colors": [
+"#0f0f0f",
+"#1a1a1a",
+"#ffffff",
+"#aeaeae",
+"#dafa9c",
+"#000000"
+],
+"roles": {
+"bg": "#0f0f0f",
+"surface": "#1a1a1a",
+"ink": "#ffffff",
+"muted": "#aeaeae",
+"accent": "#dafa9c",
+"accentInk": "#000000"
+}
+},
+{
+"id": "plum-black-pink",
+"label": "Plum-black and pink",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "mono-accent",
+"kinds": [
+"games",
+"culture"
+],
+"tags": [
+"mono-accent",
+"dark-neutral",
+"game",
+"ai"
+],
+"colors": [
+"#0d060b",
+"#1b0e17",
+"#ffffff",
+"#aaaaaa",
+"#ff488b",
+"#000000"
+],
+"roles": {
+"bg": "#0d060b",
+"surface": "#1b0e17",
+"ink": "#ffffff",
+"muted": "#aaaaaa",
+"accent": "#ff488b",
+"accentInk": "#000000"
+}
+},
+{
+"id": "white-signal-red",
+"label": "Signal red, white",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "mono-accent",
+"kinds": [
+"retail",
+"creative",
+"tech",
+"sport",
+"culture"
+],
+"tags": [
+"mono-accent",
+"restaurant",
+"retail",
+"agency",
+"consumer-product",
+"hardware"
+],
+"colors": [
+"#fdfdfd",
+"#ebebeb",
+"#0a0a0a",
+"#4b4b4b",
+"#d1150a",
+"#ffffff"
+],
+"roles": {
+"bg": "#fdfdfd",
+"surface": "#ebebeb",
+"ink": "#0a0a0a",
+"muted": "#4b4b4b",
+"accent": "#d1150a",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "white-mint-tiles",
+"label": "Greys and mint",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "mono-accent",
+"kinds": [
+"software",
+"finance",
+"retail"
+],
+"tags": [
+"mono-accent",
+"saas",
+"ai",
+"fintech",
+"consumer-product"
+],
+"colors": [
+"#ffffff",
+"#ebebeb",
+"#232323",
+"#4c4c4c",
+"#00db62",
+"#000000"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#ebebeb",
+"ink": "#232323",
+"muted": "#4c4c4c",
+"accent": "#00db62",
+"accentInk": "#000000"
+}
+},
+{
+"id": "cool-grey-cobalt",
+"label": "Cool grey, cobalt",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "mono-accent",
+"kinds": [
+"software",
+"finance",
+"tech"
+],
+"tags": [
+"mono-accent",
+"devtool",
+"saas",
+"ai",
+"fintech",
+"hardware"
+],
+"colors": [
+"#fcfcfc",
+"#dadcdf",
+"#0b0c0e",
+"#4a4a4a",
+"#0a18d1",
+"#ffffff"
+],
+"roles": {
+"bg": "#fcfcfc",
+"surface": "#dadcdf",
+"ink": "#0b0c0e",
+"muted": "#4a4a4a",
+"accent": "#0a18d1",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "offwhite-bottle-yellow",
+"label": "Bottle ink, yellow",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "mono-accent",
+"kinds": [
+"retail"
+],
+"tags": [
+"mono-accent",
+"bakery",
+"cafe",
+"retail",
+"consumer-product"
+],
+"colors": [
+"#fdfdfd",
+"#e3e3e3",
+"#1e2621",
+"#4b4b4b",
+"#d3bf08",
+"#000000"
+],
+"roles": {
+"bg": "#fdfdfd",
+"surface": "#e3e3e3",
+"ink": "#1e2621",
+"muted": "#4b4b4b",
+"accent": "#d3bf08",
+"accentInk": "#000000"
+}
+},
+{
+"id": "teal-on-paper",
+"label": "Teal on paper",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "two-tone",
+"kinds": [
+"care",
+"professional",
+"finance",
+"software"
+],
+"tags": [
+"two-tone",
+"clinic",
+"law",
+"wellness",
+"fintech",
+"saas"
+],
+"colors": [
+"#ffffff",
+"#e3e5e4",
+"#404b4c",
+"#4c4c4c",
+"#04535e",
+"#ffffff"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#e3e5e4",
+"ink": "#404b4c",
+"muted": "#4c4c4c",
+"accent": "#04535e",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "navy-pink",
+"label": "Navy and pink",
+"detail": "Navy grounds keep the page dark. Pink headings and controls sit alongside pale reading text.",
+"group": "two-tone",
+"kinds": [
+"creative",
+"games",
+"culture"
+],
+"tags": [
+"two-tone",
+"single-field",
+"agency",
+"game"
+],
+"colors": [
+"#1a2039",
+"#282f49",
+"#c9bdc0",
+"#bebebe",
+"#f9a3c0",
+"#000000"
+],
+"roles": {
+"bg": "#1a2039",
+"surface": "#282f49",
+"ink": "#c9bdc0",
+"muted": "#bebebe",
+"accent": "#f9a3c0",
+"accentInk": "#000000"
+}
+},
+{
+"id": "blush-aubergine",
+"label": "Blush and aubergine",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "two-tone",
+"kinds": [
+"culture",
+"creative",
+"retail"
+],
+"tags": [
+"two-tone",
+"wedding",
+"studio",
+"agency",
+"consumer-product"
+],
+"colors": [
+"#fdfdfd",
+"#d9b9ab",
+"#2a2226",
+"#4b4b4b",
+"#4b0431",
+"#ffffff"
+],
+"roles": {
+"bg": "#fdfdfd",
+"surface": "#d9b9ab",
+"ink": "#2a2226",
+"muted": "#4b4b4b",
+"accent": "#4b0431",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "cobalt-on-sand",
+"label": "Cobalt on sand",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "two-tone",
+"kinds": [
+"retail",
+"creative",
+"culture",
+"software"
+],
+"tags": [
+"two-tone",
+"bakery",
+"cafe",
+"studio",
+"retail",
+"agency",
+"workshop"
+],
+"colors": [
+"#ffffff",
+"#d2c8b4",
+"#343840",
+"#4c4c4c",
+"#062b8a",
+"#ffffff"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#d2c8b4",
+"ink": "#343840",
+"muted": "#4c4c4c",
+"accent": "#062b8a",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "oxblood-grey",
+"label": "Oxblood and grey",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "two-tone",
+"kinds": [
+"professional",
+"creative",
+"retail",
+"culture"
+],
+"tags": [
+"two-tone",
+"restaurant",
+"law",
+"agency",
+"retail",
+"studio"
+],
+"colors": [
+"#fcfcfc",
+"#cecece",
+"#433938",
+"#4a4a4a",
+"#83060f",
+"#ffffff"
+],
+"roles": {
+"bg": "#fcfcfc",
+"surface": "#cecece",
+"ink": "#433938",
+"muted": "#4a4a4a",
+"accent": "#83060f",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "olive-on-bone",
+"label": "Olive on bone",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "two-tone",
+"kinds": [
+"food",
+"places",
+"care",
+"handmade",
+"professional"
+],
+"tags": [
+"two-tone",
+"earth",
+"restaurant",
+"hotel",
+"wellness",
+"bakery",
+"studio",
+"law"
+],
+"colors": [
+"#f7f5ef",
+"#d8d7d3",
+"#3d4038",
+"#4b4b4b",
+"#3e5004",
+"#ffffff"
+],
+"roles": {
+"bg": "#f7f5ef",
+"surface": "#d8d7d3",
+"ink": "#3d4038",
+"muted": "#4b4b4b",
+"accent": "#3e5004",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "burgundy-bubblegum",
+"label": "Burgundy and bubblegum",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "two-tone",
+"kinds": [
+"creative",
+"games"
+],
+"tags": [
+"two-tone",
+"agency",
+"game"
+],
+"colors": [
+"#3d0012",
+"#4d0519",
+"#c6bcc1",
+"#b6b6b6",
+"#ff99d3",
+"#000000"
+],
+"roles": {
+"bg": "#3d0012",
+"surface": "#4d0519",
+"ink": "#c6bcc1",
+"muted": "#b6b6b6",
+"accent": "#ff99d3",
+"accentInk": "#000000"
+}
+},
+{
+"id": "bottle-green-gold",
+"label": "Bottle green, gold",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "two-tone",
+"kinds": [
+"food",
+"games",
+"culture",
+"places"
+],
+"tags": [
+"two-tone",
+"earth",
+"restaurant",
+"game"
+],
+"colors": [
+"#133621",
+"#1a4429",
+"#dcdacf",
+"#d0d0d0",
+"#f8db68",
+"#000000"
+],
+"roles": {
+"bg": "#133621",
+"surface": "#1a4429",
+"ink": "#dcdacf",
+"muted": "#d0d0d0",
+"accent": "#f8db68",
+"accentInk": "#000000"
+}
+},
+{
+"id": "cobalt-field",
+"label": "Cobalt field",
+"detail": "One electric cobalt fills everything, with white and pale type; photographs keep their own colour and are shown large. A single yellow dot or button is the only other colour on the page.",
+"group": "single-field",
+"kinds": [
+"creative",
+"games",
+"software"
+],
+"tags": [
+"single-field",
+"agency",
+"game"
+],
+"colors": [
+"#0034eb",
+"#002ac3",
+"#ffffff",
+"#ffffff",
+"#e9e34a",
+"#000000"
+],
+"roles": {
+"bg": "#0034eb",
+"surface": "#002ac3",
+"ink": "#ffffff",
+"muted": "#ffffff",
+"accent": "#e9e34a",
+"accentInk": "#000000"
+}
+},
+{
+"id": "mustard-field",
+"label": "Mustard and black",
+"detail": "One warm mustard field for the whole page with black ink only. Royal blue is the single interruption, kept to a sliver along one edge or one small button.",
+"group": "single-field",
+"kinds": [
+"creative",
+"retail"
+],
+"tags": [
+"single-field",
+"agency",
+"consumer-product"
+],
+"colors": [
+"#e1ac10",
+"#cd9d0f",
+"#0b0b0b",
+"#171717",
+"#111111",
+"#e1ac10"
+],
+"roles": {
+"bg": "#e1ac10",
+"surface": "#cd9d0f",
+"ink": "#0b0b0b",
+"muted": "#171717",
+"accent": "#111111",
+"accentInk": "#e1ac10"
+}
+},
+{
+"id": "carmine-field",
+"label": "Carmine field",
+"detail": "Deep red frames work on flat charcoal. White headings and neutral secondary text stay legible across both.",
+"group": "single-field",
+"kinds": [
+"creative",
+"games",
+"culture"
+],
+"tags": [
+"single-field",
+"agency",
+"game"
+],
+"colors": [
+"#9c1220",
+"#830115",
+"#ffffff",
+"#ffffff",
+"#ffd9dc",
+"#000000"
+],
+"roles": {
+"bg": "#9c1220",
+"surface": "#830115",
+"ink": "#ffffff",
+"muted": "#ffffff",
+"accent": "#ffd9dc",
+"accentInk": "#000000"
+}
+},
+{
+"id": "pink-field-lime",
+"label": "Bubblegum and lime",
+"detail": "A flat bubblegum pink field with black type from top to bottom. Fluorescent lime is the action colour only: the menu button, one highlighter swipe behind a word and the main button.",
+"group": "single-field",
+"kinds": [
+"retail",
+"creative"
+],
+"tags": [
+"single-field",
+"consumer-product",
+"agency"
+],
+"colors": [
+"#ff87ab",
+"#ea7498",
+"#0a0a0a",
+"#0d0d0d",
+"#def915",
+"#000000"
+],
+"roles": {
+"bg": "#ff87ab",
+"surface": "#ea7498",
+"ink": "#0a0a0a",
+"muted": "#0d0d0d",
+"accent": "#def915",
+"accentInk": "#000000"
+}
+},
+{
+"id": "sky-field-navy",
+"label": "Sky and navy",
+"detail": "Sky blue and white carry dark reading text. Orange marks the action.",
+"group": "single-field",
+"kinds": [
+"retail",
+"creative",
+"sport"
+],
+"tags": [
+"single-field",
+"consumer-product",
+"agency"
+],
+"colors": [
+"#6bb4ee",
+"#82c7ff",
+"#12181d",
+"#0e0e0e",
+"#13235b",
+"#ffffff"
+],
+"roles": {
+"bg": "#6bb4ee",
+"surface": "#82c7ff",
+"ink": "#12181d",
+"muted": "#0e0e0e",
+"accent": "#13235b",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "orange-field-black",
+"label": "Orange and black",
+"detail": "Hot orange is the page: one flat field with blue-black type, flipping at a hard horizontal seam to a white section when the content needs a rest. The button is a solid block of the same blue-black with orange text, and every other colour comes from the objects shown.",
+"group": "single-field",
+"kinds": [
+"creative",
+"retail",
+"sport"
+],
+"tags": [
+"single-field",
+"two-tone",
+"agency",
+"consumer-product"
+],
+"colors": [
+"#ff7a1f",
+"#ff9c67",
+"#080f13",
+"#000000",
+"#050f16",
+"#ffffff"
+],
+"roles": {
+"bg": "#ff7a1f",
+"surface": "#ff9c67",
+"ink": "#080f13",
+"muted": "#000000",
+"accent": "#050f16",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "tobacco-olive",
+"label": "Tobacco and olive",
+"detail": "Tobacco brown fills the page with bone type, and photographs stay in browns and ochre. One olive block holds the main text or the button, and a single ochre band may break the brown once.",
+"group": "single-field",
+"kinds": [
+"food",
+"games",
+"handmade",
+"culture"
+],
+"tags": [
+"single-field",
+"earth",
+"restaurant",
+"game"
+],
+"colors": [
+"#472913",
+"#55321a",
+"#e2e0d6",
+"#d1d1d1",
+"#bcc072",
+"#2b1a0c"
+],
+"roles": {
+"bg": "#472913",
+"surface": "#55321a",
+"ink": "#e2e0d6",
+"muted": "#d1d1d1",
+"accent": "#bcc072",
+"accentInk": "#2b1a0c"
+}
+},
+{
+"id": "poster-chapters",
+"label": "Poster chapters",
+"detail": "Each chapter takes one flat field in turn (coral red, near-black, bone, green, yellow) with black or bone type and no tints between them. Green doubles as the accent for the one button when the ground is bone or black. Four grounds a page at most (the expressive limit): the base and three of these fields.",
+"group": "flat-loud",
+"kinds": [
+"creative",
+"games",
+"retail"
+],
+"tags": [
+"flat-loud",
+"agency",
+"game",
+"consumer-product"
+],
+"colors": [
+"#e6e0d2",
+"#d2ccbf",
+"#1a1a1a",
+"#3a3a3a",
+"#18bc42",
+"#000000"
+],
+"roles": {
+"bg": "#e6e0d2",
+"surface": "#d2ccbf",
+"ink": "#1a1a1a",
+"muted": "#3a3a3a",
+"accent": "#18bc42",
+"accentInk": "#000000"
+}
+},
+{
+"id": "blue-red-black",
+"label": "Blue, red, black",
+"detail": "Three flat poster colours each own whole sections: electric blue, red-orange and black, with white for the areas that show the product. No tints sit between them, and blue is the button colour on white. Four grounds a page at most (the expressive limit): the base and three of these fields.",
+"group": "flat-loud",
+"kinds": [
+"creative",
+"software"
+],
+"tags": [
+"flat-loud",
+"agency",
+"devtool"
+],
+"colors": [
+"#ffffff",
+"#ebebeb",
+"#0a0a0a",
+"#4c4c4c",
+"#1f30e0",
+"#ffffff"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#ebebeb",
+"ink": "#0a0a0a",
+"muted": "#4c4c4c",
+"accent": "#1f30e0",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "charcoal-primaries",
+"label": "Charcoal and primaries",
+"detail": "A charcoal ground holds flat poster primaries assigned to whole panels: red, blue, teal green and yellow, each placed against a different one. Type is white, or black on yellow; teal green is the button colour on charcoal. Four grounds a page at most (the expressive limit): the base and three of these fields.",
+"group": "flat-loud",
+"kinds": [
+"games",
+"creative"
+],
+"tags": [
+"flat-loud",
+"game",
+"agency"
+],
+"colors": [
+"#191919",
+"#242424",
+"#ffffff",
+"#b5b5b5",
+"#0c7866",
+"#ffffff"
+],
+"roles": {
+"bg": "#191919",
+"surface": "#242424",
+"ink": "#ffffff",
+"muted": "#b5b5b5",
+"accent": "#0c7866",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "ultramarine-yellow",
+"label": "Ultramarine and yellow",
+"detail": "Each section is one flat field in sequence: ultramarine, black, yellow, then ultramarine again, with white type on blue and black, and black type on yellow. Green is the only small accent and never grows larger than a button. Four grounds a page at most (the expressive limit): the base and three of these fields.",
+"group": "flat-loud",
+"kinds": [
+"creative",
+"games",
+"sport"
+],
+"tags": [
+"flat-loud",
+"agency",
+"game"
+],
+"colors": [
+"#1423b8",
+"#0e00a1",
+"#ffffff",
+"#e6e6e6",
+"#f7dd47",
+"#0b1470"
+],
+"roles": {
+"bg": "#1423b8",
+"surface": "#0e00a1",
+"ink": "#ffffff",
+"muted": "#e6e6e6",
+"accent": "#f7dd47",
+"accentInk": "#0b1470"
+}
+},
+{
+"id": "candy-chapters",
+"label": "Candy chapters",
+"detail": "Each section owns one flat candy colour: yellow first, then white, pink, cyan and orange, with all type in black. Magenta is kept for buttons alone. Four grounds a page at most (the expressive limit): the base and three of these fields.",
+"group": "flat-loud",
+"kinds": [
+"retail",
+"games"
+],
+"tags": [
+"flat-loud",
+"consumer-product",
+"game"
+],
+"colors": [
+"#ffd249",
+"#ebbe2e",
+"#0a0a0a",
+"#343434",
+"#f53fd6",
+"#000000"
+],
+"roles": {
+"bg": "#ffd249",
+"surface": "#ebbe2e",
+"ink": "#0a0a0a",
+"muted": "#343434",
+"accent": "#f53fd6",
+"accentInk": "#000000"
+}
+},
+{
+"id": "orange-sky-lime",
+"label": "Orange, sky, lime",
+"detail": "The page ground changes as you read: orange first, then sky blue, then acid lime at the end, with one near-black band between; type stays black on all three colours. Crimson is one small button per field. Four grounds a page at most (the expressive limit): the base and three of these fields.",
+"group": "flat-loud",
+"kinds": [
+"retail",
+"creative",
+"sport"
+],
+"tags": [
+"flat-loud",
+"consumer-product",
+"agency"
+],
+"colors": [
+"#ff8126",
+"#ffa26b",
+"#111111",
+"#000000",
+"#4db3ff",
+"#161615"
+],
+"roles": {
+"bg": "#ff8126",
+"surface": "#ffa26b",
+"ink": "#111111",
+"muted": "#000000",
+"accent": "#4db3ff",
+"accentInk": "#161615"
+}
+},
+{
+"id": "post-red-mustard",
+"label": "Post red, mustard",
+"detail": "Post red and bone alternate as full section fields, with red holding the opening and the close. Mustard, slate blue and maroon are kept for whole card frames, and slate blue also fills the one button. Four grounds a page at most (the expressive limit): the base and three of these fields.",
+"group": "flat-loud",
+"kinds": [
+"creative",
+"food",
+"culture"
+],
+"tags": [
+"flat-loud",
+"agency",
+"restaurant"
+],
+"colors": [
+"#e2dccf",
+"#cec9bc",
+"#201716",
+"#383838",
+"#c8141f",
+"#ffffff"
+],
+"roles": {
+"bg": "#e2dccf",
+"surface": "#cec9bc",
+"ink": "#201716",
+"muted": "#383838",
+"accent": "#c8141f",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "mint-orange-grey",
+"label": "Grey, mint, orange",
+"detail": "Black on white to start, then whole sections flood with flat mid-grey, acid mint and orange in turn. Photographs inside a flooded section keep the treatment section 0 deals (black-and-white only where it deals that), and mint is also the button colour on white and black. Four grounds a page at most (the expressive limit): the base and three of these fields.",
+"group": "flat-loud",
+"kinds": [
+"creative",
+"software"
+],
+"tags": [
+"flat-loud",
+"agency",
+"saas"
+],
+"colors": [
+"#ffffff",
+"#ebebeb",
+"#000000",
+"#4c4c4c",
+"#a7ff9c",
+"#000000"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#ebebeb",
+"ink": "#000000",
+"muted": "#4c4c4c",
+"accent": "#a7ff9c",
+"accentInk": "#000000"
+}
+},
+{
+"id": "report-blocks",
+"label": "Report blocks",
+"detail": "A white base with flat blocks of orange, sage, acid yellow and black assigned to whole modules: figure tiles, quote panels and chapter bands. Text is black on every colour and off-white on black, and orange is also the button colour. Four grounds a page at most (the expressive limit): the base and three of these fields.",
+"group": "flat-loud",
+"kinds": [
+"creative",
+"finance"
+],
+"tags": [
+"flat-loud",
+"agency",
+"fintech"
+],
+"colors": [
+"#ffffff",
+"#ebebeb",
+"#000000",
+"#4c4c4c",
+"#fe7141",
+"#000000"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#ebebeb",
+"ink": "#000000",
+"muted": "#4c4c4c",
+"accent": "#fe7141",
+"accentInk": "#000000"
+}
+},
+{
+"id": "card-pastels",
+"label": "Card pastels",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "pastel-fields",
+"kinds": [
+"creative",
+"software",
+"retail"
+],
+"tags": [
+"pastel-fields",
+"agency",
+"saas",
+"consumer-product",
+"studio"
+],
+"colors": [
+"#ffffff",
+"#e3e3e1",
+"#000000",
+"#4c4c4c",
+"#d10a6d",
+"#ffffff"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#e3e3e1",
+"ink": "#000000",
+"muted": "#4c4c4c",
+"accent": "#d10a6d",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "mint-pink-accounts",
+"label": "Mint and pink",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "pastel-fields",
+"kinds": [
+"finance",
+"software",
+"retail"
+],
+"tags": [
+"pastel-fields",
+"fintech",
+"saas",
+"bakery",
+"retail"
+],
+"colors": [
+"#fcfcfc",
+"#e4e4e4",
+"#0a0a0a",
+"#4a4a4a",
+"#c2255c",
+"#ffffff"
+],
+"roles": {
+"bg": "#fcfcfc",
+"surface": "#e4e4e4",
+"ink": "#0a0a0a",
+"muted": "#4a4a4a",
+"accent": "#c2255c",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "swap-pastels",
+"label": "Swapping pastels",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "pastel-fields",
+"kinds": [
+"creative",
+"retail",
+"software"
+],
+"tags": [
+"pastel-fields",
+"agency",
+"studio",
+"consumer-product",
+"ai"
+],
+"colors": [
+"#fdfdfd",
+"#d6ebf9",
+"#141414",
+"#4b4b4b",
+"#055b61",
+"#ffffff"
+],
+"roles": {
+"bg": "#fdfdfd",
+"surface": "#d6ebf9",
+"ink": "#141414",
+"muted": "#4b4b4b",
+"accent": "#055b61",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "blush-sage-slate",
+"label": "Blush, sage, slate",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "pastel-fields",
+"kinds": [
+"culture",
+"creative",
+"retail"
+],
+"tags": [
+"pastel-fields",
+"earth",
+"studio",
+"wedding",
+"agency",
+"consumer-product"
+],
+"colors": [
+"#ffffff",
+"#b9c6cf",
+"#1c1c1c",
+"#4c4c4c",
+"#2f5204",
+"#ffffff"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#b9c6cf",
+"ink": "#1c1c1c",
+"muted": "#4c4c4c",
+"accent": "#2f5204",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "candy-on-black",
+"label": "Candy on black",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "pastel-fields",
+"kinds": [
+"games",
+"software"
+],
+"tags": [
+"pastel-fields",
+"game",
+"ai"
+],
+"colors": [
+"#000000",
+"#010101",
+"#ffffff",
+"#a6a6a6",
+"#90f3fa",
+"#000000"
+],
+"roles": {
+"bg": "#000000",
+"surface": "#010101",
+"ink": "#ffffff",
+"muted": "#a6a6a6",
+"accent": "#90f3fa",
+"accentInk": "#000000"
+}
+},
+{
+"id": "sky-sand",
+"label": "Sky and sand",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "pastel-fields",
+"kinds": [
+"retail",
+"creative",
+"places"
+],
+"tags": [
+"pastel-fields",
+"consumer-product",
+"agency",
+"studio"
+],
+"colors": [
+"#fdfdfd",
+"#b8d0de",
+"#0a0a0a",
+"#4b4b4b",
+"#2a74b5",
+"#ffffff"
+],
+"roles": {
+"bg": "#fdfdfd",
+"surface": "#b8d0de",
+"ink": "#0a0a0a",
+"muted": "#4b4b4b",
+"accent": "#2a74b5",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "studio-grey",
+"label": "Studio grey",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "photographic-neutral",
+"kinds": [
+"tech",
+"retail"
+],
+"tags": [
+"photographic-neutral",
+"hardware",
+"consumer-product"
+],
+"colors": [
+"#ffffff",
+"#bbbbbd",
+"#0e0e0e",
+"#4c4c4c",
+"#067553",
+"#ffffff"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#bbbbbd",
+"ink": "#0e0e0e",
+"muted": "#4c4c4c",
+"accent": "#067553",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "walnut-tan",
+"label": "Walnut and tan",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "photographic-neutral",
+"kinds": [
+"tech",
+"games",
+"handmade"
+],
+"tags": [
+"photographic-neutral",
+"earth",
+"hardware",
+"game"
+],
+"colors": [
+"#2b2216",
+"#382d1e",
+"#e4e2da",
+"#c0c0c0",
+"#f7a151",
+"#000000"
+],
+"roles": {
+"bg": "#2b2216",
+"surface": "#382d1e",
+"ink": "#e4e2da",
+"muted": "#c0c0c0",
+"accent": "#f7a151",
+"accentInk": "#000000"
+}
+},
+{
+"id": "warm-paper-walnut",
+"label": "Warm paper and walnut",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"food",
+"places",
+"handmade"
+],
+"tags": [
+"light-neutral",
+"earth",
+"cafe",
+"bakery",
+"hotel"
+],
+"colors": [
+"#f7f3ec",
+"#e3dfd8",
+"#2a2622",
+"#464646",
+"#7a4a2c",
+"#ffffff"
+],
+"roles": {
+"bg": "#f7f3ec",
+"surface": "#e3dfd8",
+"ink": "#2a2622",
+"muted": "#464646",
+"accent": "#7a4a2c",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "flour-terracotta",
+"label": "Flour and terracotta",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"food",
+"handmade",
+"places"
+],
+"tags": [
+"light-neutral",
+"earth",
+"bakery",
+"cafe",
+"restaurant",
+"workshop"
+],
+"colors": [
+"#f7f2e9",
+"#ebe3d4",
+"#2b241e",
+"#454545",
+"#a3472b",
+"#ffffff"
+],
+"roles": {
+"bg": "#f7f2e9",
+"surface": "#ebe3d4",
+"ink": "#2b241e",
+"muted": "#454545",
+"accent": "#a3472b",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "linen-harbour",
+"label": "Linen and harbour blue",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"places",
+"care",
+"culture"
+],
+"tags": [
+"light-neutral",
+"hotel",
+"wellness",
+"wedding",
+"cafe",
+"clinic"
+],
+"colors": [
+"#fcfcfc",
+"#e6e2d9",
+"#20252b",
+"#4a4a4a",
+"#075e9c",
+"#ffffff"
+],
+"roles": {
+"bg": "#fcfcfc",
+"surface": "#e6e2d9",
+"ink": "#20252b",
+"muted": "#4a4a4a",
+"accent": "#075e9c",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "limewash-ochre",
+"label": "Limewash and ochre",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"food",
+"places",
+"handmade"
+],
+"tags": [
+"light-neutral",
+"earth",
+"bakery",
+"hotel",
+"workshop",
+"restaurant"
+],
+"colors": [
+"#f6f2ea",
+"#e7dfcf",
+"#29251e",
+"#454545",
+"#8c6418",
+"#ffffff"
+],
+"roles": {
+"bg": "#f6f2ea",
+"surface": "#e7dfcf",
+"ink": "#29251e",
+"muted": "#454545",
+"accent": "#8c6418",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "clay-pine",
+"label": "Clay and pine",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"care",
+"places",
+"food",
+"handmade"
+],
+"tags": [
+"light-neutral",
+"earth",
+"wellness",
+"hotel",
+"cafe",
+"workshop"
+],
+"colors": [
+"#f6f2ed",
+"#e2d9cb",
+"#22261f",
+"#454545",
+"#2e5b44",
+"#ffffff"
+],
+"roles": {
+"bg": "#f6f2ed",
+"surface": "#e2d9cb",
+"ink": "#22261f",
+"muted": "#454545",
+"accent": "#2e5b44",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "chalk-tomato",
+"label": "Chalk and tomato",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"food",
+"retail"
+],
+"tags": [
+"light-neutral",
+"mono-accent",
+"restaurant",
+"cafe",
+"retail",
+"bakery"
+],
+"colors": [
+"#fcfcfc",
+"#ede7dc",
+"#1f1b18",
+"#4a4a4a",
+"#cd2a0a",
+"#ffffff"
+],
+"roles": {
+"bg": "#fcfcfc",
+"surface": "#ede7dc",
+"ink": "#1f1b18",
+"muted": "#4a4a4a",
+"accent": "#cd2a0a",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "plaster-rose",
+"label": "Plaster and rose",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"culture",
+"retail",
+"food",
+"care"
+],
+"tags": [
+"light-neutral",
+"wedding",
+"retail",
+"bakery",
+"wellness",
+"studio"
+],
+"colors": [
+"#fdfdfd",
+"#ebe0d9",
+"#2c2325",
+"#4b4b4b",
+"#cc0a2b",
+"#ffffff"
+],
+"roles": {
+"bg": "#fdfdfd",
+"surface": "#ebe0d9",
+"ink": "#2c2325",
+"muted": "#4b4b4b",
+"accent": "#cc0a2b",
+"accentInk": "#ffffff"
+}
+},
+{
+"id": "steel-orange",
+"label": "Steel and orange",
+"detail": "Use the page ground for reading. Reserve the action colour for the primary action, links and focus.",
+"group": "light-neutral",
+"kinds": [
+"handmade",
+"tech",
+"retail"
+],
+"tags": [
+"light-neutral",
+"mono-accent",
+"workshop",
+"hardware",
+"retail",
+"consumer-product"
+],
+"colors": [
+"#ffffff",
+"#dadad7",
+"#1c1d1f",
+"#4c4c4c",
+"#d1490a",
+"#000000"
+],
+"roles": {
+"bg": "#ffffff",
+"surface": "#dadad7",
+"ink": "#1c1d1f",
+"muted": "#4c4c4c",
+"accent": "#d1490a",
+"accentInk": "#000000"
+}
+}
+],
+"fonts": [
+{
+"id": "geist",
+"label": "developer tools, AI, infrastructure, fintech: exact, plain and fast",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software",
+"gaming",
+"product",
+"service"
+],
+"tags": [
+"precise",
+"technical",
+"calm"
+],
+"display": "Geist",
+"text": "Geist",
+"mono": "Geist Mono"
+},
+{
+"id": "host",
+"label": "software, studios and agencies that want a quiet, exact page",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software",
+"service",
+"product"
+],
+"tags": [
+"calm",
+"precise"
+],
+"display": "Host Grotesk",
+"text": "Host Grotesk",
+"mono": "JetBrains Mono"
+},
+{
+"id": "instrument",
+"label": "design and productivity software, studios, modern agencies",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software",
+"product",
+"service"
+],
+"tags": [
+"precise",
+"friendly",
+"calm"
+],
+"display": "Instrument Sans",
+"text": "Instrument Sans",
+"mono": "DM Mono"
+},
+{
+"id": "mona",
+"label": "hardware, platforms, games studios: a little wide, firm and modern",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software",
+"gaming",
+"product"
+],
+"tags": [
+"technical",
+"bold",
+"precise"
+],
+"display": "Mona Sans",
+"text": "Mona Sans",
+"mono": "Geist Mono"
+},
+{
+"id": "hanken",
+"label": "clinics, law, advice, agencies: friendly and trusted without a trace of tech",
+"group": "neo-grotesk",
+"kinds": [
+"software",
+"product",
+"service"
+],
+"tags": [
+"calm",
+"trusted"
+],
+"display": "Hanken Grotesk",
+"text": "Hanken Grotesk",
+"mono": "DM Mono"
+},
+{
+"id": "schibsted",
+"label": "media, agencies, services that want a sturdy editorial voice",
+"group": "neo-grotesk",
+"kinds": [
+"software",
+"service",
+"product"
+],
+"tags": [
+"bold",
+"trusted"
+],
+"display": "Schibsted Grotesk",
+"text": "Schibsted Grotesk",
+"mono": "JetBrains Mono"
+},
+{
+"id": "onest",
+"label": "software and services that want an even, open and readable page",
+"group": "neo-grotesk",
+"kinds": [
+"software",
+"service",
+"product"
+],
+"tags": [
+"calm",
+"trusted"
+],
+"display": "Onest",
+"text": "Onest",
+"mono": "JetBrains Mono"
+},
+{
+"id": "funnel",
+"label": "consumer apps and products with a friendly, bright voice",
+"group": "neo-grotesk",
+"kinds": [
+"software",
+"product",
+"gaming",
+"service"
+],
+"tags": [
+"friendly",
+"bold"
+],
+"display": "Funnel Display",
+"text": "Funnel Sans",
+"mono": "DM Mono"
+},
+{
+"id": "manrope",
+"label": "fintech, data and AI products: clean geometric forms, open numbers",
+"group": "geometric",
+"kinds": [
+"tech",
+"software",
+"product",
+"service"
+],
+"tags": [
+"precise",
+"friendly"
+],
+"display": "Manrope",
+"text": "Manrope",
+"mono": "JetBrains Mono"
+},
+{
+"id": "plex",
+"label": "developer tools, security, data infrastructure: engineered and sober",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software",
+"service"
+],
+"tags": [
+"technical",
+"trusted"
+],
+"display": "IBM Plex Sans",
+"text": "IBM Plex Sans",
+"mono": "IBM Plex Mono"
+},
+{
+"id": "sora",
+"label": "games, web3-free fintech, hardware: a wide, geometric face with a clear text partner",
+"group": "geometric",
+"kinds": [
+"tech",
+"gaming",
+"software"
+],
+"tags": [
+"technical",
+"bold"
+],
+"display": "Sora",
+"text": "Figtree",
+"mono": "Martian Mono"
+},
+{
+"id": "archivo",
+"label": "hardware, vehicles, equipment and games: a broad, firm face",
+"group": "wide",
+"kinds": [
+"product",
+"tech",
+"gaming",
+"service",
+"software"
+],
+"tags": [
+"bold",
+"technical"
+],
+"display": "Archivo",
+"text": "Archivo",
+"mono": "Martian Mono"
+},
+{
+"id": "anybody",
+"label": "game studios and esports: a wide, energetic headline over a calm text face",
+"group": "wide",
+"kinds": [
+"gaming"
+],
+"tags": [
+"playful",
+"bold"
+],
+"display": "Anybody",
+"text": "Onest",
+"mono": "Martian Mono"
+},
+{
+"id": "bricolage",
+"label": "consumer products and brands with character, studios, kitchens that sell online",
+"group": "grotesk-soft",
+"kinds": [
+"software",
+"product",
+"service",
+"gaming"
+],
+"tags": [
+"friendly",
+"playful",
+"warm"
+],
+"display": "Bricolage Grotesque",
+"text": "Figtree",
+"mono": "DM Mono"
+},
+{
+"id": "red-hat",
+"label": "trades, finance advice, health and schools: steady and approachable",
+"group": "neo-grotesk",
+"kinds": [
+"service",
+"software",
+"product"
+],
+"tags": [
+"trusted",
+"friendly"
+],
+"display": "Red Hat Display",
+"text": "Red Hat Text",
+"mono": "IBM Plex Mono"
+},
+{
+"id": "gabarito",
+"label": "consumer apps and casual games: round and friendly",
+"group": "geometric",
+"kinds": [
+"software",
+"service",
+"gaming"
+],
+"tags": [
+"friendly",
+"playful"
+],
+"display": "Gabarito",
+"text": "Figtree",
+"mono": "DM Mono"
+},
+{
+"id": "chivo",
+"label": "developer and data tools: grotesk with a matching mono",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software"
+],
+"tags": [
+"technical",
+"calm"
+],
+"display": "Chivo",
+"text": "Chivo",
+"mono": "Chivo Mono"
+},
+{
+"id": "outfit",
+"label": "apps and consumer brands: clean geometric forms",
+"group": "geometric",
+"kinds": [
+"software",
+"product",
+"gaming",
+"service"
+],
+"tags": [
+"friendly",
+"precise"
+],
+"display": "Outfit",
+"text": "Outfit",
+"mono": "DM Mono"
+},
+{
+"id": "epilogue",
+"label": "platforms, tools and games studios: a sharp, slightly condensed grotesk",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software",
+"gaming",
+"product"
+],
+"tags": [
+"precise",
+"bold"
+],
+"display": "Epilogue",
+"text": "Epilogue",
+"mono": "JetBrains Mono"
+},
+{
+"id": "familjen",
+"label": "software with an editorial edge, creative tools",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software",
+"gaming",
+"product"
+],
+"tags": [
+"technical",
+"calm"
+],
+"display": "Familjen Grotesk",
+"text": "Familjen Grotesk",
+"mono": "IBM Plex Mono"
+},
+{
+"id": "urbanist",
+"label": "apps, fintech and consumer software: soft geometric forms",
+"group": "geometric",
+"kinds": [
+"tech",
+"software",
+"gaming",
+"product"
+],
+"tags": [
+"friendly",
+"precise"
+],
+"display": "Urbanist",
+"text": "Urbanist",
+"mono": "DM Mono"
+},
+{
+"id": "reddit",
+"label": "platforms, communities and AI tools: open and even",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software",
+"gaming"
+],
+"tags": [
+"calm",
+"precise"
+],
+"display": "Reddit Sans",
+"text": "Reddit Sans",
+"mono": "JetBrains Mono"
+},
+{
+"id": "suse",
+"label": "infrastructure, security and developer platforms: firm, slightly technical",
+"group": "neo-grotesk",
+"kinds": [
+"tech",
+"software",
+"gaming"
+],
+"tags": [
+"technical",
+"precise"
+],
+"display": "SUSE",
+"text": "SUSE",
+"mono": "JetBrains Mono"
+},
+{
+"id": "albert",
+"label": "shops, studios and small services: one quiet sans in two weights",
+"group": "neo-grotesk",
+"kinds": [
+"service",
+"product",
+"software"
+],
+"tags": [
+"calm",
+"refined"
+],
+"display": "Albert Sans",
+"text": "Albert Sans",
+"mono": "DM Mono"
+},
+{
+"id": "figtree",
+"label": "friendly shops, studios and services",
+"group": "geometric",
+"kinds": [
+"software",
+"product",
+"service"
+],
+"tags": [
+"friendly",
+"calm"
+],
+"display": "Figtree",
+"text": "Figtree",
+"mono": "DM Mono"
+},
+{
+"id": "work-sans",
+"label": "bike shops, studios, trades: sturdy and plain",
+"group": "neo-grotesk",
+"kinds": [
+"service",
+"product"
+],
+"tags": [
+"calm",
+"trusted"
+],
+"display": "Work Sans",
+"text": "Work Sans",
+"mono": ""
+},
+{
+"id": "rethink",
+"label": "florists, studios, small shops: soft and readable",
+"group": "neo-grotesk",
+"kinds": [
+"service",
+"product"
+],
+"tags": [
+"calm",
+"friendly"
+],
+"display": "Rethink Sans",
+"text": "Rethink Sans",
+"mono": ""
+},
+{
+"id": "instrument-sans",
+"label": "shops and studios that sell design and objects",
+"group": "neo-grotesk",
+"kinds": [],
+"tags": [
+"calm",
+"precise"
+],
+"display": "Instrument Sans",
+"text": "Instrument Sans",
+"mono": ""
+},
+{
+"id": "instrument-serif",
+"label": "brands, studios and firms that want a refined, editorial voice",
+"group": "serif",
+"kinds": [
+"product",
+"service",
+"software",
+"tech"
+],
+"tags": [
+"refined",
+"calm",
+"classic"
+],
+"display": "Instrument Serif",
+"text": "Instrument Sans",
+"mono": ""
+},
+{
+"id": "fraunces",
+"label": "bakeries, roasters, food and homeware brands: a soft, warm serif",
+"group": "serif",
+"kinds": [
+"product",
+"service"
+],
+"tags": [
+"warm",
+"friendly",
+"classic"
+],
+"display": "Fraunces",
+"text": "Figtree",
+"mono": ""
+},
+{
+"id": "newsreader",
+"label": "bookshops, guesthouses, advisers, schools: a calm text serif",
+"group": "serif",
+"kinds": [
+"service",
+"product"
+],
+"tags": [
+"trusted",
+"refined",
+"calm"
+],
+"display": "Newsreader",
+"text": "Hanken Grotesk",
+"mono": ""
+},
+{
+"id": "source-serif",
+"label": "law, finance, health, schools, bookshops: sober and readable",
+"group": "serif",
+"kinds": [
+"service"
+],
+"tags": [
+"trusted",
+"classic"
+],
+"display": "Source Serif 4",
+"text": "Libre Franklin",
+"mono": ""
+},
+{
+"id": "garamond",
+"label": "wine rooms, bookshops, old guesthouses, patisseries: classical and quiet",
+"group": "serif",
+"kinds": [
+"product",
+"service"
+],
+"tags": [
+"classic",
+"refined",
+"calm"
+],
+"display": "EB Garamond",
+"text": "Jost",
+"mono": ""
+},
+{
+"id": "literata",
+"label": "bookshops, libraries, cafes with a reading corner: made for reading",
+"group": "serif",
+"kinds": [
+"service",
+"product"
+],
+"tags": [
+"trusted",
+"warm",
+"calm"
+],
+"display": "Literata",
+"text": "Figtree",
+"mono": ""
+},
+{
+"id": "lora",
+"label": "roasters, bakeries and delis: warm, brushed serif forms",
+"group": "serif",
+"kinds": [
+"product",
+"service"
+],
+"tags": [
+"warm",
+"classic"
+],
+"display": "Lora",
+"text": "Nunito Sans",
+"mono": ""
+},
+{
+"id": "besley",
+"label": "cafes, bakeries and bars: a warm, slightly slab serif",
+"group": "serif",
+"kinds": [
+"product",
+"service"
+],
+"tags": [
+"warm",
+"bold",
+"classic"
+],
+"display": "Besley",
+"text": "Albert Sans",
+"mono": ""
+},
+{
+"id": "vollkorn",
+"label": "bakeries, delis and bookshops: dark, sturdy, bread-like serif",
+"group": "serif",
+"kinds": [
+"product",
+"service"
+],
+"tags": [
+"warm",
+"classic"
+],
+"display": "Vollkorn",
+"text": "Work Sans",
+"mono": ""
+},
+{
+"id": "zilla",
+"label": "workshops, bike shops, outfitters and trades: a friendly slab",
+"group": "slab",
+"kinds": [
+"product",
+"service"
+],
+"tags": [
+"warm",
+"trusted",
+"bold"
+],
+"display": "Zilla Slab",
+"text": "Rethink Sans",
+"mono": ""
+},
+{
+"id": "nunito",
+"label": "cafes, bakeries, kids and wellbeing: rounded and easy",
+"group": "soft",
+"kinds": [
+"product",
+"service"
+],
+"tags": [
+"friendly",
+"warm"
+],
+"display": "Nunito",
+"text": "Nunito",
+"mono": ""
+},
+{
+"id": "pixelify",
+"label": "pixel-art games and cosy retro apps: headings 32 to 120px, card titles from 24px",
+"group": "pixel",
+"kinds": [
+"gaming"
+],
+"tags": [
+"retro",
+"friendly",
+"crafted"
+],
+"display": "Pixelify Sans",
+"text": "Figtree",
+"mono": ""
+},
+{
+"id": "silkscreen",
+"label": "names and short headings on an 8px-grid pixel page: 24, 32, 48, 64, 96px",
+"group": "pixel",
+"kinds": [
+"gaming"
+],
+"tags": [
+"retro",
+"blunt"
+],
+"display": "Silkscreen",
+"text": "Onest",
+"mono": ""
+},
+{
+"id": "press-start",
+"label": "arcade titles and score lines on an 8-bit page: 24 to 64px, five words a line at most",
+"group": "pixel",
+"kinds": [
+"gaming"
+],
+"tags": [
+"arcade",
+"loud"
+],
+"display": "Press Start 2P",
+"text": "Work Sans",
+"mono": ""
+},
+{
+"id": "vt323",
+"label": "terminal and CRT looks, in-game logs: 24 to 72px",
+"group": "pixel",
+"kinds": [
+"gaming"
+],
+"tags": [
+"terminal",
+"retro"
+],
+"display": "VT323",
+"text": "IBM Plex Sans",
+"mono": ""
+},
+{
+"id": "bungee",
+"label": "signage, arcade fronts and loud consumer brands: capitals by design, 40 to 140px",
+"group": "arcade",
+"kinds": [],
+"tags": [
+"loud",
+"signage"
+],
+"display": "Bungee",
+"text": "Work Sans",
+"mono": ""
+},
+{
+"id": "unbounded",
+"label": "chat, community and music apps, a heavy extended display: 40 to 120px",
+"group": "arcade",
+"kinds": [
+"gaming",
+"software",
+"product"
+],
+"tags": [
+"wide",
+"bold",
+"modern"
+],
+"display": "Unbounded",
+"text": "Onest",
+"mono": ""
+},
+{
+"id": "fredoka",
+"label": "mascot apps, kids and cosy games: lowercase rounded heavy at 32 to 96px",
+"group": "rounded",
+"kinds": [
+"gaming",
+"software",
+"product"
+],
+"tags": [
+"friendly",
+"soft",
+"playful"
+],
+"display": "Fredoka",
+"text": "Nunito Sans",
+"mono": ""
+},
+{
+"id": "baloo",
+"label": "friendly product and app pages, wide script support: 32 to 96px",
+"group": "rounded",
+"kinds": [
+"gaming",
+"software",
+"product"
+],
+"tags": [
+"friendly",
+"warm"
+],
+"display": "Baloo 2",
+"text": "Figtree",
+"mono": ""
+},
+{
+"id": "lilita",
+"label": "chunky game titles and labels on stickers: 40 to 120px",
+"group": "rounded",
+"kinds": [],
+"tags": [
+"chunky",
+"playful"
+],
+"display": "Lilita One",
+"text": "Figtree",
+"mono": ""
+},
+{
+"id": "alfa-slab",
+"label": "westerns, farms, harbours and workshop brands: 40 to 120px",
+"group": "slab",
+"kinds": [],
+"tags": [
+"sturdy",
+"western",
+"warm"
+],
+"display": "Alfa Slab One",
+"text": "Libre Franklin",
+"mono": ""
+},
+{
+"id": "zilla-heavy",
+"label": "a friendly slab at its bold weight for lively games and goods",
+"group": "slab",
+"kinds": [],
+"tags": [
+"warm",
+"sturdy"
+],
+"display": "Zilla Slab",
+"text": "Rethink Sans",
+"mono": ""
+},
+{
+"id": "big-shoulders",
+"label": "industrial, sci-fi, sports and drinks: capitals at 48 to 180px",
+"group": "condensed",
+"kinds": [],
+"tags": [
+"industrial",
+"loud",
+"sporty"
+],
+"display": "Big Shoulders Display",
+"text": "Hanken Grotesk",
+"mono": ""
+},
+{
+"id": "anton",
+"label": "poster headlines, merch and hard-edged drinks: 48 to 160px",
+"group": "condensed",
+"kinds": [],
+"tags": [
+"poster",
+"loud"
+],
+"display": "Anton",
+"text": "Work Sans",
+"mono": ""
+},
+{
+"id": "sofia-condensed",
+"label": "developer tools, data and infrastructure that want a tall, firm headline with a plain reading face beside it",
+"group": "condensed",
+"kinds": [
+"software",
+"tech",
+"product"
+],
+"tags": [
+"technical",
+"precise",
+"bold"
+],
+"display": "Sofia Sans Condensed",
+"text": "Sofia Sans",
+"mono": "JetBrains Mono"
+},
+{
+"id": "saira",
+"label": "sci-fi games, mission briefings and HUD headings: 32 to 120px",
+"group": "condensed",
+"kinds": [
+"gaming",
+"tech"
+],
+"tags": [
+"sci-fi",
+"technical"
+],
+"display": "Saira",
+"text": "IBM Plex Sans",
+"mono": ""
+},
+{
+"id": "shantell",
+"label": "notebooks, kids, devlogs written by hand, cosy games: 24 to 72px",
+"group": "hand",
+"kinds": [
+"gaming",
+"software",
+"product"
+],
+"tags": [
+"handmade",
+"warm",
+"playful"
+],
+"display": "Shantell Sans",
+"text": "Figtree",
+"mono": ""
+},
+{
+"id": "gaegu",
+"label": "soft hand-lettered titles and stickers: 32 to 80px",
+"group": "hand",
+"kinds": [],
+"tags": [
+"soft",
+"handmade"
+],
+"display": "Gaegu",
+"text": "Nunito Sans",
+"mono": ""
+},
+{
+"id": "grenze",
+"label": "metal, horror, punk roasters and dark fantasy, lowercase: 48 to 140px",
+"group": "blackletter",
+"kinds": [],
+"tags": [
+"dark",
+"craft"
+],
+"display": "Grenze Gotisch",
+"text": "Instrument Sans",
+"mono": ""
+},
+{
+"id": "pirata",
+"label": "piracy, taverns, ship games and bars: 40 to 120px, four words at most",
+"group": "blackletter",
+"kinds": [],
+"tags": [
+"adventurous",
+"old"
+],
+"display": "Pirata One",
+"text": "Work Sans",
+"mono": ""
+},
+{
+"id": "jacquard",
+"label": "dark-fantasy pixel games, the two worlds in one face: 48 to 120px on its 12px grid",
+"group": "blackletter",
+"kinds": [],
+"tags": [
+"dark",
+"retro"
+],
+"display": "Jacquard 12",
+"text": "Onest",
+"mono": ""
+},
+{
+"id": "courier-prime",
+"label": "memos, mission debriefs and dossiers as the page's voice: headings from 32px",
+"group": "mono-voice",
+"kinds": [],
+"tags": [
+"dry",
+"document"
+],
+"display": "Courier Prime",
+"text": "Hanken Grotesk",
+"mono": ""
+}
+],
+"stories": [
+{
+"id": "claim-proofs",
+"label": "A claim, then its proofs at growing scale, then the objection answered.",
+"kinds": [
+"software",
+"tech",
+"service"
+],
+"tags": [
+"6–9 sections"
+]
+},
+{
+"id": "problem-turn",
+"label": "The old way pictured, then the same thing after, then what changes for the reader.",
+"kinds": [
+"software",
+"tech",
+"service",
+"product"
+],
+"tags": [
+"5–8 sections"
+]
+},
+{
+"id": "work-path",
+"label": "The product along the path of the work, one step a section, ending on the result.",
+"kinds": [
+"software",
+"service",
+"tech"
+],
+"tags": [
+"6–9 sections"
+]
+},
+{
+"id": "chapters",
+"label": "Named chapters announced up front, each on the same scaffold, use before machine.",
+"kinds": [
+"tech",
+"product",
+"software",
+"gaming"
+],
+"tags": [
+"7–12 sections"
+]
+},
+{
+"id": "day-with-it",
+"label": "A day, a stay or a session in order, each section a time with what happens then.",
+"kinds": [
+"place",
+"gaming",
+"product",
+"tech",
+"software"
+],
+"tags": [
+"5–8 sections"
+]
+},
+{
+"id": "two-part-promise",
+"label": "A hero line in two halves, each half kept in order, then where they meet.",
+"kinds": [
+"software",
+"product",
+"service",
+"tech",
+"place"
+],
+"tags": [
+"6–9 sections"
+]
+},
+{
+"id": "letter",
+"label": "A signed letter from the people who make it, then what follows from it.",
+"kinds": [
+"service",
+"place",
+"gaming",
+"software",
+"product"
+],
+"tags": [
+"4–7 sections"
+]
+},
+{
+"id": "sequel",
+"label": "The next version: the object first, then all that changed, then the changes close up.",
+"kinds": [
+"tech",
+"product",
+"gaming",
+"software"
+],
+"tags": [
+"6–9 sections"
+]
+},
+{
+"id": "catalogue-argued",
+"label": "The range in one view, in an order that argues, one item opened as the example.",
+"kinds": [
+"product",
+"place",
+"service",
+"gaming"
+],
+"tags": [
+"4–8 sections"
+]
+},
+{
+"id": "question-first",
+"label": "The reader picks a need first; the page answers that pick.",
+"kinds": [
+"software",
+"service",
+"product"
+],
+"tags": [
+"5–8 sections"
+]
+},
+{
+"id": "reader-rise",
+"label": "The reader as the protagonist, from where they are to their own first steps.",
+"kinds": [
+"software",
+"service"
+],
+"tags": [
+"6–9 sections"
+]
+}
+],
+"effects": [
+{
+"id": "ascii-shade",
+"label": "ASCII shade",
+"detail": "A slowly turning sphere (or a cloud, or a wave across the frame) made only of monospace characters, sparse dots to dense signs, so it reads as code.",
+"group": "dither",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, card, footer"
+]
+},
+{
+"id": "aurora-curtains",
+"label": "Aurora curtains",
+"detail": "Curtains of light fold in S-curves across a night sky, bright at the hem with a soft glow below, fading upward in long rays, swaying slowly.",
+"group": "mesh",
+"kinds": [
+"gaming"
+],
+"tags": [
+"best on: hero, band, footer"
+]
+},
+{
+"id": "bayer-dither",
+"label": "Bayer dither",
+"detail": "A soft glow drawn in crisp square pixels with an ordered dither, in two or three page colours.",
+"group": "dither",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, card, band, footer"
+]
+},
+{
+"id": "caustics",
+"label": "Water caustics",
+"detail": "Curved lines of light, bright where they gather and faint where they spread, drift over the ground like sunlight on the floor of a pool.",
+"group": "light",
+"kinds": [
+"gaming"
+],
+"tags": [
+"best on: card, hero, band"
+]
+},
+{
+"id": "contour-lines",
+"label": "Topographic contours",
+"detail": "A topographic map: thin contour lines with accent index lines over stepped elevation tints and a faint hillshade, slowly breathing.",
+"group": "pattern",
+"kinds": [
+"gaming"
+],
+"tags": [
+"best on: hero, card, band, footer"
+]
+},
+{
+"id": "dot-terrain",
+"label": "Dot terrain",
+"detail": "Rolling land drawn as a cloud of points, like a laser scan, lit from one side and heaving in slow waves toward a soft horizon.",
+"group": "pattern",
+"kinds": [
+"gaming"
+],
+"tags": [
+"best on: hero, card, band"
+]
+},
+{
+"id": "dotted-globe",
+"label": "Dotted globe",
+"detail": "A globe of fine dots with the real continents turns slowly, bright at the front and fading at the rim, while one thin arc at a time lifts between two cities.",
+"group": "pattern",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, band, card"
+]
+},
+{
+"id": "duotone-grade",
+"label": "Duotone grade",
+"detail": "The section's own photograph graded into two or three page tones with still grain; without one, a calm study of window light kept clear of the text.",
+"group": "photo",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, band, card"
+]
+},
+{
+"id": "edge-glow",
+"label": "Edge glow",
+"detail": "Light runs around the edge of a card or prompt box, a bright head with a long fading tail that washes the box with its colour as it passes.",
+"group": "light",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: card"
+]
+},
+{
+"id": "film-light-leak",
+"label": "Film light leak",
+"detail": "Light bleeds in from one edge of a dark or coloured frame, with a blown-out core, a soft fringe and fine moving film grain.",
+"group": "grain",
+"kinds": [
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, card, band"
+]
+},
+{
+"id": "fluted-glass",
+"label": "Fluted glass",
+"detail": "A pane of ribbed glass over soft page colours; each rib bends a thin slice of what is behind it.",
+"group": "material",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: card, hero, band"
+]
+},
+{
+"id": "god-rays",
+"label": "God rays",
+"detail": "Bundles of light shafts fall from above the frame through haze, uneven in width, with a few soft motes drifting in them.",
+"group": "light",
+"kinds": [
+"gaming"
+],
+"tags": [
+"best on: hero, band"
+]
+},
+{
+"id": "gradient-mesh",
+"label": "Gradient mesh",
+"detail": "Soft islands of the page colours blend over a slowly folding surface, lit where it folds; a thin mesh grid can be drawn on top.",
+"group": "mesh",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, card, band"
+]
+},
+{
+"id": "grain-gradient",
+"label": "Grain gradient",
+"detail": "Soft shapes in the page colours drift slowly under fine film grain, like a printed texture.",
+"group": "grain",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, card, band, footer"
+]
+},
+{
+"id": "grid-pulse",
+"label": "Grid pulse",
+"detail": "A fine hairline grid with signals running along the lines; the nodes and cells they pass light up and fade, like a circuit keeping a trace.",
+"group": "pattern",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, card, band"
+]
+},
+{
+"id": "halftone-screen",
+"label": "Halftone screen",
+"detail": "A gradient field or a big lit sphere printed as a rotated screen of round dots that grow in the shadows, like a zoomed-in magazine print.",
+"group": "dither",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, band"
+]
+},
+{
+"id": "line-engraving",
+"label": "Line engraving",
+"detail": "Fine parallel lines that swell in the shadows and bend over rolling hills or around a big sphere, like the engraving on a banknote.",
+"group": "dither",
+"kinds": [
+"gaming"
+],
+"tags": [
+"best on: hero, card, band"
+]
+},
+{
+"id": "orb-sphere",
+"label": "Light orb",
+"detail": "One sphere with a slowly turning nebula, a bright rim and specks of light: glowing in a dark field on light-text pages, a dark glass ball on others.",
+"group": "light",
+"kinds": [
+"gaming"
+],
+"tags": [
+"best on: hero, card, band"
+]
+},
+{
+"id": "painterly-landscape",
+"label": "Painterly landscape",
+"detail": "A soft, out-of-focus landscape painted in broad dabs: sky, hazy far hills and a near hill with a lit crest in the page colours.",
+"group": "mesh",
+"kinds": [
+"gaming"
+],
+"tags": [
+"best on: card, hero"
+]
+},
+{
+"id": "prism-dispersion",
+"label": "Prism light",
+"detail": "A soft white beam crosses a dark room, breaks into a widening fan of colour and lands as a glowing spectrum on the far wall.",
+"group": "light",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, band, card"
+]
+},
+{
+"id": "ridgeline",
+"label": "Ridgeline",
+"detail": "Stacked thin lines rising into a few clean peaks, the front lines hiding the ones behind, with one line picked out in the accent.",
+"group": "pattern",
+"kinds": [
+"gaming"
+],
+"tags": [
+"best on: band"
+]
+},
+{
+"id": "ruled-grounds",
+"label": "Ruled dot ground",
+"detail": "A fine dot ruling with a small cross on every fourth node over a grainy ground; a wide soft light drifts across it. A quiet ground for a UI card on top.",
+"group": "pattern",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: card, band"
+]
+},
+{
+"id": "silk-folds",
+"label": "Silk folds",
+"detail": "Large, unevenly spaced folds of satin in one page colour (a muted tint on light pages), with a broad soft sheen along them as they move slowly.",
+"group": "material",
+"kinds": [
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, card, band"
+]
+},
+{
+"id": "soft-light-bars",
+"label": "Soft light bars",
+"detail": "Four to seven soft, nearly upright bars of light grouped to one side, like light through slats on a wall, breathing slowly beside an empty gap for text.",
+"group": "light",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: hero, card, band, footer"
+]
+},
+{
+"id": "spotlight-cone",
+"label": "Stage spotlight",
+"detail": "One slanted stage light from out of frame falls through drifting haze and lands as a soft pool on the floor, for a product or UI on stage.",
+"group": "light",
+"kinds": [
+"software",
+"tech",
+"gaming"
+],
+"tags": [
+"best on: card, hero"
+]
+}
+]
+}

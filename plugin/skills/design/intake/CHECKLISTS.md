@@ -5,13 +5,23 @@ What R Designer needs to know before building, by kind of project. Used by the `
 How to read each list:
 
 - **Must know**: the result changes a lot with the answer and it can't be safely guessed. Ask if missing.
-- **Decide**: has a sensible default. Ask only when the request or files give no hint and the choice clearly changes the result; otherwise use the default and say so in one line.
+- **Decide**: has a sensible default, but the user wants to choose. Ask every Decide item the request or files don't already answer (in rounds of at most 10). Use the default only if the user skips.
 - **Real facts**: facts about the real world (names, prices, addresses, people, numbers, quotes). Never invent them. Ask, take them from the user's files, or put a visible placeholder such as `[your price]`.
 - **Parts**: which guides of the kit to open.
 
 Every question is written as `→ input`: the option the user picks is a value that a part of the kit accepts, shown here after the arrow. Offer only options that map to an input (plus the tool's own "Other"). Word the options in plain language, never as flags; keep the arrow for yourself. If the user types their own answer, map it to the nearest input and say which one you used.
 
 Never ask about something the prompt or the files already answer.
+
+### Big catalogues
+
+Six choices have many options: brand styles (134), layouts (76), colour palettes (64), font pairings (60), page stories (11) and effects (25). Ask them like this:
+
+1. Get the 3 best fits: `node "<skill>/pickers/fit.mjs" <brands|layouts|palettes|fonts|stories|effects> --kind <kind> --words "<trade, mood and look words from the answers>" [--media <media>]`. For layouts, first run Taste's `style.mjs <kind> "<brief>" [--media …] --all`, and pass the IDs it lists as `--only id,id,…`: Taste refuses any other layout for this kind and image type.
+2. Offer those 3 as options, by name with their one-line description (keep the ID in brackets), plus a fourth option **"Show me all of them"** — "Opens a page with every option drawn out; pick there and paste your picks back."
+3. If the user picks "Show me all of them", open `<skill>/pickers/index.html` in their default browser (Windows `start "" "<path>"`, macOS `open "<path>"`, Linux `xdg-open "<path>"`; if that fails, give them the path), tell them which tabs to look at, and wait. They paste a line like `My R Designer picks: palettes=white-navy-tab; fonts=fraunces`. Read the IDs from it.
+4. For live effects, backgrounds and motion previews, start Taste's local server first: `node "<skill>/guides/taste/scripts/effects.mjs" serve --port 5230` (it serves on 127.0.0.1 only), then the page's live links work. Stop it when the user is done.
+5. Every picked ID is looked up in `<skill>/pickers/catalogue.json`. A layout ID that Taste's `--all` list doesn't allow: say so and offer the 3 closest allowed ones.
 
 ---
 
@@ -41,8 +51,20 @@ Decide
   - Free stock photos from Taste's library (default) → no `--media`
   - Add **one subject only?** (a single product, building or person) → `--single`
 - **Look?** → `styles` or Taste's own picks
-  - Like a named brand (offer 3 fitting names from `guides/styles/index.md`) → that brand's `DESIGN.md` sets colours, type, radii and components and overrides Taste's picks
-  - Let Taste choose (default) → Taste's own style draw
+  - Like a named brand → ask **Brand style** next (big catalogue `brands`); that brand's `DESIGN.md` sets colours, type, radii and components and overrides Taste's picks, so skip the palette and font questions
+  - Build the look from parts (default) → ask Layout, Palette, Fonts, Story and Effect below
+  - Let Taste choose everything → skip to Images
+- **Layout?** (big catalogue `layouts`, limited to Taste's `--all` list) → `style.mjs <kind> "<brief>" --from <id> --start`
+  - Or "Let Taste choose" → Taste's own draw (`--count 3 --sheet` if the user wants alternatives)
+- **Colour palette?** Skip when a brand look or the user's own colours are chosen. (big catalogue `palettes`) → the palette's `bg`, `surface`, `ink`, `muted`, `accent`, `accentInk` become the page's `--bg`, `--surface`, `--ink`, `--muted`, `--accent`, `--accent-ink`; the button uses `--ts-fill: accent` and `--ts-label: accentInk`; effects read the same names
+- **Font pairing?** Skip when a brand look is chosen. (big catalogue `fonts`) → its heading, text and code families (and the weights and tracking in Taste's `library/type.json` for that ID) replace Taste's font draw: link them in `font.css` from Google Fonts, or use the bundled folder in `assets/fonts/` when it exists; skip `--type`
+- **Page story?** (big catalogue `stories`) → the story's `beats` (in `<skill>/guides/taste/library/stories.json`) become the section plan: one `--notes` line per beat, `<beat> | <what it shows, filled with the user's real facts>`, for `story.mjs <kind> <layout id> --notes <file>`
+- **Background effect?** (big catalogue `effects`) → `data-fx="<id>"` on the chosen block, mounted with `assets/effects/fx.js` as `assets/effects/README.md` describes
+  - Or "None, keep it calm" → no effect
+- **Section transition?** → `story.mjs --move`
+  - Let Taste choose (default) → no `--move`
+  - Slide / Reveal / Reframe → `slide` / `reveal` / `reframe`
+  - Other: Dock, Stack, Hinge, Draw, Orbit → `dock` / `stack` / `hinge` / `draw` / `orbit`
 - **Colours?** Ask only when there are no images and no brand look. → `--light RRGGBB,RRGGBB,…` (2 to 6 colours, background first)
   - My brand colours (ask for them) → those hex values
   - Warm / Cool / Dark / Bright → pick 2 to 4 fitting hex values and show them
@@ -79,9 +101,10 @@ Decide
   - Mostly phone → phone-first, large touch targets
   - Mostly desktop → wider layout, keyboard shortcuts
 - **Look?**
-  - Like a named brand (offer 3 fitting names from `guides/styles/index.md`) → that brand's `DESIGN.md`
-  - Claude's own design with personality (default) → no style file
-  - Plain and minimal → no style file; restrained palette, one font
+  - Like a named brand → ask **Brand style** (big catalogue `brands`) → that brand's `DESIGN.md`
+  - Pick a palette and fonts → ask **Colour palette** and **Font pairing** (big catalogues `palettes`, `fonts`; use `--kind` from the app's subject, e.g. `software`, `product`, `service`) → CSS variables and fonts as in section 1
+  - Claude's own design with personality (default) → no catalogue
+  - Plain and minimal → restrained palette, one font
 - **Extras?**
   - Just the core → no extras
   - A few fun, useful touches (default) → presets, random button, summary, shortcuts that serve the core job
@@ -108,7 +131,8 @@ Must know
 
 Decide
 - **Time range?** → default filter (default: last 30 days)
-- **Look?** → `styles` brand file, or Taste's dashboard defaults (default)
+- **Look?** → `styles` brand file (big catalogue `brands`), a palette and fonts (big catalogues `palettes`, `fonts`), or Taste's dashboard defaults (default)
+- **Layout?** (big catalogue `layouts`, `--kind dashboard`, limited to Taste's `--all` list) → `style.mjs dashboard "<brief>" --from <id> --start`
 
 Real facts → all figures. Without a source, labelled sample data.
 
