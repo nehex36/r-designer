@@ -2,13 +2,16 @@
 
 A Claude Code plugin that helps you design websites, apps and UI. Ask Claude for a design, and R Designer turns it into a real designer: it asks the right questions, uses a big kit of styles, layouts, fonts and photos, and gives you a page you can edit before it's finished.
 
-**Install:** copy this, paste it into a terminal and press Enter
+## ⬇️ Install
 
-```
-claude plugin marketplace add nehex36/r-designer; claude plugin install r-designer@r-designer
-```
-
-Windows: PowerShell · Mac: Terminal. Then open Claude Code (or type `/reload-plugins`) and ask for a design.
+> [!IMPORTANT]
+> ### 1. Copy &nbsp;→&nbsp; 2. Paste into a terminal &nbsp;→&nbsp; 3. Press Enter
+>
+> ```
+> claude plugin marketplace add nehex36/r-designer; claude plugin install r-designer@r-designer
+> ```
+>
+> **Windows:** PowerShell · **Mac:** Terminal. Then open Claude Code (or type `/reload-plugins`) and ask for a design.
 
 ## How it works
 
