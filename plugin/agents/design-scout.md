@@ -20,7 +20,7 @@ The prompt that calls you gives you:
 4. Go through the chosen checklist item by item and sort every item into Known, To decide or Missing fact.
 5. Order the open questions as a decision tree: foundational choices first (purpose, audience, main action, kind of look), then the choices that depend on them. For every question that depends on another, name that question and say how its options change with the answer. Never offer options that contradict what is already known.
 6. List every interactive part the request, spec or files describe (buttons, toggles, forms, lists, filters, dialogs, timers, saved data), with any behaviour they already state, quoted. Put open behaviour questions from the checklist's "Behaviour" section under TO DECIDE, after the design questions.
-7. If the prompt includes a spec (Follow my spec mode), treat it like a project file: everything it settles is Known, quoted from it; everything it leaves open is To decide or Missing fact. Never fill an open item from the spec's vibe; you may name the options that best fit it.
+7. If the prompt includes a spec, treat it like a project file: everything it settles is Known, quoted from it; everything it leaves open is To decide or Missing fact. Never fill an open item from the spec's vibe; you may name the options that best fit it.
 
 ## Rules
 
