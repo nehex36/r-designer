@@ -18,26 +18,15 @@ claude plugin marketplace add nehex36/r-designer; claude plugin install r-design
 /reload-plugins
 ```
 
-### 3. Type this, then your prompt
+## How it works
+
+Type this, then your prompt with all the details about what you're building:
 
 ```
 /r-designer:design
 ```
 
-For example: `/r-designer:design build me a landing page for my bakery`
-
-## How it works
-
-1. **Ask for something**, like "build me a landing page for my bakery" or "make a habit tracker app".
-2. **Pick a mode:**
-   - **Just build it**: Claude decides everything.
-   - **Let me customize**: Claude asks you, step by step, in simple pop-up questions. Have a detailed spec? Paste it, and it asks only what's missing.
-3. **The look comes first**: the mood, the apps and brands you like and what to take from each, light or dark, what to avoid. You get a short summary to approve.
-4. **Then how it works**: what each button does, undo, empty lists, what is saved.
-5. **Edit the prototype**: click any text on the page and type, or mark it with the app's toolbar and write the new text.
-6. **Press Finish**: you get a clearly named page, like `bakery.html`, with a link to open it.
-
-Nothing is made up behind your back: prices, addresses and other real facts are left as fields for you to fill.
+For example: `/r-designer:design build me a landing page for my bakery, warm and simple, with a menu and opening hours`
 
 ## What's inside
 
