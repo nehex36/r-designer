@@ -1,13 +1,13 @@
 {
   "name": "r-designer",
   "owner": { "name": "Roy" },
-  "metadata": { "description": "R Designer: a design kit plugin for Claude Code." },
+  "metadata": { "description": "A Claude Code plugin that designs websites, apps and UI with you." },
   "plugins": [
     {
       "name": "r-designer",
       "source": "./plugin",
-      "description": "R Designer: a design skill that asks what it needs before building (with a Sonnet scout for project files). Taste 2.6 design rules, interface copywriting, 134 brand styles, Vercel UI review and screenshot-to-code.",
-      "version": "1.13.2"
+      "description": "Designs websites, apps and UI with you: asks about the look and how it works, then gives you an editable page to finish.",
+      "version": "1.13.3"
     }
   ]
 }
