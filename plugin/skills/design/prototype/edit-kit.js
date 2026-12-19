@@ -10,6 +10,7 @@
    While editing, buttons and links don't run, so their text can be edited too.
    No network use. */
 (() => {
+const start = () => {
   const SKIP = 'script,style,noscript,template,textarea,input,select,option,svg,canvas,iframe,code,pre,[data-rd-skip],#rd-bar';
   const store = 'rd-edit:' + location.pathname;
   let saved = {};
@@ -50,10 +51,10 @@
     : 'Click any text to edit it, or mark it with the toolbar and write the new text. When you’re done, press Finish in the chat.';
   const css = document.createElement('style');
   css.textContent = `
-    [data-ph], .rd-auto{outline:1px dashed rgba(31,79,216,.45);outline-offset:2px;border-radius:2px;cursor:text}
-    [data-ph]{outline:2px dashed rgba(31,79,216,.7)}
-    [data-ph]:focus, .rd-auto:focus{outline:2px solid #1f4fd8;background:rgba(31,79,216,.07)}
-    .rd-changed{outline-color:rgba(26,143,60,.85)!important}
+    [data-ph], .rd-auto{cursor:text;border-radius:2px}
+    [data-ph]:hover, .rd-auto:hover{outline:1px dashed rgba(31,79,216,.6);outline-offset:2px}
+    [data-ph]:focus, .rd-auto:focus{outline:2px solid #1f4fd8;outline-offset:2px}
+    .rd-changed{outline:1px solid rgba(26,143,60,.8);outline-offset:2px}
     #rd-bar{position:fixed;z-index:2147483647;left:50%;bottom:12px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 20px);
       display:flex;gap:12px;align-items:center;background:#111;color:#eee;border-radius:12px;padding:9px 14px;
       font:13px/1.35 system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.25)}
@@ -99,4 +100,8 @@
     return data;
   };
   window.rdEditKit = { collect };
+};
+  // Start after the page's own scripts have drawn it (load), so app text is editable too.
+  if (document.readyState === 'complete') setTimeout(start, 50);
+  else window.addEventListener('load', () => setTimeout(start, 50));
 })();
