@@ -19,6 +19,7 @@ The prompt that calls you gives you:
 3. If the request names a brand look, check `<skill>/guides/styles/index.md` for a matching folder.
 4. Go through the chosen checklist item by item and sort every item into Known, To decide or Missing fact.
 5. Order the open questions as a decision tree: foundational choices first (purpose, audience, main action, kind of look), then the choices that depend on them. For every question that depends on another, name that question and say how its options change with the answer. Never offer options that contradict what is already known.
+6. If the prompt includes a spec (Follow my spec mode), treat it like a project file: everything it settles is Known, quoted from it; everything it leaves open is To decide or Missing fact. Never fill an open item from the spec's vibe; you may name the options that best fit it.
 
 ## Rules
 
