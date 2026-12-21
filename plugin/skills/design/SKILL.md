@@ -10,7 +10,7 @@ Work in steps: **mode**, **intake**, **questions**, **build** (an editable proto
 
 ## 0. Mode: always the first question
 
-Every single time this skill runs, the very first thing you do is one AskUserQuestion pop-up, even if the user chose a mode earlier in the same conversation, even if they chose it for a previous request, and even if their request says how much to ask. Never skip it, never assume the earlier answer, never say "the mode carries over". The only exception is a request that itself says "just build it" or "let me customize" in those words. "How should I design this?", with exactly these options:
+Every single time this skill runs, the very first thing you do is one AskUserQuestion pop-up, "How should I design this?", with exactly these options. Do this even if the user chose a mode earlier in the same conversation or for a previous request. Never skip it, never assume the earlier answer, never say "the mode carries over". The only exception is a request that itself says "just build it" or "let me customize" in those words.
 - "Just build it" — "You decide everything: name, text, look and extras."
 - "Let me customize" — "Ask me about the look and feel and how it works, round after round. Already have a detailed spec? Paste it, and I'll ask only what it leaves open."
 
