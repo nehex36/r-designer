@@ -758,12 +758,11 @@ The radius scale is sober and editorial — Mistral does NOT use pill buttons. `
 
 1. Focus on ONE component at a time
 2. Reference component names and tokens directly (`{colors.primary}`, `{component-name}-pressed`)
-3. Run `npx @google/design.md lint DESIGN.md` after edits
-4. Add new variants as separate `components:` entries
-5. Default to `{typography.body-md}` for body and `{typography.subtitle}` for emphasis. Hero displays use `{typography.hero-display}` (PP Editorial Old).
-6. Keep `{colors.primary}` confined to primary CTAs, active states, and the sunset stripe band
-7. Cards use `{rounded.lg}` (12px), buttons use `{rounded.md}` (8px). Pills (`{rounded.full}`) reserved for badges only.
-8. Always include the sunset-stripe-band component at the foot of every page mockup.
+3. Add new variants as separate `components:` entries
+4. Default to `{typography.body-md}` for body and `{typography.subtitle}` for emphasis. Hero displays use `{typography.hero-display}` (PP Editorial Old).
+5. Keep `{colors.primary}` confined to primary CTAs, active states, and the sunset stripe band
+6. Cards use `{rounded.lg}` (12px), buttons use `{rounded.md}` (8px). Pills (`{rounded.full}`) reserved for badges only.
+7. Always include the sunset-stripe-band component at the foot of every page mockup.
 
 ## Known Gaps
 

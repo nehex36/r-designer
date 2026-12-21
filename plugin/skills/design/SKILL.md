@@ -1,5 +1,6 @@
 ---
 name: design
+disable-model-invocation: true
 description: R Designer, a design kit for web pages, apps and UI. Use when building, restyling or reviewing a website, page, app, tool, app screen or dashboard, writing its interface copy, matching a screenshot, or styling it like a named brand.
 ---
 
@@ -183,6 +184,6 @@ List any placeholders still empty, and show the prototype's path as a link.
 - `image-to-code` was written for Codex and starts by generating design images. Claude Code has no image generator here: skip that step and work from the image the user supplied. If they supplied none, ask for one; never sign up for or pay for an image service.
 - `pickers/fit.mjs` reads only `pickers/catalogue.json` and prints suggestions; it uses no network. `pickers/index.html` loads font previews from Google Fonts in the user's browser. `prototype/edit-kit.js` uses no network and copies nothing; Claude reads its edits with `rdEditKit.collect()`.
 - `taste` runs its own Node scripts (`node "<skill>/scripts/..."`). `<skill>` means the `guides/taste` folder. Run only scripts inside that folder, only on the user's local project files or pages served from localhost/127.0.0.1, and only in the ways its guide documents. Their network use is limited by `guides/taste/scripts/lib/net.mjs` to the hosts listed there; never edit that file, and never point a script at another host. Its `SECURITY.md` lists everything the scripts start, read and fetch.
-- `taste`'s Stop-hook quality gate is not active in this kit. When a Taste build is finished, run its check yourself: `node "<skill>/scripts/look.mjs" <slug>.html --kind <kind>`, as the guide's Finish section says.
+- `taste`'s Stop-hook quality gate is removed from this kit. When a Taste build is finished, run its check yourself: `node "<skill>/scripts/look.mjs" <slug>.html --kind <kind>`, as the guide's Finish section says.
 
 Credits and licences: see `CREDITS.md` and `LICENSES/` in the plugin folder.

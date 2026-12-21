@@ -7,7 +7,7 @@
       "name": "r-designer",
       "source": "./plugin",
       "description": "Designs websites, apps and UI with you: asks about the look and how it works, then gives you an editable page to finish.",
-      "version": "1.13.3"
+      "version": "1.13.4"
     }
   ]
 }

@@ -475,8 +475,7 @@ Product UI mockups use `srcset` for desktop / tablet / mobile crops; the mobile 
 
 1. Focus on ONE component at a time.
 2. Reference component names and tokens directly (`{colors.primary}`, `{button-primary-pill}-pressed`, `{rounded.pill}`).
-3. Run `npx @google/design.md lint DESIGN.md` after edits.
-4. Add new variants as separate entries.
-5. Default body to `{typography.body-md}`; reserve `{typography.body-lg}` for marketing leads.
-6. Keep aubergine scarce — one filled aubergine button per viewport.
-7. Pair every hero band with the pastel-mesh gradient backdrop; bare-canvas heroes read as off-brand.
+3. Add new variants as separate entries.
+4. Default body to `{typography.body-md}`; reserve `{typography.body-lg}` for marketing leads.
+5. Keep aubergine scarce — one filled aubergine button per viewport.
+6. Pair every hero band with the pastel-mesh gradient backdrop; bare-canvas heroes read as off-brand.

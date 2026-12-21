@@ -480,8 +480,7 @@ Product UI composites use `srcset` with art-direction crops at major breakpoints
 
 1. Focus on ONE component at a time.
 2. Reference component names and tokens directly (`{colors.primary}`, `{button-primary-pill}-pressed`, `{rounded.pill}`).
-3. Run `npx @google/design.md lint DESIGN.md` after edits.
-4. Add new variants as separate entries.
-5. Default body to `{typography.body-md}` (15px); use `{typography.body-tabular}` for any money / numeric cell.
-6. Apply `ss01` globally on the body; apply `tnum` per-element on numeric content.
-7. The gradient mesh is non-negotiable on marketing heroes — bare-canvas heroes break the brand.
+3. Add new variants as separate entries.
+4. Default body to `{typography.body-md}` (15px); use `{typography.body-tabular}` for any money / numeric cell.
+5. Apply `ss01` globally on the body; apply `tnum` per-element on numeric content.
+6. The gradient mesh is non-negotiable on marketing heroes — bare-canvas heroes break the brand.
