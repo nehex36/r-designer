@@ -56,7 +56,7 @@ Never ask what the request, the spec or the files already answer. Real facts are
 5. **The dials.** Light, dark or both; airy or dense; sharp, rounded or pill-shaped corners; flat, soft shadows or depth and glass; quiet colour with one accent, or bold colour; still or lively motion. Ask only the dials the references and design language leave open.
 6. **Avoid.** What should it never look like (too corporate, dark, gradients, stock photos, emoji, childish, cold…)? Multi-select from what could go wrong given the answers so far.
 
-Then write the **look brief**, a short list shown to the user: the feel; each reference and the parts taken from it; the design language; the dials; the avoid list. Ask one pop-up: "Does this look right?" with "Yes, continue" and "Change something". After a change, show the brief again.
+Then write the **look brief**, a short list shown to the user: the feel; each reference and the parts taken from it; the design language; the dials; the avoid list. Show it in one short message and go straight on to the next question. Never stop to ask for approval of the look brief: the user has already chosen each part, and can change anything on the prototype.
 
 The look brief steers everything after it:
 - every later `fit.mjs` call gets the brief's words (feel, design language, dials) in `--words`, so palettes, fonts, layouts, heroes, components and the rest follow it;
@@ -173,7 +173,8 @@ List any placeholders still empty, and show the prototype's path as a link.
 3. Remove every `data-ph`, `data-ph-label` and `data-rd-skip` attribute, the field spans that only held text, and the `rd-edit-kit` script element. Keep all styles, so the text appears in the chosen fonts. Save it as `<slug>.html` and delete `<slug>-edit.html`.
 4. In the browser pane, close the prototype tab with `tabs_close` and its ID, and stop the local server you started, by its process id (never any other process). Never open the finished page yourself, in the pane or anywhere else: inside the app it shows up empty or as an odd sub-page.
 5. Run the guide's own final check (for Taste, `look.mjs`).
-6. End with the result, clearly: a clickable link such as **Your page: [kiln-and-clay.html](<full file path>)**, the folder it is in, and any placeholders still empty (a field still showing its `[label]`). Only if the user asks, open it in their default browser (Windows `start "" "<path>"`, macOS `open "<path>"`, Linux `xdg-open "<path>"`), never in the pane.
+6. End with the result, clearly: a clickable link such as **Your page: [kiln-and-clay.html](<full file path>)**, the folder it is in, and any placeholders still empty (a field still showing its `[label]`). Never open it in the pane.
+7. Every time, right after that result, ask one AskUserQuestion pop-up, "Open it in your default browser?", with the options "Open it" — "Open the finished page now." and "No thanks" — "I'll open it myself." On "Open it", open the page in their default browser (Windows `start "" "<path>"`, macOS `open "<path>"`, Linux `xdg-open "<path>"`) and say so in one line. Never ask this as plain chat text: it is always the pop-up, so the user can just click.
 
 ## Rules for every guide
 
