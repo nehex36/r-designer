@@ -4,15 +4,29 @@ A Claude Code plugin that helps you design websites, apps and UI. Ask Claude for
 
 ## ⬇️ Install
 
-### 1. Copy, paste into a terminal and press Enter
+In Claude Code, choose one of the two ways:
+
+### Way 1: type these in the chat, one at a time (press Enter after each)
 
 ```
-claude plugin marketplace add nehex36/r-designer; claude plugin install r-designer@r-designer
+/plugin marketplace add nehex36/r-designer
 ```
 
-**Windows:** PowerShell · **Mac:** Terminal
+```
+/plugin install r-designer@r-designer
+```
 
-### 2. In Claude Code, type in the chat
+```
+/reload-plugins
+```
+
+### Way 2: paste this one message in the chat
+
+```
+Install the R Designer plugin: run `claude plugin marketplace add nehex36/r-designer` and then `claude plugin install r-designer@r-designer`
+```
+
+Claude will ask permission to run them. Say yes. Then type:
 
 ```
 /reload-plugins
