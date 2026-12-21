@@ -10,11 +10,11 @@ Work in steps: **mode**, **intake**, **questions**, **build** (an editable proto
 
 ## 0. Mode: always the first question
 
-Unless the user already said which one in this conversation, the very first thing you do is one AskUserQuestion pop-up, "How should I design this?", with exactly these options:
+Every single time this skill runs, the very first thing you do is one AskUserQuestion pop-up, even if the user chose a mode earlier in the same conversation, even if they chose it for a previous request, and even if their request says how much to ask. Never skip it, never assume the earlier answer, never say "the mode carries over". The only exception is a request that itself says "just build it" or "let me customize" in those words. "How should I design this?", with exactly these options:
 - "Just build it" — "You decide everything: name, text, look and extras."
 - "Let me customize" — "Ask me about the look and feel and how it works, round after round. Already have a detailed spec? Paste it, and I'll ask only what it leaves open."
 
-The mode holds for the rest of the conversation until the user changes it. The user can type "just build it" at any point to switch.
+The mode applies to this one run only. The next time the skill runs, ask again. During a run, the user can type "just build it" at any point to switch.
 
 **Just build it.** No more questions. Decide and fill in everything yourself (name, text, look, extras, every catalogue choice that fits), with full craft. Then build it as an editable prototype (see 4), so the user can still change any text before the finished version. Real-world facts (prices, addresses, phone numbers, opening hours, people, numbers, quotes) are never invented: they become placeholder fields.
 
