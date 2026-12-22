@@ -48,6 +48,9 @@ For example: `/r-designer:design build me a landing page for my bakery, warm and
 - **Thousands of design choices**: layouts, sections, colour palettes, font pairings, photos, icons, effects and animations
 - **Design rules** for good-looking pages, with checking tools
 - **Copywriting rules** for headings, buttons, forms and error messages
+- **A guide for apps and tools**: which control to use, undo, sizes, empty and full screens, touch and motion, informed by Apple's public design guidelines
+- **Hebrew pages that look right**: Hebrew font pairings, mirroring rules and a check
+- **A page check**: opens the finished page on phone and desktop and finds small buttons, hidden focus, weak contrast, dark mode and right-to-left mistakes
 - **UI review**: an accessibility and UX checklist
 - **Screenshot to code**: rebuild a page from an image
 

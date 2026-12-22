@@ -3,7 +3,8 @@
 // and say how a pick is used. `node fit.mjs --list` prints every catalogue with its question.
 // Offline; reads catalogue.json next to this file; prints one line per suggestion.
 //
-//   node fit.mjs <catalogue> [--kind site] [--words "warm bakery dark"] [--media photo] [--top 3] [--not id,id] [--only id,id]
+//   node fit.mjs <catalogue> [--kind site] [--words "warm bakery dark"] [--media photo] [--top 3] [--not id,id] [--only id,id] [--lang he]
+// --lang he offers only choices that have Hebrew letters (catalogue: fonts). Without it those are left out.
 // --only limits the choice to the given IDs (for layouts: the IDs style.mjs <kind> "<brief>" --all allows).
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -12,7 +13,7 @@ import { parseArgs } from 'node:util';
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: { kind: { type: 'string' }, words: { type: 'string' }, media: { type: 'string' }, top: { type: 'string' }, not: { type: 'string' }, only: { type: 'string' }, list: { type: 'boolean' } },
+  options: { kind: { type: 'string' }, words: { type: 'string' }, media: { type: 'string' }, top: { type: 'string' }, not: { type: 'string' }, only: { type: 'string' }, lang: { type: 'string' }, list: { type: 'boolean' } },
 });
 const cat = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'catalogue.json'), 'utf8'));
 if (values.list) {
@@ -24,7 +25,13 @@ if (!entry) {
   console.error('Use one of: ' + Object.keys(cat).join(', '));
   process.exit(1);
 }
-const list = entry.items;
+const lang = (values.lang || '').toLowerCase().slice(0, 2).replace('iw', 'he');
+const known = new Set(entry.items.flatMap(x => x.langs || []));
+if (lang && known.size && !known.has(lang) && lang !== 'en') {
+  console.error(`No ${positionals[0]} listed for "${lang}". Languages listed here: ${[...known].join(', ')}. For another script, choose a family whose Google Fonts page names it, and check it with checks/check.mjs.`);
+  if (/^(ar|fa|ur|ru|uk|bg|el|zh|ja|ko|hi|th)$/.test(lang)) process.exit(1);
+}
+const list = known.size ? entry.items.filter(x => known.has(lang) ? x.langs?.includes(lang) : !x.langs) : entry.items;
 console.log(`# ${entry.title}: ${entry.question}  Use a pick: ${entry.use}`);
 const top = Math.max(1, Math.min(20, Number(values.top || 3)));
 const skip = new Set((values.not || '').split(',').filter(Boolean));

@@ -36,7 +36,7 @@ Asked after the design, for every interactive part (see "The behaviour rounds" i
 - While working (saving, loading): a spinner, "Saving…", or instant?
 
 **Removing, overwriting, resetting**
-- Ask first ("Are you sure?"), offer Undo for a few seconds, or neither?
+- Happens at once with an Undo that names it (recommended) / asks first, for something rare that can't be undone / goes to a trash?
 - Can it be brought back later (a trash or history), or is it gone?
 
 **Forms and fields**
@@ -46,7 +46,7 @@ Asked after the design, for every interactive part (see "The behaviour rounds" i
 
 **Lists, cards and filters**
 - Order: newest, oldest, A–Z, most urgent, or the user can choose?
-- What shows when the list is empty? When a filter finds nothing?
+- What shows when the list is empty (what will be here, and a button to start)? When a filter finds nothing?
 - What does tapping an item do: open a panel, a new page, expand in place?
 - Many items: scroll, "Show more", or pages? Can items be searched, sorted, dragged?
 
@@ -60,7 +60,7 @@ Asked after the design, for every interactive part (see "The behaviour rounds" i
 - Several people or devices: shared, or each separate? (Without a server, data stays in one browser.)
 
 **Phone and keyboard**
-- Any swipes or long-presses? Any keyboard shortcuts?
+- Any swipes or long-presses (always as a shortcut beside a visible button)? Any keyboard shortcuts?
 - Where do the main buttons sit on a phone (top, bottom, floating)?
 
 **Sites and pages**
@@ -85,6 +85,7 @@ Must know
   - My work: art, design, photos, writing → `portfolio`
   - Software or an app (its marketing site) → `software`
 - **Who is it for?** → the brief and the copywriting guide's reader
+- **What must a first-time visitor find or manage in the first minute?** → the first screen and the order of the sections
 - **What should a visitor do?** Book, buy, sign up, contact, download, visit → the brief's "desired action" and `--words` `action` (the button text)
 - **What is special about it?** Two or three distinctive facts → the brief's "distinctive facts". Real facts only.
 
@@ -107,7 +108,8 @@ Decide
 - **Creative direction?** (catalogue `directions`, `--kind <kind>`) → the direction's idea and test shape the concept
 - **A site whose feel to borrow?** (catalogue `sites`) → its palette, type, space and hero, described in words, never copied
   - Or "No reference" (default)
-- **Language of the site?** → `--words` `lang` (Taste's brief itself stays in English or German) and the language the copywriting guide writes in
+- **Language of the site?** Other languages planned later? → `--words` `lang` (Taste's brief itself stays in English or German) and the language the copywriting guide writes in
+  - Hebrew or Arabic → `guides/rtl/GUIDE.md` (Hebrew: `fonts` with `--lang he`; Arabic: the families that guide names); skip heading lettering, text treatments made of capitals, and drawn wordmarks unless the family has the letters
 
 ### Round 2: the look
 
@@ -117,7 +119,7 @@ Decide
   - Yes, show me 3 / No, just build (default)
 - **Colour palette?** Skip when a brand look is chosen. (catalogue `palettes`, `--kind <trade>`) → the page's `--bg --surface --ink --muted --accent --accent-ink`, the button's `--ts-fill`/`--ts-label`, effects and grounds
   - Or "My own brand colours" (ask for them; with no images also Taste's `--light RRGGBB,…`, background first)
-- **Font pairing?** Skip when a brand look is chosen. (catalogue `fonts`) → its families replace Taste's font draw in `font.css`; skip `--type`
+- **Font pairing?** Skip when a brand look is chosen, except on a Hebrew page: brand fonts rarely have Hebrew. (catalogue `fonts`; Hebrew: `--lang he`) → its families replace Taste's font draw in `font.css`; skip `--type`
 - **Heading lettering?** → `--display`
   - Let Taste choose (default) → `same`
   - Wide / Condensed / Rounded / Geometric / High-contrast / Poster / Stacked → `wide` / `condensed` / `rounded` / `geometric` / `contrast` / `poster` / `stacked`
@@ -176,11 +178,13 @@ Parts: `taste`; `styles` if a brand look is chosen; `copywriting` for every text
 
 ## 2. App, tool, widget, game
 
-Part: none by default. Claude designs it, following "Apps and tools" in the skill.
+Part: `apps` (how it behaves). Claude designs the look, following "Apps and tools" in the skill.
 
 Must know
 - **What does it do?** The one job, in the user's words → the app's core screen
 - **What goes in and what comes out?** → its controls and results
+- **Which 1 to 3 things matter most?** Ask when it does more than one thing → what the first screen shows, and what waits behind "More"
+- **What must someone using it for the first time manage without help?** → the opening screen, its empty state, and the tasks for "Try it"
 
 Decide
 - **Where will it be used?** → layout
@@ -199,20 +203,22 @@ Decide
 - **Icons?** (catalogue `icons`) / **Text treatments?** (catalogue `type`)
 - **Fun touches?** A mascot that reacts (catalogue `figures`), animations (catalogue `moments`), a background effect (catalogue `effects`)
   - Or "Just the core" / "A few touches Claude picks" (default)
-- **Remember data between visits?** → `localStorage` or nothing (default: no)
+- **Language?** The user's language (default) → `lang`; Hebrew or Arabic → `guides/rtl/GUIDE.md` (Hebrew: `fonts` with `--lang he`; Arabic: the families that guide names)
+- **Remember data between visits?** → `localStorage` or nothing (default: yes when people enter or collect things, as in a list, tracker or notes; no for a calculator or a one-off tool)
 
 Real facts → formulas, rates, rules, prices or data the app computes with. Missing ones become clearly labelled sample values.
 
 ## 3. Dashboard
 
-Part: `taste`, kind `dashboard`, `--media data`.
+Part: `taste`, kind `dashboard`, `--media data`; `apps` for charts, filters and states.
 
 Must know
 - **Where does the data come from?** → data source
   - A file I have (ask for it) → read it
   - An API or database (ask for the details) → fetch code with a sample fallback
   - Sample data for now (default) → labelled sample data
-- **Which 3 to 5 numbers or questions matter most?** → the opening of the dashboard
+- **Which 3 to 5 numbers or questions matter most?** → the opening of the dashboard; each chart answers one of them, and its title gives the answer
+- **Does red mean bad and green mean good for these readers?** Ask only when changes are coloured and the readers may be abroad → colours, always with a sign or arrow
 - **Who reads it, and what do they decide with it?** → the brief's "desired action"
 
 Decide
@@ -243,7 +249,7 @@ Real facts → keep all existing content unless the user asks to rewrite it.
 
 ## 5. Review or audit
 
-Part: `ui-review` (its only input is the files), plus `taste` for visual critique.
+Part: `ui-review` (its only input is the files), `checks/check.mjs` on a page that opens locally, plus `taste` for visual critique; `apps` for an app, `rtl` for Hebrew or Arabic.
 
 Must know
 - **Which files or page?** → the file pattern passed to `ui-review`
