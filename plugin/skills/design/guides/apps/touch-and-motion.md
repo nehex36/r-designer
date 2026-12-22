@@ -25,6 +25,16 @@ Motion in an app explains what happened. The more often an action is used, the l
 @media (prefers-reduced-motion: reduce) { .button:active { transform: none; } }
 ```
 
+## Small finishes
+
+Use one where it explains the change, not on every control.
+
+- **Save confirmed:** the check appears on the control itself with one short pulse (scale to about 1.05 and back, once), and only after the save succeeded. The words or the check say it too, not the pulse alone. Skip it for something saved all day.
+- **A card or row that opens into its detail:** grow that same element into the detail and shrink it back, rather than showing an unrelated new box. `document.startViewTransition()` with the same `view-transition-name` on both does this; where it isn't supported, the change is simply instant.
+- **An icon that changes** (copy to check, play to pause): stack the two and crossfade them in 150 to 200ms, the outgoing one blurring about 4px as it fades. This short blur on an icon is the one exception to rule 12.
+
+Under reduced motion there is no pulse, growth or blur: the new state appears, or fades.
+
 ## Ready code
 
 `motion-kit.js` in this folder has no dependencies. Paste it into the page's script when the app has something to drag or throw; don't write your own.
