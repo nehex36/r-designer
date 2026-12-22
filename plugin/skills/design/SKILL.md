@@ -183,6 +183,7 @@ List any placeholders still empty, and show the prototype's path as a link.
 
 - The user's answers beat a guide's defaults. A guide's minimum section count applies only to full websites the user asked for. A guide's instruction to choose, draw, write or invent something the user didn't decide applies only in just build it mode; in Let me customize, ask instead.
 - **Where guides disagree:** sentence case for headings, buttons and labels ("Save changes"), whatever `ui-review` says about Title Case, unless the user or the chosen brand's style wants otherwise; then one style per kind of element. Undo comes before a confirmation dialog. In an app, `guides/apps/touch-and-motion.md` decides motion, not Taste's `motion.md` ("every page moves" is for websites). On a Hebrew or Arabic page `guides/rtl/GUIDE.md` beats every guide and style about fonts, tracking, capitals and sides.
+- Every kind of build, websites too: read `guides/apps/details.md` before writing CSS (corners, borders, colour, icons, edges, selected and delete buttons, steps, line length). It is the one file of the app guide that websites also use.
 - Every kind of build, websites too: pressable areas of 44×44px on phones, colour never the only sign, contrast checked in dark mode too, and a version for `prefers-reduced-motion`, `prefers-contrast` and, with glass, `prefers-reduced-transparency`.
 - Paths inside a guide are relative to that guide's own folder.
 - A guide's YAML header (`name`, `description`, `hooks`) is the original author's metadata. Ignore it; only the body is instructions.
