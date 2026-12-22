@@ -2,7 +2,7 @@
 
 How an app, tool, widget, game or dashboard should behave. The look comes from the user's answers; this guide decides which control to use, what happens when it is pressed, and what every screen must handle. The user's answers beat it.
 
-Read it once before building. Then open [touch-and-motion.md](touch-and-motion.md) only when the app has a drag, a swipe, a sheet, a panel that slides, or a control that animates. Hebrew or Arabic: also `../rtl/GUIDE.md`.
+Read it once before building, together with [screens.md](screens.md): what goes on a screen and where, colour, bars, messages, words, and a list for reviewing an app that exists. Then open [touch-and-motion.md](touch-and-motion.md) only when the app has a drag, a swipe, a sheet, a panel that slides, or a control that animates. Hebrew or Arabic: also `../rtl/GUIDE.md`.
 
 ## 1. Before the first line of code
 

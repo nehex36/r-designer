@@ -119,13 +119,13 @@ Open only the parts the intake chose, and follow them.
 
 | Kind | Open |
 |---|---|
-| App, tool, widget or game | `guides/apps/GUIDE.md`, with "Apps and tools" below |
+| App, tool, widget or game | `guides/apps/GUIDE.md` and `guides/apps/screens.md`, with "Apps and tools" below |
 | Marketing website, landing page, product page, portfolio | `guides/taste/GUIDE.md` |
-| Data dashboard | `guides/taste/GUIDE.md` (its `dashboard` kind) for the look, and `guides/apps/GUIDE.md` for how it behaves |
+| Data dashboard | `guides/taste/GUIDE.md` (its `dashboard` kind) for the look, and `guides/apps/GUIDE.md` with `guides/apps/screens.md` for how it behaves |
 | Anything in Hebrew or Arabic | also `guides/rtl/GUIDE.md`, read before writing CSS |
 | Interface text | `guides/copywriting/GUIDE.md` (its examples are English and German; for Hebrew or Arabic take its principles, and the wording from `guides/rtl/GUIDE.md`) |
 | A named brand look ("like Stripe", "Linear-style"), or which styles exist | `guides/styles/GUIDE.md` |
-| Review or audit UI code for accessibility, UX or best practices | `guides/ui-review/GUIDE.md` |
+| Review or audit UI code for accessibility, UX or best practices | `guides/ui-review/GUIDE.md`; for an app or dashboard also `guides/apps/screens.md`, which ends with a review list |
 | A screenshot or mockup the user supplied | `guides/image-to-code/GUIDE.md` |
 
 Open a second guide only when the task clearly needs two (a landing page in a named brand's style uses `taste` and `styles`) or the table says "also". Never open a guide "just in case".
